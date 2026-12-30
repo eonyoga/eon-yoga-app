@@ -180,6 +180,7 @@ export const TRUSTED_BY_SUMMARY =
 export const EDUCATION = ['원광디지털대학교 요가명상학과 졸업'] as const
 
 export const CERTIFICATES = [
+  '사회복지사 2급 (발급 예정)',
   'Yoga Alliance RYT 200',
   'LOTUS mindful Sound Healing Advanced (Nepal)',
   'Yoga Kula Practical Singing Bowl',
@@ -196,35 +197,11 @@ export const CERTIFICATES = [
   'KYF Emboring Yoga',
 ] as const
 
-export const CAREER_NOW = [
-  { name: '송파문화원', period: '2023.12 ~' },
-  { name: '문정노인복지관', period: '2025.12 ~' },
-  { name: '현대백화점 판교', period: '2025.08 ~' },
-  { name: '소요요가 위례', period: '2024.02 ~' },
-] as const
-
-export const CAREER_BEFORE = [
-  '삼성생명',
-  '하나카드',
-  'NHN',
-  '우아한형제들',
-  'Bugs! (벅스)',
-  '롯데백화점 문화센터',
-  '갤러리아 백화점 문화센터',
-  '더현대',
-  '해양수산부',
-  '경찰병원',
-  '한국어촌어항공단',
-  '서울디자인재단',
-  '서울광역청년센터',
-  '서초청년센터',
-  '영등포구가족센터',
-  '대한노인회',
-  'track03',
-  'OnREHEAL',
-  'UB1 Yoga 석촌·송파·거여점',
-  '아메리카요가 문정점',
-  '(사)한국자연치유요가협회',
+export const CAREER_NARRATIVE = [
+  '기업 임직원 복지 영역에서는 삼성생명, 하나카드, NHN, 우아한형제들, Bugs!(벅스) 등에서 테라피 요가, 명상, 싱잉볼 사운드 배스 등 조직과 참여자 특성에 맞춘 웰니스 수업을 진행해 왔습니다.',
+  '유통·문화공간과 브랜드 협업에서는 롯데백화점 문화센터, 갤러리아 백화점 문화센터, 더현대, track03, OnREHEAL 등에서 일상에 쉼과 감각적인 경험을 더하는 클래스를 운영했습니다.',
+  '공공기관과 지역사회에서는 해양수산부, 경찰병원, 한국어촌어항공단, 서울디자인재단, 서울광역청년센터, 서초청년센터, 영등포구가족센터, 대한노인회 등에서 야외 체어 요가, 사운드 배스, 세대별 맞춤 힐링 프로그램을 안내했습니다.',
+  '아울러 현장 경험을 바탕으로 요가지도자 교육도 함께 진행하고 있습니다.',
 ] as const
 
 /** 대표 프로필 사진 (본인 단독 컷) */

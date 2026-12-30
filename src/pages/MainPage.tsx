@@ -160,10 +160,7 @@ export default function MainPage() {
                 to={item.to}
                 className="group grid grid-cols-1 gap-x-8 gap-y-3 border-b border-ink/10 py-7 transition-colors hover:bg-cream-soft/60 sm:grid-cols-12 sm:items-center sm:py-8 sm:pl-2"
               >
-                <span className="text-[36px] font-light leading-none tracking-[-0.04em] text-sage/30 transition-colors group-hover:text-sage/60 sm:col-span-1 sm:text-[44px]">
-                  {item.no}
-                </span>
-                <h3 className="text-[20px] font-medium leading-snug tracking-[-0.01em] text-ink transition-colors group-hover:text-sage sm:col-span-4 sm:text-[24px]">
+                <h3 className="text-[20px] font-medium leading-snug tracking-[-0.01em] text-ink transition-colors group-hover:text-sage sm:col-span-5 sm:text-[24px]">
                   {item.title}
                 </h3>
                 <p className="max-w-xl text-[14px] leading-7 text-ink/60 sm:col-span-6">

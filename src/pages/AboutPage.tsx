@@ -3,8 +3,7 @@ import { ArrowRight } from 'lucide-react'
 import { PageIntro, SubHead } from '../components/ui'
 import WatermarkedPhoto from '../components/WatermarkedPhoto'
 import {
-  CAREER_BEFORE,
-  CAREER_NOW,
+  CAREER_NARRATIVE,
   CERTIFICATES,
   CUSTOM_PROGRAM,
   EDUCATION,
@@ -116,32 +115,10 @@ export default function AboutPage() {
 
               <div className="mt-7">
                 <SubHead>강의 경력</SubHead>
-                <div className="mt-3 space-y-4">
-                  <div>
-                    <p className="text-[12px] font-medium tracking-[0.16em] text-sage">현</p>
-                    <ul className="mt-2 grid grid-cols-1 gap-x-6 gap-y-2 sm:grid-cols-2">
-                      {CAREER_NOW.map((career) => (
-                        <li
-                          key={career.name}
-                          className="flex flex-wrap items-baseline gap-x-2 text-[13.5px] leading-6 text-ink/80"
-                        >
-                          <span>{career.name}</span>
-                          <span className="text-[11.5px] text-sage-soft">{career.period}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                  <div>
-                    <p className="text-[12px] font-medium tracking-[0.16em] text-ink/45">전</p>
-                    <ul className="mt-2 grid grid-cols-1 gap-x-6 gap-y-2 sm:grid-cols-2">
-                      {CAREER_BEFORE.map((career) => (
-                        <li key={career} className="flex gap-3 text-[13.5px] leading-6 text-ink/80">
-                          <span className="mt-[11px] h-px w-2.5 shrink-0 bg-sage/30" aria-hidden />
-                          {career}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
+                <div className="mt-4 space-y-3.5 text-[14px] leading-7 text-ink/75">
+                  {CAREER_NARRATIVE.map((paragraph, idx) => (
+                    <p key={idx}>{paragraph}</p>
+                  ))}
                 </div>
               </div>
             </div>
