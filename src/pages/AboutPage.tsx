@@ -85,7 +85,7 @@ export default function AboutPage() {
                 OPERATING FIELDS
               </p>
               <ul className="mt-3 space-y-1.5 text-[13px] leading-6 text-ink/65">
-                {CUSTOM_PROGRAM.targets.map((t) => (
+                {CUSTOM_PROGRAM.fields.items.map((t) => (
                   <li key={t}>{t}</li>
                 ))}
               </ul>
@@ -95,7 +95,7 @@ export default function AboutPage() {
                 FORMATS
               </p>
               <ul className="mt-3 space-y-1.5 text-[13px] leading-6 text-ink/65">
-                {CUSTOM_PROGRAM.formats.map((f) => (
+                {CUSTOM_PROGRAM.formats.items.map((f) => (
                   <li key={f}>{f}</li>
                 ))}
               </ul>

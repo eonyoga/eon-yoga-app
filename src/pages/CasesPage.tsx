@@ -58,9 +58,6 @@ export default function CasesPage() {
           >
             List
           </button>
-          <span className="ml-2 text-[12px] tracking-[0.08em] text-ink/40">
-            {FIELD_PHOTOS.length} CASES
-          </span>
         </div>
 
         {view === 'list' ? (
