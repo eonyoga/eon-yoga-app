@@ -15,7 +15,7 @@ const SUMMARY_LINKS = [
   {
     no: '01',
     to: '/programs',
-    title: '기업·기관 웰니스 프로그램',
+    title: '프로그램 안내',
     description:
       '신체 건강 · 스트레스 관리 및 명상 · 힐링 체험 · 친환경 라이프스타일, 네 가지 분야와 맞춤형 기획·운영',
   },
