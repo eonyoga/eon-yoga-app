@@ -18,14 +18,20 @@ export default function CasesPage() {
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-3 sm:gap-5">
           {FIELD_PHOTOS.map((photo, index) => (
             <figure key={photo.src}>
-              <WatermarkedPhoto
-                src={photo.src}
-                alt={photo.alt}
-                tone={photo.tone}
-                width={720}
-                height={960}
-                imgClassName="aspect-[3/4] object-cover"
-              />
+              <div className="relative overflow-hidden bg-cream-soft">
+                <WatermarkedPhoto
+                  src={photo.src}
+                  alt={photo.alt}
+                  tone={photo.tone}
+                  width={720}
+                  height={960}
+                  imgClassName="aspect-[3/4] object-cover saturate-[0.72] sepia-[0.12] contrast-[1.03] brightness-[0.98] transition-all duration-500 hover:saturate-100 hover:sepia-0"
+                />
+                <div
+                  className="pointer-events-none absolute inset-0 bg-[#f6f1e7]/10 mix-blend-multiply"
+                  aria-hidden
+                />
+              </div>
               <figcaption className="mt-3 flex items-baseline gap-3 text-[11px] tracking-[0.14em] text-sage-soft">
                 <span className="text-sage/50">{String(index + 1).padStart(2, '0')}</span>
                 {photo.caption}

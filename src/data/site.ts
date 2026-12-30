@@ -251,12 +251,6 @@ export const FIELD_PHOTOS: SitePhoto[] = [
     tone: 'green',
   },
   {
-    src: 'images/cases/case-nowon-intro.jpg',
-    alt: '서울청년센터 노원 프로그램 오리엔테이션 현장',
-    caption: '서울청년센터 노원 · 오리엔테이션',
-    tone: 'green',
-  },
-  {
     src: 'images/cases/case-therapy-slide.jpg',
     alt: '테라피 요가 움직임 안내 수업 현장',
     caption: '테라피 요가 · 움직임 안내',
@@ -299,12 +293,6 @@ export const FIELD_PHOTOS: SitePhoto[] = [
     tone: 'ivory',
   },
   {
-    src: 'images/cases/case-rooftop-setup.jpg',
-    alt: '루프ON 청년ON 야외 마음테라피 싱잉볼 세팅',
-    caption: '루프ON 청년ON · 야외 마음테라피',
-    tone: 'green',
-  },
-  {
     src: 'images/cases/case-savasana-overhead.jpg',
     alt: '싱잉볼 세팅과 참여자들의 사바사나 깊은 휴식',
     caption: '사운드 배스 · 사바사나',
@@ -321,12 +309,6 @@ export const FIELD_PHOTOS: SitePhoto[] = [
     alt: '싱잉볼 사운드 배스 깊은 휴식 현장',
     caption: '싱잉볼 사운드 배스 · 깊은 휴식',
     tone: 'green',
-  },
-  {
-    src: 'images/cases/case-moon-solo.jpg',
-    alt: '달 조명 아래 프라이빗 캔들 사운드 배스',
-    caption: '프라이빗 캔들 사운드 배스',
-    tone: 'ivory',
   },
   {
     src: 'images/cases/case-bowls-lineup.jpg',
