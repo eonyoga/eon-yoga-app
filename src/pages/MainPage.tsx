@@ -7,8 +7,8 @@ import { mailtoHref } from '../config/contact'
 
 /** 히어로 배경: 짙은 그린 톤 위에 촛불·싱잉볼 사진을 은은하게 오버레이 */
 const HERO_PHOTO = {
-  src: 'images/cases/case-rose-waterbowl.jpg',
-  alt: '언요가 싱잉볼 사운드 배스 촛불 세팅',
+  src: 'images/cases/case-therapy-slide.jpg',
+  alt: '언요가 대표 박혜빈이 진행하는 테라피 요가 출강 현장',
 }
 
 const SUMMARY_LINKS = [
@@ -59,7 +59,7 @@ export default function MainPage() {
           tone="ivory"
           loading="eager"
           className="absolute inset-0"
-          imgClassName="h-full w-full object-cover object-center opacity-45 saturate-[0.65] mix-blend-luminosity"
+          imgClassName="h-full w-full object-cover object-[65%_50%]"
           markClassName="h-11 sm:h-16"
           rounded={false}
           overlay={
@@ -79,31 +79,31 @@ export default function MainPage() {
         />
 
         <div className="relative mx-auto w-full max-w-6xl px-5 pt-16 sm:px-10">
-          <p className="text-[11px] font-medium tracking-[0.34em] text-cream/75">
+          <p className="text-[11px] font-medium tracking-[0.34em] text-[#F3EFE6]/75">
             EON YOGA — WELLNESS STUDIO
           </p>
           <h1
             id="hero-heading"
-            className="mt-7 text-[44px] font-medium leading-[1.05] tracking-[-0.03em] text-cream [text-shadow:0_2px_36px_rgba(18,22,18,0.28)] sm:mt-8 sm:text-[88px] lg:text-[112px]"
+            className="mt-7 text-[44px] font-medium leading-[1.05] tracking-[-0.03em] text-[#F3EFE6] [text-shadow:0_2px_36px_rgba(18,22,18,0.28)] sm:mt-8 sm:text-[88px] lg:text-[112px]"
           >
             IT'S TIME TO
             <br />
             <span className="text-sage-light">( REST )</span>
           </h1>
-          <div className="mt-9 max-w-xl space-y-2 border-l border-cream/40 pl-5 sm:mt-10">
-            <p className="text-[16px] font-medium leading-8 text-cream sm:text-[19px]">
+          <div className="mt-9 max-w-xl space-y-2 border-l border-[#F3EFE6]/35 pl-5 sm:mt-10">
+            <p className="text-[16px] font-medium leading-8 text-[#F3EFE6] sm:text-[19px]">
               기업의 일상에 건강한 쉼과 회복을 더합니다.
             </p>
-            <p className="text-[14px] leading-7 text-cream/85 sm:text-[15px]">
+            <p className="text-[14px] leading-7 text-[#F3EFE6]/85 sm:text-[15px]">
               신체 건강부터 마음의 회복, 감각적인 체험과 지속가능한 라이프스타일까지.
             </p>
-            <p className="pt-1 text-[13px] leading-6 text-cream/75">
+            <p className="pt-1 text-[13px] leading-6 text-[#F3EFE6]/75">
               언요가는 기업과 기관의 목적에 맞춘 통합 웰니스 프로그램을 기획하고 운영합니다.
             </p>
             <div className="pt-5">
               <Link
                 to="/contact"
-                className="inline-flex items-center gap-2 border border-cream/60 bg-cream px-6 py-3 text-[13px] font-medium tracking-[0.06em] text-ink transition-colors hover:bg-sage-light hover:border-sage-light"
+                className="inline-flex items-center gap-2 border border-[#F3EFE6]/60 bg-[#F3EFE6] px-6 py-3 text-[13px] font-medium tracking-[0.06em] text-[#1D2D23] transition-colors hover:bg-sage-light hover:border-sage-light"
               >
                 강의 문의하기
                 <ArrowUpRight className="h-4 w-4" aria-hidden />
@@ -113,7 +113,7 @@ export default function MainPage() {
         </div>
 
         <div className="pointer-events-none absolute bottom-10 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-3 sm:flex">
-          <span className="text-[9.5px] tracking-[0.34em] text-cream/60">SCROLL</span>
+          <span className="text-[9.5px] tracking-[0.34em] text-[#F3EFE6]/65">SCROLL</span>
           <span className="h-10 w-px bg-cream/40" aria-hidden />
         </div>
       </section>
@@ -129,7 +129,7 @@ export default function MainPage() {
               width={1364}
               height={498}
               loading="eager"
-              className="mx-auto w-full max-w-4xl mix-blend-multiply"
+              className="mx-auto w-full max-w-4xl brightness-0 invert opacity-90"
             />
           </div>
           <div className="mt-8 flex justify-end border-t border-ink/10 pt-6">
@@ -181,35 +181,35 @@ export default function MainPage() {
       </section>
 
       {/* ── CONTACT CTA (A안의 딥 세이지 밴드 + B안 타이포) ── */}
-      <section className="bg-sage text-cream" aria-labelledby="cta-heading">
+      <section className="border-t border-ink/10 bg-[#24382C] text-[#F3EFE6]" aria-labelledby="cta-heading">
         <div className="mx-auto max-w-6xl px-5 py-20 sm:px-10 sm:py-28">
-          <p className="text-[11px] font-medium tracking-[0.3em] text-cream/60">CONTACT</p>
-          <p className="mt-6 text-[36px] font-medium leading-[1.08] tracking-[-0.03em] text-cream sm:text-[68px]">
+          <p className="text-[11px] font-medium tracking-[0.3em] text-[#F3EFE6]/65">CONTACT</p>
+          <p className="mt-6 text-[36px] font-medium leading-[1.08] tracking-[-0.03em] text-[#F3EFE6] sm:text-[68px]">
             IT'S TIME TO <span className="text-sage-light">( TALK )</span>
           </p>
-          <div className="mt-10 flex flex-col gap-8 border-t border-cream/20 pt-10 lg:flex-row lg:items-end lg:justify-between">
+          <div className="mt-10 flex flex-col gap-8 border-t border-[#F3EFE6]/15 pt-10 lg:flex-row lg:items-end lg:justify-between">
             <div>
               <h2
                 id="cta-heading"
-                className="text-[22px] font-medium leading-snug tracking-[-0.01em] text-cream sm:text-[30px]"
+                className="text-[22px] font-medium leading-snug tracking-[-0.01em] text-[#F3EFE6] sm:text-[30px]"
               >
                 함께할 쉼을 이야기해 주세요.
               </h2>
-              <p className="mt-3 max-w-xl text-[14.5px] leading-8 text-cream/75">
+              <p className="mt-3 max-w-xl text-[14.5px] leading-8 text-[#F3EFE6]/75">
                 일정과 인원, 원하시는 방향을 알려 주시면 대상과 목적에 맞춘 구성을 정리해 답장드립니다.
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
               <Link
                 to="/contact"
-                className="inline-flex items-center gap-2 bg-cream px-6 py-3.5 text-[13px] tracking-[0.14em] text-sage transition-colors hover:bg-white"
+                className="inline-flex items-center gap-2 bg-[#F3EFE6] px-6 py-3.5 text-[13px] font-medium tracking-[0.14em] text-[#1D2D23] transition-colors hover:bg-white"
               >
                 강의 및 협업 문의
                 <ArrowUpRight className="h-4 w-4" aria-hidden />
               </Link>
               <a
                 href={mailtoHref('언요가 출강 문의')}
-                className="inline-flex items-center gap-2 border border-cream/40 px-6 py-3.5 text-[13px] tracking-[0.08em] text-cream transition-colors hover:border-cream hover:bg-cream/10"
+                className="inline-flex items-center gap-2 border border-[#F3EFE6]/35 px-6 py-3.5 text-[13px] tracking-[0.08em] text-[#F3EFE6] transition-colors hover:border-[#F3EFE6] hover:bg-[#F3EFE6]/10"
               >
                 메일로 바로 문의
               </a>

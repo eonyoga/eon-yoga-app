@@ -40,14 +40,14 @@ export default function SiteHeader() {
       className={`fixed inset-x-0 top-0 z-40 border-b transition-colors duration-300 ${
         solid
           ? 'border-ink/10 bg-cream/90 text-ink backdrop-blur-md'
-          : 'border-transparent bg-transparent text-cream'
+          : 'border-transparent bg-transparent text-[#F3EFE6]'
       }`}
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-10">
         <button
           type="button"
           onClick={() => setOpen((v) => !v)}
-          className={`-ml-1 p-2 md:hidden ${solid ? 'text-ink' : 'text-cream'}`}
+          className={`-ml-1 p-2 md:hidden ${solid ? 'text-ink' : 'text-[#F3EFE6]'}`}
           aria-label={open ? '메뉴 닫기' : '메뉴 열기'}
           aria-expanded={open}
           aria-controls="mobile-menu"
@@ -62,15 +62,15 @@ export default function SiteHeader() {
               to={item.to}
               className={({ isActive }) =>
                 `whitespace-nowrap border-l px-4 text-[12.5px] tracking-[0.04em] transition-colors first:border-l-0 first:pl-0 ${
-                  solid ? 'border-ink/15' : 'border-cream/30'
+                  solid ? 'border-ink/15' : 'border-[#F3EFE6]/30'
                 } ${
                   isActive
                     ? solid
                       ? 'font-medium text-sage'
-                      : 'font-medium text-cream'
+                      : 'font-medium text-[#F3EFE6]'
                     : solid
-                      ? 'text-ink/65 hover:text-sage'
-                      : 'text-cream/75 hover:text-cream'
+                      ? 'text-ink/70 hover:text-sage'
+                      : 'text-[#F3EFE6]/75 hover:text-[#F3EFE6]'
                 }`
               }
             >
@@ -82,7 +82,7 @@ export default function SiteHeader() {
         <Link
           to="/"
           className={`shrink-0 border-r pr-3 text-[13px] font-medium tracking-[0.2em] transition-colors ${
-            solid ? 'border-sage text-ink hover:text-sage' : 'border-cream/70 text-cream'
+            solid ? 'border-sage text-ink hover:text-sage' : 'border-[#F3EFE6]/70 text-[#F3EFE6]'
           }`}
           aria-label="언요가 홈으로 이동"
         >

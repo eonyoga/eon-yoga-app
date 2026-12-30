@@ -131,7 +131,7 @@ export default function CasesPage() {
                   imgClassName={`aspect-[4/3] w-full object-cover ${TONE_IMG}`}
                 />
                 <div
-                  className="pointer-events-none absolute inset-0 bg-[#f6f1e7]/10 mix-blend-multiply"
+                  className="pointer-events-none absolute inset-0 bg-[#1D2D23]/12"
                   aria-hidden
                 />
               </div>
@@ -206,7 +206,7 @@ export default function CasesPage() {
                       imgClassName={`aspect-[3/4] object-cover ${TONE_IMG}`}
                     />
                     <div
-                      className="pointer-events-none absolute inset-0 bg-[#f6f1e7]/10 mix-blend-multiply"
+                      className="pointer-events-none absolute inset-0 bg-[#1D2D23]/12"
                       aria-hidden
                     />
                   </div>

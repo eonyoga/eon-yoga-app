@@ -194,7 +194,7 @@ export default function AboutPage() {
             width={1364}
             height={498}
             loading="lazy"
-            className="mx-auto w-full max-w-4xl mix-blend-multiply"
+            className="mx-auto w-full max-w-4xl brightness-0 invert opacity-90"
           />
         </div>
         <div className="mt-12 flex justify-center">

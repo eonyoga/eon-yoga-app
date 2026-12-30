@@ -4,15 +4,15 @@ export default {
   theme: {
     extend: {
       colors: {
-        cream: '#FCF9F4',
-        'cream-soft': '#F7F2E9',
-        ink: '#1E2420',
+        cream: '#1D2D23',
+        'cream-soft': '#24382C',
+        ink: '#F3EFE6',
         sage: {
-          DEFAULT: '#4D6654',
-          deep: '#3C5143',
-          soft: '#7A9480',
-          light: '#9BC0A4',
-          ink: '#1E2420',
+          DEFAULT: '#9BC0A4',
+          deep: '#B8D6BF',
+          soft: '#87AA90',
+          light: '#CBE0D0',
+          ink: '#1D2D23',
         },
       },
       fontFamily: {
