@@ -188,14 +188,16 @@ export default function AboutPage() {
           함께한 기업 · 기관
         </h2>
         <div className="mt-10">
+          <div className="bg-[#FAF7F2] px-6 py-8 sm:px-12 sm:py-10">
           <img
-            src={asset('images/trusted-by.png')}
+            src={asset('images/trusted-by-color.png')}
             alt="언요가와 함께한 다수 기업·기관의 로고 벽"
             width={1364}
             height={498}
             loading="lazy"
-            className="mx-auto w-full max-w-4xl brightness-0 invert opacity-90"
+            className="mx-auto w-full max-w-4xl"
           />
+          </div>
         </div>
         <div className="mt-12 flex justify-center">
           <Link
