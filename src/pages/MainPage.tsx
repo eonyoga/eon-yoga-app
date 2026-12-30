@@ -58,7 +58,7 @@ export default function MainPage() {
           alt={HERO_PHOTO.alt}
           tone="ivory"
           loading="eager"
-          className="absolute inset-0"
+          className="eon-drop absolute inset-0"
           imgClassName="h-full w-full object-cover object-[65%_50%]"
           markClassName="h-11 sm:h-16"
           rounded={false}

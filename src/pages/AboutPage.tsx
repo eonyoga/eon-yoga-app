@@ -22,7 +22,7 @@ export default function AboutPage() {
           src={asset(PROFILE_PHOTO.src)}
           alt={PROFILE_PHOTO.alt}
           loading="eager"
-          className="absolute inset-0 h-full w-full object-cover object-[50%_22%] saturate-[0.78] contrast-[0.98]"
+          className="eon-drop absolute inset-0 h-full w-full object-cover object-[50%_22%] saturate-[0.78] contrast-[0.98]"
         />
         <div
           className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#1E2420]/55 via-[#1E2420]/10 to-transparent"

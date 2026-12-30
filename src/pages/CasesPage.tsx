@@ -75,7 +75,8 @@ export default function CasesPage() {
                     key={photo.src}
                     type="button"
                     onClick={() => setSelectedIndex(index)}
-                    className={`group w-full rounded-2xl border p-4 text-left transition-all ${
+                    style={{ animationDelay: `${Math.min(index, 10) * 55}ms` }}
+                    className={`eon-drop group w-full rounded-2xl border p-4 text-left transition-all ${
                       isSelected
                         ? 'border-sage bg-sage/[0.06] shadow-sm'
                         : 'border-ink/10 bg-cream-soft/80 hover:border-sage/35 hover:bg-cream-soft'
@@ -117,7 +118,10 @@ export default function CasesPage() {
 
             {/* 오른쪽: 큰 라운드 메인 사진 + 하단 2컬럼 설명 */}
             <article className="order-1 lg:order-2 lg:col-span-8 lg:sticky lg:top-28">
-              <div className="relative overflow-hidden rounded-2xl bg-cream-soft">
+              <div
+                key={active.src}
+                className="eon-drop relative overflow-hidden rounded-2xl bg-cream-soft"
+              >
                 <WatermarkedPhoto
                   src={active.src}
                   alt={active.alt}
@@ -189,7 +193,8 @@ export default function CasesPage() {
                     setView('list')
                     window.scrollTo({ top: 0, behavior: 'smooth' })
                   }}
-                  className="group text-left"
+                  style={{ animationDelay: `${Math.min(index, 12) * 55}ms` }}
+                  className="eon-drop group text-left"
                 >
                   <div className="relative overflow-hidden rounded-2xl bg-cream-soft">
                     <WatermarkedPhoto
