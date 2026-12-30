@@ -103,11 +103,11 @@ export default function MainPage() {
       {/* ── 01 OUR CLIENTS ───────────────────────────────── */}
       <section aria-labelledby="clients-heading">
         <div className="mx-auto max-w-6xl px-5 py-20 sm:px-10 sm:py-28">
-          <SectionHead no="01" label="OUR CLIENTS" title={<span id="clients-heading">함께한 기업 · 기관 20곳</span>} />
+          <SectionHead no="01" label="OUR CLIENTS" title={<span id="clients-heading">함께한 기업 · 기관</span>} />
           <div className="mt-10 sm:mt-12">
             <img
               src={asset('images/trusted-by.png')}
-              alt="언요가와 함께한 기업·기관 20곳의 로고 벽"
+              alt="언요가와 함께한 다수 기업·기관의 로고 벽"
               width={1364}
               height={498}
               loading="eager"

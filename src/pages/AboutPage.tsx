@@ -45,7 +45,7 @@ export default function AboutPage() {
           <div className="mt-10 sm:mt-12">
             <img
               src={asset('images/trusted-by.png')}
-              alt="언요가와 함께한 기업·기관 20곳의 로고 벽"
+              alt="언요가와 함께한 다수 기업·기관의 로고 벽"
               width={1364}
               height={498}
               loading="lazy"
@@ -75,7 +75,7 @@ export default function AboutPage() {
                 언요가(EON YOGA) 대표 박혜빈
               </h3>
               <p className="mt-2 text-[12.5px] tracking-[0.1em] text-sage-soft">
-                7년 차 요가 · 명상 · 싱잉볼 안내자
+                8년 차 요가 · 명상 · 싱잉볼 안내자
               </p>
 
               <div className="mt-8 grid grid-cols-3 gap-4 border-y border-ink/10 py-6">

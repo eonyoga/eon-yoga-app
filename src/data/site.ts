@@ -158,12 +158,12 @@ export const STEPS = [
 
 export const STATS = [
   { value: '1,000', unit: '시간+', label: '누적 출강' },
-  { value: '20', unit: '여 곳', label: '기업·공공기관 출강' },
-  { value: '7', unit: '년 차', label: '요가·명상·싱잉볼 안내' },
+  { value: '다수', unit: '', label: '기업·기관 출강' },
+  { value: '8', unit: '년 차', label: '요가·명상·싱잉볼 안내' },
 ] as const
 
 export const TRUSTED_BY_SUMMARY =
-  '삼성생명 · 하나카드 · NHN · 우아한형제들 · 롯데백화점 · 더현대 · 해양수산부 · 경찰병원 등 20여 곳의 기업·공공기관과 함께했습니다.'
+  '삼성생명 · 하나카드 · NHN · 우아한형제들 · 롯데백화점 · 더현대 · 해양수산부 · 경찰병원 등 다수의 기업·기관과 함께했습니다.'
 
 export const EDUCATION = ['원광디지털대학교 요가명상학과 졸업'] as const
 
@@ -186,7 +186,7 @@ export const CERTIFICATES = [
 
 export const CAREER_NOW = [
   { name: '송파문화원', period: '2023.12 ~' },
-  { name: '문정노인복지회관', period: '2025.12 ~' },
+  { name: '문정노인복지관', period: '2025.12 ~' },
   { name: '현대백화점 판교', period: '2025.08 ~' },
   { name: '소요요가 위례', period: '2024.02 ~' },
 ] as const
