@@ -20,14 +20,14 @@ type Tile = {
 const TILES: Tile[] = [
   { title: '수업 일정', description: '정기 수업·출강 일정', icon: CalendarDays },
   { title: '예약 신청', description: '신청 내역과 확인 상태', icon: ClipboardList },
-  { title: '리트릿', description: '소규모 리트릿 신청 관리', icon: Mountain },
+  { title: '리트릿', description: '워크숍·리트릿 신청 관리', icon: Mountain },
   { title: '출강 문의', description: '기관 문의·상담 내역', icon: Mail },
 ]
 
 const ROADMAP = [
   { title: '수업 · 예약 관리', description: '주간 수업과 예약 신청을 한곳에서 확인하고 관리합니다.' },
   { title: 'Supabase 로그인 · DB 연동', description: '관리자 로그인과 실제 데이터 저장을 연결합니다.' },
-  { title: '리트릿 신청 관리', description: '소규모 리트릿 신청자와 입금 상태를 관리합니다.' },
+  { title: '리트릿 신청 관리', description: '워크숍·리트릿 신청자와 입금 상태를 관리합니다.' },
   { title: '출강 견적 · 정산', description: '기관별 견적서와 정산 내역을 정리합니다.' },
 ]
 
