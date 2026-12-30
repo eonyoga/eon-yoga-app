@@ -15,26 +15,32 @@ const SUMMARY_LINKS = [
   {
     no: '01',
     to: '/programs',
-    title: '프로그램 안내',
+    title: 'PROGRAMS · 프로그램',
     description:
       '신체 건강 · 스트레스 관리 및 명상 · 힐링 체험 · 친환경 라이프스타일, 네 가지 분야와 맞춤형 기획·운영',
   },
   {
     no: '02',
     to: '/about',
-    title: '언요가 소개',
+    title: 'ABOUT · 언요가 소개',
     description: '어디에서, 누가, 어떻게 운영하는가 — 세 가지 질문으로 보는 언요가',
   },
   {
     no: '03',
     to: '/cases',
-    title: '출강 사례',
+    title: 'CASES · 출강 사례',
     description: '사운드 배스 · 테라피 싱잉볼 · 야외 단체 명상, 출강 현장의 기록',
   },
   {
     no: '04',
+    to: '/process',
+    title: 'PROCESS · 진행 방식 · 절차',
+    description: '시간 · 공간 · 복장 안내와 문의부터 결과 정리까지의 네 단계 절차',
+  },
+  {
+    no: '05',
     to: '/faq',
-    title: '자주 묻는 질문',
+    title: 'FAQ · 자주 묻는 질문',
     description: '공간 · 복장 · 인원 · 예약 · 행정까지, 기업·기관 담당자가 가장 많이 묻는 15가지',
   },
 ] as const

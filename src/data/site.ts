@@ -11,7 +11,7 @@ export type SitePhoto = {
 }
 
 export const PROGRAM_HEADER = {
-  title: '기업·기관 웰니스 프로그램',
+  title: '프로그램',
   english: 'EON YOGA | Corporate & Institutional Wellness',
   intro: [
     '몸과 마음의 건강한 균형을 위한 웰니스 프로그램을 기획하고 운영합니다.',

@@ -4,11 +4,9 @@ import { PageIntro, SubHead } from '../components/ui'
 import WatermarkedPhoto from '../components/WatermarkedPhoto'
 import {
   CUSTOM_PROGRAM,
-  FORMATS,
   PROGRAM_GROUPS,
   PROGRAM_HEADER,
   PROGRAM_OUTRO,
-  STEPS,
 } from '../data/site'
 import { mailtoHref } from '../config/contact'
 
@@ -111,59 +109,6 @@ export default function ProgramsPage() {
             </div>
           </div>
         </section>
-
-        {/* 진행 방식 · 공간 안내 / 출강 진행 절차 */}
-        <div className="mt-16 grid grid-cols-1 gap-12 border-t border-ink/10 pt-12 lg:grid-cols-2">
-          <section aria-labelledby="format-heading">
-            <SubHead>FORMAT</SubHead>
-            <h2
-              id="format-heading"
-              className="mt-3 text-[22px] font-medium tracking-[-0.01em] text-ink sm:text-[26px]"
-            >
-              진행 방식 · 공간 안내
-            </h2>
-            <p className="mt-3 max-w-md text-[14px] leading-7 text-ink/60">
-              매트도, 요가복도 없이 지금 있는 공간에서 편하게 시작합니다.
-            </p>
-            <ul className="mt-6 space-y-5">
-              {FORMATS.map((item) => (
-                <li key={item.en} className="border-t border-ink/10 pt-5">
-                  <p className="text-[13.5px] tracking-[0.04em] text-ink">
-                    <span className="mr-2 text-[10.5px] tracking-[0.2em] text-sage-soft">
-                      {item.en}
-                    </span>
-                    {item.label}
-                  </p>
-                  <p className="mt-1.5 text-[13.5px] leading-7 text-ink/60">{item.body}</p>
-                </li>
-              ))}
-            </ul>
-          </section>
-
-          <section aria-labelledby="process-heading">
-            <SubHead>PROCESS</SubHead>
-            <h2
-              id="process-heading"
-              className="mt-3 text-[22px] font-medium tracking-[-0.01em] text-ink sm:text-[26px]"
-            >
-              출강 진행 절차
-            </h2>
-            <p className="mt-3 max-w-md text-[14px] leading-7 text-ink/60">
-              문의부터 결과 정리까지, 네 단계로 함께합니다.
-            </p>
-            <ol className="mt-6 space-y-5">
-              {STEPS.map((step) => (
-                <li key={step.no} className="flex gap-4 border-t border-ink/10 pt-5">
-                  <span className="text-[12px] tracking-[0.16em] text-sage-soft">{step.no}</span>
-                  <div>
-                    <p className="text-[13.5px] font-medium text-ink">{step.title}</p>
-                    <p className="mt-1.5 text-[13.5px] leading-7 text-ink/60">{step.body}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
-          </section>
-        </div>
 
         {/* 마무리 카피 */}
         <section className="mt-16 border-t border-ink/10 pt-12" aria-labelledby="outro-heading">

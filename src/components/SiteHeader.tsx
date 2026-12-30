@@ -3,12 +3,12 @@ import { Link, NavLink, useLocation } from 'react-router-dom'
 import { Menu, X } from 'lucide-react'
 
 const NAV_ITEMS = [
-  { to: '/about', label: '언요가 소개' },
-  { to: '/programs', label: '기업·기관 프로그램' },
-  { to: '/process', label: '진행 방식 · 절차' },
-  { to: '/cases', label: '출강 사례' },
-  { to: '/faq', label: '자주 묻는 질문' },
-  { to: '/contact', label: '강의 및 협업 문의' },
+  { to: '/programs', label: 'PROGRAMS' },
+  { to: '/about', label: 'ABOUT' },
+  { to: '/cases', label: 'CASES' },
+  { to: '/process', label: 'PROCESS' },
+  { to: '/faq', label: 'FAQ' },
+  { to: '/contact', label: 'CONTACT' },
 ] as const
 
 /**
