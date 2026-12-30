@@ -100,7 +100,7 @@ export default function CasesPage() {
                         width={64}
                         height={64}
                         loading="lazy"
-                        className="h-14 w-14 shrink-0 rounded-xl object-cover saturate-[0.72] sepia-[0.12]"
+                        className="h-14 w-14 shrink-0 object-cover saturate-[0.72] sepia-[0.12]"
                       />
                       <div className="min-w-0">
                         <p className="truncate text-[14.5px] font-medium leading-snug text-ink">
@@ -120,7 +120,7 @@ export default function CasesPage() {
             <article className="order-1 lg:order-2 lg:col-span-8 lg:sticky lg:top-28">
               <div
                 key={active.src}
-                className="eon-drop relative overflow-hidden rounded-2xl bg-cream-soft"
+                className="eon-drop relative overflow-hidden bg-cream-soft"
               >
                 <WatermarkedPhoto
                   src={active.src}
@@ -131,7 +131,7 @@ export default function CasesPage() {
                   imgClassName={`aspect-[4/3] w-full object-cover ${TONE_IMG}`}
                 />
                 <div
-                  className="pointer-events-none absolute inset-0 rounded-2xl bg-[#f6f1e7]/10 mix-blend-multiply"
+                  className="pointer-events-none absolute inset-0 bg-[#f6f1e7]/10 mix-blend-multiply"
                   aria-hidden
                 />
               </div>
@@ -196,7 +196,7 @@ export default function CasesPage() {
                   style={{ animationDelay: `${Math.min(index, 12) * 55}ms` }}
                   className="eon-drop group text-left"
                 >
-                  <div className="relative overflow-hidden rounded-2xl bg-cream-soft">
+                  <div className="relative overflow-hidden bg-cream-soft">
                     <WatermarkedPhoto
                       src={photo.src}
                       alt={photo.alt}
@@ -206,7 +206,7 @@ export default function CasesPage() {
                       imgClassName={`aspect-[3/4] object-cover ${TONE_IMG}`}
                     />
                     <div
-                      className="pointer-events-none absolute inset-0 rounded-2xl bg-[#f6f1e7]/10 mix-blend-multiply"
+                      className="pointer-events-none absolute inset-0 bg-[#f6f1e7]/10 mix-blend-multiply"
                       aria-hidden
                     />
                   </div>
