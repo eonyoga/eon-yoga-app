@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-cream font-sans text-sage-ink antialiased;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    letter-spacing: -0.01em;
+  }
+
+  ::selection {
+    background-color: #4d6654;
+    color: #fcf9f4;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
