@@ -24,7 +24,7 @@ export default function ProgramsPage() {
         <WatermarkedPhoto
           src="images/cases/program-02-sound.jpg"
           alt="싱잉볼과 크리스탈 볼이 놓인 고요한 사운드 배스 수업 현장"
-          tone="light"
+          tone="ivory"
           delayMs={80}
           imgClassName="aspect-[16/9] max-h-[420px] w-full object-cover"
           markClassName="h-7 sm:h-8"
