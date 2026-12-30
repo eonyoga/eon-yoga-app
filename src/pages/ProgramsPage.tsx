@@ -4,7 +4,6 @@ import WatermarkedPhoto from '../components/WatermarkedPhoto'
 import {
   CUSTOM_PROGRAM,
   PROGRAM_GROUPS,
-  PROGRAM_HEADER,
   PROGRAM_OUTRO,
 } from '../data/site'
 import { CONTACT, mailtoHref } from '../config/contact'
@@ -17,30 +16,11 @@ export default function ProgramsPage() {
 
   return (
     <div className="mx-auto max-w-6xl px-5 pb-28 pt-28 sm:px-10 sm:pb-36 sm:pt-36">
-      {/* 상단 에디토리얼 오프닝 */}
-      <header className="border-b border-ink/15 pb-12 sm:pb-16">
-        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end lg:gap-12">
-          <div className="lg:col-span-6">
-            <h1 className="text-[40px] font-medium leading-[1.08] tracking-[-0.03em] text-ink sm:text-[60px]">
-              {PROGRAM_HEADER.title}
-            </h1>
-            <p className="mt-4 text-[11px] tracking-[0.22em] text-sage-soft uppercase">
-              {PROGRAM_HEADER.english}
-            </p>
-          </div>
-          <div className="space-y-3 lg:col-span-6 lg:pb-1">
-            <p className="text-[17px] font-normal leading-8 text-ink sm:text-[19px]">
-              {PROGRAM_HEADER.intro[0]}
-            </p>
-            <p className="text-[14px] leading-7 text-ink/65">{PROGRAM_HEADER.intro[1]}</p>
-            <p className="text-[14px] leading-7 text-ink/65">{PROGRAM_HEADER.intro[2]}</p>
-          </div>
-        </div>
-
-        {/* 4대 프로그램 퀵 네비게이션 */}
+      {/* 4대 프로그램 퀵 네비게이션 */}
+      <header className="border-b border-ink/15 pb-10 sm:pb-12">
         <nav
           aria-label="프로그램 분야 바로가기"
-          className="mt-12 grid grid-cols-2 gap-px border border-ink/15 bg-ink/15 sm:grid-cols-4"
+          className="grid grid-cols-2 gap-px border border-ink/15 bg-ink/15 sm:grid-cols-4"
         >
           {PROGRAM_GROUPS.map((group) => (
             <button
