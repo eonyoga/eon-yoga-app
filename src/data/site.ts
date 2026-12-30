@@ -12,50 +12,108 @@ export const NAV = [
   { id: 'format', label: '진행 방식' },
   { id: 'process', label: '절차' },
   { id: 'about', label: '소개' },
+  { id: 'cases', label: '출강 사례' },
   { id: 'faq', label: 'FAQ' },
 ] as const
 
-export const PROGRAMS = [
+export const PROGRAM_HEADER = {
+  title: '기업·기관 웰니스 프로그램',
+  english: 'EON YOGA | Corporate & Institutional Wellness',
+  intro: [
+    '몸과 마음의 건강한 균형을 위한 웰니스 프로그램을 기획하고 운영합니다.',
+    '언요가는 요가와 명상을 기반으로 기업 임직원, 공공기관 및 다양한 조직의 특성과 운영 목적에 맞춘 웰니스 프로그램을 제안합니다.',
+    '신체 건강 증진부터 스트레스 관리, 감각 체험, 건강한 생활습관까지 일상에 건강한 쉼과 활력을 더합니다.',
+  ],
+} as const
+
+export const PROGRAM_GROUPS = [
   {
     no: '01',
-    title: '소리 휴가',
-    subtitle: '싱잉볼 사운드 배스 & 명상',
-    keyword: '싱잉볼',
+    title: '신체 건강 프로그램',
+    en: 'BODY & MOVEMENT',
     description:
-      '말없이 누워 듣기만 하는 사운드 낮잠. 싱잉볼의 깊은 울림으로 복잡한 생각과 몸의 긴장을 가라앉히는, 가장 깊은 60분의 휴식입니다.',
+      '일상 속 신체 긴장을 완화하고 건강한 움직임과 균형 잡힌 신체 활동을 돕는 프로그램입니다.',
+    items: [
+      '체어 요가 및 오피스 스트레칭',
+      '매트 필라테스 및 코어 운동',
+      '테라피 요가 및 회복 요가',
+      '인요가 및 릴렉싱 요가',
+      '시니어 요가 및 밸런스 운동',
+    ],
   },
   {
     no: '02',
-    title: '디지털 디톡스 · 다도 & 사운드 리셋',
-    subtitle: '의자에 앉아 차 한 잔, 사무실에서 이어지는 쉼',
-    keyword: '차',
+    title: '스트레스 관리 및 명상 프로그램',
+    en: 'MENTAL WELLNESS',
     description:
-      '의자에 앉아 차를 우려 마시며 호흡을 고르고, 싱잉볼의 소리로 하루를 리셋하는 다도 리추얼. 평상복 그대로, 기존 회의실에서 진행합니다.',
+      '호흡과 명상을 통해 자신을 돌아보고, 바쁜 일상 속 몸과 마음의 휴식을 경험하는 프로그램입니다.',
+    items: [
+      '마음챙김 및 호흡 명상',
+      '싱잉볼 사운드 테라피',
+      '싱잉볼 사운드배스',
+      '스트레스 관리 및 자기 돌봄',
+      '바디스캔 및 워킹 명상',
+    ],
   },
   {
     no: '03',
-    title: '체형·자세 리셋 테라피 요가',
-    subtitle: '전·후 자세 체크 · 정렬 요가 · 싱잉볼 쿨다운',
-    keyword: '요가',
+    title: '힐링 체험 및 취미 프로그램',
+    en: 'SENSORY & CREATIVE EXPERIENCE',
     description:
-      '전·후 자세 체크로 몸의 균형을 살피고, 정렬 요가와 싱잉볼 쿨다운으로 마무리합니다. 내일 이어 갈 3분 루틴까지 함께 남깁니다.',
+      '향기, 소리, 차, 창작 활동 등 다양한 감각을 활용하여 새로운 경험과 즐거움을 제공하는 참여형 프로그램입니다.',
+    items: [
+      '아로마 롤온 및 향기 만들기',
+      '티 블렌딩 및 차 명상',
+      '만다라 그리기 및 컬러링',
+      '감정 카드 및 자기성찰 글쓰기',
+      '싱잉볼 사운드 체험',
+    ],
   },
   {
     no: '04',
-    title: '오늘, 내 마음의 온도',
-    subtitle: '감정 이완 & 호흡 — 차명상 · 요가 · 감정 · 싱잉볼',
-    keyword: '감정',
+    title: '건강한 생활 및 친환경 체험 프로그램',
+    en: 'HEALTHY & SUSTAINABLE LIFESTYLE',
     description:
-      '차명상과 요가, 감정 공부, 싱잉볼 테라피로 오늘의 마음을 알아차리고 가라앉히는 정서 회복 리추얼. 원데이 또는 4회차 시리즈로 진행합니다.',
+      '건강한 식생활과 지속가능한 생활습관을 탐색하고 일상에서 실천할 수 있는 라이프스타일 프로그램입니다.',
+    items: [
+      '비건 식생활 및 건강한 음식 체험',
+      '천연 염색 및 에코 프린팅',
+      '친환경 생활용품 만들기',
+      '슬로우 라이프 및 자기 돌봄',
+      '디지털 디톡스 및 일상 리추얼',
+    ],
   },
-  {
-    no: '05',
-    title: '브랜드·스페셜 리추얼',
-    subtitle: '소규모 리트릿 & 협업',
-    keyword: '협업',
-    description:
-      '자연 속 1박 2일 소규모 리트릿부터 브랜드 행사·협업 리추얼까지. 그 공간과 이야기에 맞는 특별한 웰니스 경험을 함께 설계합니다.',
+] as const
+
+export const CUSTOM_PROGRAM = {
+  title: '맞춤형 프로그램 기획 및 운영',
+  description: '기업과 기관의 운영 목적, 참여 대상, 공간 및 인원에 따라 프로그램을 맞춤 구성합니다.',
+  fields: {
+    label: '운영 분야',
+    items: [
+      '기업 임직원 복지 및 건강 증진',
+      '조직문화 활성화 및 팀빌딩',
+      '기업 행사 및 브랜드 협업',
+      '공공기관 및 지역사회 프로그램',
+      '정기 출강 및 맞춤형 웰니스 워크숍',
+    ],
   },
+  formats: {
+    label: '운영 형태',
+    items: [
+      '원데이 클래스',
+      '정기 출강 프로그램',
+      '다회차 교육 프로그램',
+      '사내 웰니스 데이',
+      '반일·종일 웰니스 프로그램',
+    ],
+  },
+} as const
+
+export const PROGRAM_OUTRO = [
+  '건강한 쉼을 만드는 경험, 언요가와 함께하세요.',
+  '기업과 기관의 목적에 맞는 웰니스 프로그램을 제안합니다.',
+  '강의 및 협업 문의 | EON YOGA',
 ] as const
 
 export const FORMATS = [
@@ -110,10 +168,56 @@ export const STATS = [
   { value: '7', unit: '년 차', label: '요가·명상·싱잉볼 안내' },
 ] as const
 
-export const CREDENTIALS = [
+export const TRUSTED_BY_SUMMARY =
+  '삼성생명 · 하나카드 · NHN · 우아한형제들 · 롯데백화점 · 더현대 · 해양수산부 · 경찰병원 등 20여 곳의 기업·공공기관과 함께했습니다.'
+
+export const EDUCATION = ['원광디지털대학교 요가명상학과 졸업'] as const
+
+export const CERTIFICATES = [
   'Yoga Alliance RYT 200',
-  'Sound Healing/Meditation Advanced (Nepal)',
-  '원광디지털대학교 요가명상학과 졸업',
+  'LOTUS mindful Sound Healing Advanced (Nepal)',
+  'Yoga Kula Practical Singing Bowl',
+  'America Yoga Hatha & Healing TTC 200',
+  'Truth Yoga Ashtanga RYS 200',
+  'Truth Yoga Vinyasa',
+  'Agast Yoga YIN Yoga',
+  'Siddhi Yoga Restorative Yoga',
+  'Siddhi Yoga Ayurveda',
+  'America Yoga Mat-Pilates',
+  '청담 Best Pilates 기구 필라테스',
+  'America Yoga Balance',
+  '원광디지털대학교 시니어요가',
+  'KYF Emboring Yoga',
+] as const
+
+export const CAREER_NOW = [
+  { name: '송파문화원', period: '2023.12 ~' },
+  { name: '문정노인복지회관', period: '2025.12 ~' },
+  { name: '현대백화점 판교', period: '2025.08 ~' },
+  { name: '소요요가 위례', period: '2024.02 ~' },
+] as const
+
+export const CAREER_BEFORE = [
+  'UB1 Yoga 석촌·송파·거여점',
+  '아메리카요가 문정점',
+  '(사)한국자연치유요가협회',
+  '갤러리아 · 롯데백화점 문화센터',
+  '우아한형제들 · 삼성생명 등 기업 출강',
+] as const
+
+export const FIELD_PHOTOS = [
+  {
+    src: 'images/field-01-soundbath.jpg',
+    alt: '스튜디오에서 진행한 싱잉볼 사운드 배스 수업 현장',
+  },
+  {
+    src: 'images/field-02-therapy.jpg',
+    alt: '참여자에게 싱잉볼을 올려 진행하는 테라피 수업 현장',
+  },
+  {
+    src: 'images/field-03-rooftop.jpg',
+    alt: '야외 공간에서 진행한 단체 사운드 명상 수업 현장',
+  },
 ] as const
 
 export const FAQS = [
