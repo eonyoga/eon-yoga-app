@@ -14,16 +14,16 @@ const HERO_PHOTO = {
 const SUMMARY_LINKS = [
   {
     no: '01',
+    to: '/about',
+    title: 'ABOUT · 언요가 소개',
+    description: '어디에서, 누가, 어떻게 운영하는가 — 세 가지 질문으로 보는 언요가',
+  },
+  {
+    no: '02',
     to: '/programs',
     title: 'PROGRAMS · 프로그램',
     description:
       '신체 건강 · 스트레스 관리 및 명상 · 힐링 체험 · 친환경 라이프스타일, 네 가지 분야와 맞춤형 기획·운영',
-  },
-  {
-    no: '02',
-    to: '/about',
-    title: 'ABOUT · 언요가 소개',
-    description: '어디에서, 누가, 어떻게 운영하는가 — 세 가지 질문으로 보는 언요가',
   },
   {
     no: '03',
@@ -58,7 +58,7 @@ export default function MainPage() {
           alt={HERO_PHOTO.alt}
           tone="ivory"
           loading="eager"
-          className="eon-drop absolute inset-0"
+          className="absolute inset-0"
           imgClassName="h-full w-full object-cover object-[65%_50%]"
           markClassName="h-11 sm:h-16"
           rounded={false}

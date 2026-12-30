@@ -19,12 +19,13 @@ type WatermarkedPhotoProps = Omit<SitePhoto, 'caption'> & {
   overlay?: ReactNode
   /** 모서리 라운드 처리 여부 (기본: true, 풀블리드 히어로는 false) */
   rounded?: boolean
+  /** 위에서 아래로 떨어지는 모션 지연(ms) */
+  delayMs?: number
 }
 
 /**
  * 사이트의 모든 사진은 이 컴포넌트로 감싸면
- * 오른쪽 아래에 투명 EON 심볼 워터마크가 자동으로 겹쳐 표시됩니다.
- * (새 사진을 추가할 때도 이 컴포넌트만 쓰면 됩니다.)
+ * 오른쪽 아래에 투명 EON 심볼 워터마크와 부드러운 drop-in 모션이 자동으로 적용됩니다.
  */
 export default function WatermarkedPhoto({
   src,
@@ -39,11 +40,15 @@ export default function WatermarkedPhoto({
   markClassName = 'h-[11%]',
   overlay,
   rounded = true,
+  delayMs = 0,
 }: WatermarkedPhotoProps) {
   const markSrc = asset(tone === 'ivory' ? 'images/eon-watermark-ivory.png' : 'images/eon-watermark-green.png')
 
   return (
-    <span className={`block ${className}`}>
+    <span
+      className={`eon-drop block ${className}`}
+      style={delayMs ? { animationDelay: `${delayMs}ms` } : undefined}
+    >
       <span className={`relative block h-full w-full overflow-hidden ${rounded ? 'rounded-2xl' : ''}`}>
         <img
           src={asset(src)}

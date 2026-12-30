@@ -29,7 +29,7 @@ export default function ProgramsPage() {
 
         {/* 4개 분야 — 큰 번호 01–04 + 현장 사진 + 헤어라인 */}
         <div className="mt-14">
-          {PROGRAM_GROUPS.map((group) => (
+          {PROGRAM_GROUPS.map((group, index) => (
             <article
               key={group.no}
               className="grid grid-cols-1 gap-x-8 gap-y-6 border-t border-ink/10 py-10 sm:grid-cols-12 sm:items-start"
@@ -39,6 +39,7 @@ export default function ProgramsPage() {
                   src={group.image}
                   alt={group.imageAlt}
                   tone={group.imageTone}
+                  delayMs={index * 90}
                   imgClassName="aspect-[4/3] w-full object-cover"
                   markClassName="h-7 sm:h-8"
                 />

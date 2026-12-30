@@ -3,8 +3,8 @@ import { Link, NavLink, useLocation } from 'react-router-dom'
 import { Menu, X } from 'lucide-react'
 
 const NAV_ITEMS = [
-  { to: '/programs', label: 'PROGRAMS' },
   { to: '/about', label: 'ABOUT' },
+  { to: '/programs', label: 'PROGRAMS' },
   { to: '/cases', label: 'CASES' },
   { to: '/process', label: 'PROCESS' },
   { to: '/faq', label: 'FAQ' },
