@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { asset } from '../lib/paths'
 import type { PhotoTone, SitePhoto } from '../data/site'
 
@@ -43,19 +43,30 @@ export default function WatermarkedPhoto({
   delayMs = 0,
 }: WatermarkedPhotoProps) {
   const markSrc = asset(tone === 'ivory' ? 'images/eon-watermark-ivory.png' : 'images/eon-watermark-green.png')
+  const imgRef = useRef<HTMLImageElement | null>(null)
+  const [loaded, setLoaded] = useState(false)
+
+  useEffect(() => {
+    setLoaded(false)
+    if (imgRef.current?.complete) setLoaded(true)
+  }, [src])
 
   return (
     <span
-      className={`eon-drop block ${className}`}
+      key={src}
+      className={`${loaded ? 'eon-drop' : 'opacity-0'} block ${className}`}
       style={delayMs ? { animationDelay: `${delayMs}ms` } : undefined}
     >
       <span className={`relative block h-full w-full overflow-hidden ${rounded ? 'rounded-2xl' : ''}`}>
         <img
+          ref={imgRef}
           src={asset(src)}
           alt={alt}
           width={width}
           height={height}
           loading={loading}
+          onLoad={() => setLoaded(true)}
+          onError={() => setLoaded(true)}
           className={`block w-full ${imgClassName}`}
         />
         {overlay}

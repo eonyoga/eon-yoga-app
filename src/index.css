@@ -28,23 +28,19 @@
 @keyframes eon-drop-in {
   0% {
     opacity: 0;
-    transform: translateY(-28px);
+    transform: translateY(-88px) scale(1.015);
+  }
+  25% {
+    opacity: 1;
   }
   100% {
     opacity: 1;
-    transform: translateY(0);
+    transform: translateY(0) scale(1);
   }
 }
 
 .eon-drop {
   opacity: 0;
-  animation: eon-drop-in 0.78s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .eon-drop {
-    opacity: 1;
-    animation: none;
-    transform: none;
-  }
+  will-change: transform, opacity;
+  animation: eon-drop-in 1.05s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
