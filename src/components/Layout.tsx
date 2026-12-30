@@ -6,7 +6,6 @@ import SiteFooter from './SiteFooter'
 
 export default function Layout() {
   const { pathname } = useLocation()
-  const isAbout = pathname === '/about'
 
   useEffect(() => {
     window.scrollTo(0, 0)
@@ -16,13 +15,11 @@ export default function Layout() {
     <div className="relative flex min-h-screen flex-col bg-cream text-ink">
       <div
         aria-hidden
-        className={`pointer-events-none fixed inset-0 z-0 mix-blend-luminosity ${
-          isAbout ? 'opacity-[0.20]' : 'opacity-[0.11]'
-        }`}
+        className="pointer-events-none fixed inset-0 z-0 opacity-[0.20] mix-blend-luminosity"
         style={{
-          backgroundImage: `url(${asset(isAbout ? 'images/about-bg.jpg' : 'images/cases/case-rose-waterbowl.jpg')})`,
+          backgroundImage: `url(${asset('images/about-bg.jpg')})`,
           backgroundSize: 'cover',
-          backgroundPosition: isAbout ? 'center bottom' : 'center',
+          backgroundPosition: 'center bottom',
         }}
       />
       <div className="relative z-10 flex min-h-screen flex-col">
