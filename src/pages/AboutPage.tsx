@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
-import { PageIntro, SubHead } from '../components/ui'
+import { SubHead } from '../components/ui'
 import WatermarkedPhoto from '../components/WatermarkedPhoto'
 import {
   CAREER_NARRATIVE,
@@ -28,17 +28,19 @@ function BlockHead({ id, title }: { id: string; title: string }) {
 export default function AboutPage() {
   return (
     <>
-      <PageIntro
-        no="01"
-        en="ABOUT"
-        title="언요가 소개"
-      />
+      <div className="mx-auto max-w-6xl px-5 pb-24 pt-28 sm:px-10 sm:pb-32 sm:pt-36">
+        <div className="mb-10 flex items-center">
+          <img
+            src={asset('images/eon-watermark-ivory.png')}
+            alt="EON YOGA"
+            className="h-12 w-auto object-contain sm:h-16"
+          />
+        </div>
 
-      <div className="mx-auto max-w-6xl px-5 pb-24 pt-14 sm:px-10 sm:pb-32 sm:pt-20">
         {/* 02. WHO LEADS */}
         <section aria-labelledby="about-instructor">
-          <BlockHead id="about-instructor" title="INSTRUCTOR" />
-          <div className="mt-10 grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="border-t border-ink/10 pt-8" id="about-instructor" />
+          <div className="mt-6 grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-4">
               <WatermarkedPhoto
                 src={PROFILE_PHOTO.src}
