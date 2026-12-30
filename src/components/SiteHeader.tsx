@@ -3,7 +3,6 @@ import { Link, NavLink, useLocation } from 'react-router-dom'
 import { Menu, X } from 'lucide-react'
 
 const NAV_ITEMS = [
-  { to: '/', label: 'Main', end: true },
   { to: '/about', label: '언요가 소개' },
   { to: '/programs', label: '기업·기관 프로그램' },
   { to: '/cases', label: '출강 사례' },
@@ -11,12 +10,16 @@ const NAV_ITEMS = [
   { to: '/contact', label: '강의 및 협업 문의' },
 ] as const
 
+/**
+ * 최종 하이브리드 헤더 — B안의 얇은 세로선(|)으로 구획된 미니멀 바를
+ * A안의 밝은 크림 배경에 얹었습니다.
+ * Main 탭에서는 히어로 위에 투명하게 떠 있다가, 스크롤하면 크림 반투명으로 바뀝니다.
+ */
 export default function SiteHeader() {
   const [open, setOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const { pathname } = useLocation()
 
-  // Main 탭에서는 히어로 위에 투명하게 떠 있다가, 스크롤하면 크림/세이지 솔리드로 바뀝니다.
   const isMain = pathname === '/'
   const solid = !isMain || scrolled
 
@@ -25,7 +28,7 @@ export default function SiteHeader() {
   }, [pathname])
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 32)
+    const onScroll = () => setScrolled(window.scrollY > 24)
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
     return () => window.removeEventListener('scroll', onScroll)
@@ -35,75 +38,49 @@ export default function SiteHeader() {
     <header
       className={`fixed inset-x-0 top-0 z-40 border-b transition-colors duration-300 ${
         solid
-          ? 'border-sage/15 bg-cream/95 text-sage-ink backdrop-blur-md'
+          ? 'border-ink/10 bg-cream/90 text-ink backdrop-blur-md'
           : 'border-transparent bg-transparent text-cream'
       }`}
     >
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-6 px-5 sm:px-8">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-10">
         <Link
           to="/"
-          className="flex shrink-0 flex-col items-start text-left leading-none"
-          aria-label="언요가 Main으로 이동"
+          className={`shrink-0 border-l pl-3 text-[13px] font-medium tracking-[0.2em] transition-colors ${
+            solid ? 'border-sage text-ink hover:text-sage' : 'border-cream/70 text-cream'
+          }`}
+          aria-label="언요가 홈으로 이동"
         >
-          <span className={`font-serif text-[19px] tracking-[0.22em] ${solid ? 'text-sage' : 'text-cream'}`}>
-            EON YOGA
-          </span>
-          <span
-            className={`mt-1 text-[8.5px] tracking-[0.34em] ${
-              solid ? 'text-sage-soft' : 'text-cream/70'
-            }`}
-          >
-            WELLNESS STUDIO
-          </span>
+          EON YOGA
         </Link>
 
-        <nav className="hidden items-center gap-x-5 lg:flex" aria-label="주요 탭">
-          {NAV_ITEMS.map((item) =>
-            item.to === '/contact' ? (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                className={({ isActive }) =>
-                  `whitespace-nowrap px-3.5 py-2.5 text-[12px] tracking-[0.04em] transition-colors ${
-                    solid
-                      ? isActive
-                        ? 'bg-sage-deep text-cream'
-                        : 'bg-sage text-cream hover:bg-sage-deep'
-                      : isActive
-                        ? 'bg-cream text-sage'
-                        : 'bg-cream/95 text-sage hover:bg-white'
-                  }`
-                }
-              >
-                {item.label}
-              </NavLink>
-            ) : (
-              <NavLink
-                key={item.to}
-                to={item.to}
-                end={'end' in item ? item.end : false}
-                className={({ isActive }) =>
-                  `whitespace-nowrap pb-0.5 text-[12.5px] tracking-[0.01em] transition-colors ${
-                    solid
-                      ? isActive
-                        ? 'border-b border-sage text-sage'
-                        : 'text-sage-ink/75 hover:text-sage'
-                      : isActive
-                        ? 'border-b border-sage-light text-sage-light'
-                        : 'text-cream/85 hover:text-cream'
-                  }`
-                }
-              >
-                {item.label}
-              </NavLink>
-            ),
-          )}
+        <nav className="hidden items-center md:flex" aria-label="주요 탭">
+          {NAV_ITEMS.map((item) => (
+            <NavLink
+              key={item.to}
+              to={item.to}
+              className={({ isActive }) =>
+                `whitespace-nowrap border-l px-4 text-[12.5px] tracking-[0.04em] transition-colors last:pr-0 ${
+                  solid ? 'border-ink/15' : 'border-cream/30'
+                } ${
+                  isActive
+                    ? solid
+                      ? 'font-medium text-sage'
+                      : 'font-medium text-cream'
+                    : solid
+                      ? 'text-ink/65 hover:text-sage'
+                      : 'text-cream/75 hover:text-cream'
+                }`
+              }
+            >
+              {item.label}
+            </NavLink>
+          ))}
         </nav>
 
         <button
           type="button"
           onClick={() => setOpen((v) => !v)}
-          className={`-mr-1 p-2 lg:hidden ${solid ? 'text-sage' : 'text-cream'}`}
+          className={`-mr-1 p-2 md:hidden ${solid ? 'text-ink' : 'text-cream'}`}
           aria-label={open ? '메뉴 닫기' : '메뉴 열기'}
           aria-expanded={open}
           aria-controls="mobile-menu"
@@ -113,28 +90,23 @@ export default function SiteHeader() {
       </div>
 
       {open && (
-        <div id="mobile-menu" className="border-t border-sage/15 bg-cream lg:hidden">
+        <div id="mobile-menu" className="border-t border-ink/10 bg-cream md:hidden">
           <nav className="mx-auto flex max-w-6xl flex-col px-5 py-2" aria-label="모바일 탭">
-            {NAV_ITEMS.filter((item) => item.to !== '/contact').map((item) => (
+            {NAV_ITEMS.map((item) => (
               <NavLink
                 key={item.to}
                 to={item.to}
-                end={'end' in item ? item.end : false}
                 className={({ isActive }) =>
-                  `border-b border-sage/10 py-3.5 text-[14px] tracking-wide ${
-                    isActive ? 'text-sage' : 'text-sage-ink/80'
+                  `border-b border-ink/10 border-l py-3.5 pl-4 text-[14px] tracking-wide last:border-b-0 ${
+                    isActive
+                      ? 'border-l-sage font-medium text-sage'
+                      : 'border-l-ink/20 text-ink/75'
                   }`
                 }
               >
                 {item.label}
               </NavLink>
             ))}
-            <NavLink
-              to="/contact"
-              className="my-4 inline-flex items-center justify-center bg-sage px-5 py-3.5 text-[13px] tracking-[0.1em] text-cream"
-            >
-              강의 및 협업 문의
-            </NavLink>
           </nav>
         </div>
       )}

@@ -9,7 +9,7 @@
   }
 
   body {
-    @apply bg-cream font-sans text-sage-ink antialiased;
+    @apply bg-cream font-sans text-ink antialiased;
     word-break: keep-all;
     overflow-wrap: anywhere;
     letter-spacing: -0.01em;
