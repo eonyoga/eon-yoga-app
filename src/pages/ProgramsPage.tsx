@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { ArrowUpRight } from 'lucide-react'
 import { PageIntro, SubHead } from '../components/ui'
+import WatermarkedPhoto from '../components/WatermarkedPhoto'
 import {
   CUSTOM_PROGRAM,
   FORMATS,
@@ -28,27 +29,38 @@ export default function ProgramsPage() {
           <p className="text-[14.5px] leading-7 text-ink/65">{PROGRAM_HEADER.intro[2]}</p>
         </div>
 
-        {/* 4개 분야 — 큰 번호 01–04 + 헤어라인 */}
+        {/* 4개 분야 — 큰 번호 01–04 + 현장 사진 + 헤어라인 */}
         <div className="mt-14">
           {PROGRAM_GROUPS.map((group) => (
             <article
               key={group.no}
-              className="grid grid-cols-1 gap-x-8 gap-y-4 border-t border-ink/10 py-10 sm:grid-cols-12"
+              className="grid grid-cols-1 gap-x-8 gap-y-6 border-t border-ink/10 py-10 sm:grid-cols-12 sm:items-start"
             >
-              <span
-                className="text-[44px] font-light leading-[0.85] tracking-[-0.04em] text-sage/30 sm:col-span-2 sm:text-[64px]"
-                aria-hidden
-              >
-                {group.no}
-              </span>
               <div className="sm:col-span-4">
-                <h2 className="text-[20px] font-medium leading-snug tracking-[-0.01em] text-ink sm:text-[24px]">
-                  {group.title}
-                </h2>
-                <p className="mt-2 text-[10.5px] tracking-[0.2em] text-sage-soft">{group.en}</p>
+                <WatermarkedPhoto
+                  src={group.image}
+                  alt={group.imageAlt}
+                  tone={group.imageTone}
+                  imgClassName="aspect-[4/3] w-full object-cover"
+                  markClassName="h-7 sm:h-8"
+                />
               </div>
-              <div className="sm:col-span-6">
-                <p className="text-[14.5px] leading-7 text-ink/65">{group.description}</p>
+              <div className="sm:col-span-8">
+                <div className="flex items-baseline gap-4">
+                  <span
+                    className="text-[36px] font-light leading-[0.85] tracking-[-0.04em] text-sage/35 sm:text-[48px]"
+                    aria-hidden
+                  >
+                    {group.no}
+                  </span>
+                  <div>
+                    <h2 className="text-[20px] font-medium leading-snug tracking-[-0.01em] text-ink sm:text-[24px]">
+                      {group.title}
+                    </h2>
+                    <p className="mt-1 text-[10.5px] tracking-[0.2em] text-sage-soft">{group.en}</p>
+                  </div>
+                </div>
+                <p className="mt-5 text-[14.5px] leading-7 text-ink/65">{group.description}</p>
                 <ul className="mt-4 grid grid-cols-1 gap-x-6 gap-y-2 sm:grid-cols-2">
                   {group.items.map((item) => (
                     <li key={item} className="flex gap-2.5 text-[13.5px] leading-6 text-ink/75">

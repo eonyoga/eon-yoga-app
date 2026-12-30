@@ -34,6 +34,9 @@ export const PROGRAM_GROUPS = [
       '인요가 및 릴렉싱 요가',
       '시니어 요가 및 밸런스 운동',
     ],
+    image: 'images/cases/case-nowon-yoga.jpg',
+    imageAlt: '서울청년센터 노원 테라피 요가 스트레칭 현장',
+    imageTone: 'green' as PhotoTone,
   },
   {
     no: '02',
@@ -48,6 +51,9 @@ export const PROGRAM_GROUPS = [
       '스트레스 관리 및 자기 돌봄',
       '바디스캔 및 워킹 명상',
     ],
+    image: 'images/cases/program-02-sound.jpg',
+    imageAlt: '크리스탈·황동 싱잉볼 사운드 배스 현장',
+    imageTone: 'ivory' as PhotoTone,
   },
   {
     no: '03',
@@ -62,6 +68,9 @@ export const PROGRAM_GROUPS = [
       '감정 카드 및 자기성찰 글쓰기',
       '싱잉볼 사운드 체험',
     ],
+    image: 'images/cases/program-03-ritual.jpg',
+    imageAlt: 'bsi Korea 차 명상 및 크리스탈 싱잉볼 사운드 리추얼',
+    imageTone: 'green' as PhotoTone,
   },
   {
     no: '04',
@@ -76,6 +85,9 @@ export const PROGRAM_GROUPS = [
       '슬로우 라이프 및 자기 돌봄',
       '디지털 디톡스 및 일상 리추얼',
     ],
+    image: 'images/cases/program-04-tea.jpg',
+    imageAlt: 'bsi Korea 웰컴 티와 다과, 크리스탈 싱잉볼 리추얼 세팅',
+    imageTone: 'green' as PhotoTone,
   },
 ] as const
 
@@ -242,5 +254,59 @@ export const FIELD_PHOTOS: SitePhoto[] = [
     alt: '야외 공간에서 진행한 단체 명상 출강 현장',
     caption: '야외 단체 명상 · 루프탑',
     tone: 'ivory',
+  },
+  {
+    src: 'images/cases/program-03-ritual.jpg',
+    alt: 'bsi Korea 차 명상과 크리스탈 싱잉볼 사운드 리추얼',
+    caption: 'bsi Korea · 차 명상 리추얼',
+    tone: 'green',
+  },
+  {
+    src: 'images/cases/program-04-tea.jpg',
+    alt: 'bsi Korea 웰컴 티와 프로그램 카드 세팅',
+    caption: 'bsi Korea · 오감 웰니스 리추얼',
+    tone: 'green',
+  },
+  {
+    src: 'images/cases/case-bsi-rest.jpg',
+    alt: 'bsi Korea 임직원 깊은 이완 및 핸즈온 세션',
+    caption: 'bsi Korea · 깊은 이완 세션',
+    tone: 'ivory',
+  },
+  {
+    src: 'images/cases/case-senior-chair.jpg',
+    alt: '대한노인회 단체 체어요가 및 스트레칭 현장',
+    caption: '대한노인회 · 체어요가 & 사운드 힐',
+    tone: 'green',
+  },
+  {
+    src: 'images/cases/case-nowon-yoga.jpg',
+    alt: '서울청년센터 노원 테라피 요가 동작 안내',
+    caption: '서울청년센터 노원 · 테라피 요가',
+    tone: 'green',
+  },
+  {
+    src: 'images/cases/case-nowon-intro.jpg',
+    alt: '서울청년센터 노원 프로그램 오리엔테이션 현장',
+    caption: '서울청년센터 노원 · 오리엔테이션',
+    tone: 'green',
+  },
+  {
+    src: 'images/cases/case-therapy-slide.jpg',
+    alt: '테라피 요가 움직임 안내 수업 현장',
+    caption: '테라피 요가 · 움직임 안내',
+    tone: 'green',
+  },
+  {
+    src: 'images/cases/program-02-sound.jpg',
+    alt: '군포 평생학습원 싱잉볼 사운드 배스 현장',
+    caption: '군포 평생학습원 · 회복 리추얼',
+    tone: 'ivory',
+  },
+  {
+    src: 'images/cases/program-01-chair.jpg',
+    alt: '기업 강의실 의자 스트레칭 출강 현장',
+    caption: '오피스 · 체어 스트레칭',
+    tone: 'green',
   },
 ]
