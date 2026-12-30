@@ -9,6 +9,7 @@ type WatermarkedPhotoProps = Omit<SitePhoto, 'caption'> & {
   tone?: PhotoTone
   width?: number
   height?: number
+  /** 바깥 래퍼 클래스 (absolute inset-0 등으로 배치할 수 있습니다) */
   className?: string
   imgClassName?: string
   loading?: 'lazy' | 'eager'
@@ -39,24 +40,26 @@ export default function WatermarkedPhoto({
   const markSrc = asset(tone === 'ivory' ? 'images/eon-watermark-ivory.png' : 'images/eon-watermark-green.png')
 
   return (
-    <span className={`relative block overflow-hidden ${className}`}>
-      <img
-        src={asset(src)}
-        alt={alt}
-        width={width}
-        height={height}
-        loading={loading}
-        className={`block w-full ${imgClassName}`}
-      />
-      {overlay}
-      {watermark && (
+    <span className={`block ${className}`}>
+      <span className="relative block h-full w-full overflow-hidden">
         <img
-          src={markSrc}
-          alt=""
-          aria-hidden
-          className={`pointer-events-none absolute bottom-[3.5%] right-[3.5%] w-auto select-none opacity-80 ${markClassName}`}
+          src={asset(src)}
+          alt={alt}
+          width={width}
+          height={height}
+          loading={loading}
+          className={`block w-full ${imgClassName}`}
         />
-      )}
+        {overlay}
+        {watermark && (
+          <img
+            src={markSrc}
+            alt=""
+            aria-hidden
+            className={`pointer-events-none absolute bottom-[3.5%] right-[3.5%] w-auto select-none opacity-80 ${markClassName}`}
+          />
+        )}
+      </span>
     </span>
   )
 }
