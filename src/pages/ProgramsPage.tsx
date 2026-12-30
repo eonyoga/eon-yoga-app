@@ -7,7 +7,7 @@ import {
   PROGRAM_HEADER,
   PROGRAM_OUTRO,
 } from '../data/site'
-import { KAKAO_CHANNEL_URL, mailtoHref } from '../config/contact'
+import { CONTACT, mailtoHref } from '../config/contact'
 
 export default function ProgramsPage() {
   const scrollTo = (id: string) => {
@@ -227,12 +227,12 @@ export default function ProgramsPage() {
             </Link>
             <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
               <a
-                href={KAKAO_CHANNEL_URL}
+                href={CONTACT.kakao.url}
                 target="_blank"
                 rel="noreferrer"
                 className="text-[12px] tracking-[0.14em] text-ink/70 underline decoration-ink/30 underline-offset-4 transition-colors hover:text-sage hover:decoration-sage"
               >
-                카카오톡 채널 문의
+                {CONTACT.kakao.label}
               </a>
               <a
                 href={mailtoHref('언요가 강의 및 협업 문의')}
