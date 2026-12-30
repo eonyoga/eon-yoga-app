@@ -51,9 +51,9 @@ export const PROGRAM_GROUPS = [
       '스트레스 관리 및 자기 돌봄',
       '바디스캔 및 워킹 명상',
     ],
-    image: 'images/cases/program-02-sound.jpg',
-    imageAlt: '크리스탈·황동 싱잉볼 사운드 배스 현장',
-    imageTone: 'ivory' as PhotoTone,
+    image: 'images/cases/case-savasana-overhead.jpg',
+    imageAlt: '많은 참여자가 싱잉볼 소리와 함께 사바사나 휴식을 취하는 현장',
+    imageTone: 'green' as PhotoTone,
   },
   {
     no: '03',
@@ -68,8 +68,8 @@ export const PROGRAM_GROUPS = [
       '감정 카드 및 자기성찰 글쓰기',
       '싱잉볼 사운드 체험',
     ],
-    image: 'images/cases/program-03-ritual.jpg',
-    imageAlt: 'bsi Korea 차 명상 및 크리스탈 싱잉볼 사운드 리추얼',
+    image: 'images/cases/case-bowls-lineup.jpg',
+    imageAlt: '참여자들이 모여 싱잉볼을 직접 두드리고 체험하는 현장',
     imageTone: 'green' as PhotoTone,
   },
   {
