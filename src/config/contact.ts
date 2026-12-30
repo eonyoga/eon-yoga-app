@@ -13,8 +13,8 @@ export const CONTACT = {
   },
   /** 카카오톡 채널·오픈채팅 링크가 확정되면 url에 넣어 주세요. 비어 있으면 '연결 예정' 상태로 표시됩니다. */
   kakao: {
-    label: '카카오톡 문의',
-    url: 'https://open.kakao.com/o/sy1tb6fi',
+    label: '카카오톡 채널 문의',
+    url: 'https://pf.kakao.com/_NHFxaX',
     pendingLabel: '카카오톡 채널 · 오픈채팅 링크 연결 예정',
   },
   instagram: {
