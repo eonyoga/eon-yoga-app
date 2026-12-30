@@ -2,7 +2,9 @@ import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import { PageIntro, SectionHead } from '../components/ui'
 import WatermarkedPhoto from '../components/WatermarkedPhoto'
-import { FIELD_PHOTOS, type FieldPhoto } from '../data/site'
+import { FIELD_PHOTOS } from '../data/site'
+
+type FieldPhotoItem = (typeof FIELD_PHOTOS)[number]
 
 const TONE_IMG =
   'saturate-[0.76] sepia-[0.1] contrast-[1.03] brightness-[0.98] transition-all duration-500 group-hover:scale-[1.03] group-hover:saturate-100 group-hover:sepia-0'
@@ -15,7 +17,7 @@ function splitCaption(caption: string) {
   return { client: '언요가 현장 기록', title: caption }
 }
 
-function extractKeywords(photo: FieldPhoto): string[] {
+function extractKeywords(photo: FieldPhotoItem): string[] {
   const text = `${photo.caption} ${photo.alt} ${photo.program ?? ''}`
   const tags: string[] = []
   const candidates: Array<[RegExp, string]> = [
@@ -75,7 +77,7 @@ export default function CasesPage() {
                     tone={photo.tone}
                     width={720}
                     height={960}
-                    imgClassName={`aspect-[3/4] w-full object-cover ${TONE_IMG}`}
+                    imgClassName={`aspect-square w-full object-cover ${TONE_IMG}`}
                   />
                   {/* 우측 상단 직각 네모 키워드 태그 */}
                   <div
