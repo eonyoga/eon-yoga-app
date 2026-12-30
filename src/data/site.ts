@@ -221,12 +221,6 @@ export const FIELD_PHOTOS: SitePhoto[] = [
     tone: 'green',
   },
   {
-    src: 'images/field-02-therapy.jpg',
-    alt: '참여자에게 싱잉볼을 올려 진행하는 테라피 싱잉볼 출강 현장',
-    caption: '테라피 싱잉볼 · 1:1',
-    tone: 'ivory',
-  },
-  {
     src: 'images/field-03-rooftop.jpg',
     alt: '야외 공간에서 진행한 단체 명상 출강 현장',
     caption: '야외 단체 명상 · 루프탑',
@@ -303,6 +297,12 @@ export const FIELD_PHOTOS: SitePhoto[] = [
     alt: '고요한 호흡 미니 싱잉볼 키트 패키지',
     caption: '고요한 호흡 · 미니 싱잉볼 키트',
     tone: 'green',
+  },
+  {
+    src: 'images/field-02-therapy.jpg',
+    alt: '참여자에게 싱잉볼을 올려 진행하는 테라피 싱잉볼 출강 현장',
+    caption: '테라피 싱잉볼 · 1:1',
+    tone: 'ivory',
   },
   {
     src: 'images/cases/case-woowa-soundbath.jpg',
