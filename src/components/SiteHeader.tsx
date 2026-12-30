@@ -44,15 +44,16 @@ export default function SiteHeader() {
       }`}
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-10">
-        <Link
-          to="/"
-          className={`shrink-0 border-l pl-3 text-[13px] font-medium tracking-[0.2em] transition-colors ${
-            solid ? 'border-sage text-ink hover:text-sage' : 'border-cream/70 text-cream'
-          }`}
-          aria-label="언요가 홈으로 이동"
+        <button
+          type="button"
+          onClick={() => setOpen((v) => !v)}
+          className={`-ml-1 p-2 md:hidden ${solid ? 'text-ink' : 'text-cream'}`}
+          aria-label={open ? '메뉴 닫기' : '메뉴 열기'}
+          aria-expanded={open}
+          aria-controls="mobile-menu"
         >
-          EON YOGA
-        </Link>
+          {open ? <X className="h-5 w-5" aria-hidden /> : <Menu className="h-5 w-5" aria-hidden />}
+        </button>
 
         <nav className="hidden items-center md:flex" aria-label="주요 탭">
           {NAV_ITEMS.map((item) => (
@@ -60,7 +61,7 @@ export default function SiteHeader() {
               key={item.to}
               to={item.to}
               className={({ isActive }) =>
-                `whitespace-nowrap border-l px-4 text-[12.5px] tracking-[0.04em] transition-colors last:pr-0 ${
+                `whitespace-nowrap border-l px-4 text-[12.5px] tracking-[0.04em] transition-colors first:border-l-0 first:pl-0 ${
                   solid ? 'border-ink/15' : 'border-cream/30'
                 } ${
                   isActive
@@ -78,16 +79,15 @@ export default function SiteHeader() {
           ))}
         </nav>
 
-        <button
-          type="button"
-          onClick={() => setOpen((v) => !v)}
-          className={`-mr-1 p-2 md:hidden ${solid ? 'text-ink' : 'text-cream'}`}
-          aria-label={open ? '메뉴 닫기' : '메뉴 열기'}
-          aria-expanded={open}
-          aria-controls="mobile-menu"
+        <Link
+          to="/"
+          className={`shrink-0 border-r pr-3 text-[13px] font-medium tracking-[0.2em] transition-colors ${
+            solid ? 'border-sage text-ink hover:text-sage' : 'border-cream/70 text-cream'
+          }`}
+          aria-label="언요가 홈으로 이동"
         >
-          {open ? <X className="h-5 w-5" aria-hidden /> : <Menu className="h-5 w-5" aria-hidden />}
-        </button>
+          EON YOGA
+        </Link>
       </div>
 
       {open && (

@@ -5,10 +5,10 @@ import WatermarkedPhoto from '../components/WatermarkedPhoto'
 import { asset } from '../lib/paths'
 import { mailtoHref } from '../config/contact'
 
-/** 히어로 배경: 참여자 전원 뒷모습 · 강사님과 THERAPY YOGA 슬라이드가 선명한 현장 컷 */
+/** 히어로 배경: 짙은 그린 톤 위에 촛불·싱잉볼 사진을 은은하게 오버레이 */
 const HERO_PHOTO = {
-  src: 'images/cases/case-therapy-slide.jpg',
-  alt: '언요가 대표 박혜빈이 진행하는 테라피 요가 출강 현장',
+  src: 'images/cases/case-rose-waterbowl.jpg',
+  alt: '언요가 싱잉볼 사운드 배스 촛불 세팅',
 }
 
 const SUMMARY_LINKS = [
@@ -48,9 +48,9 @@ const SUMMARY_LINKS = [
 export default function MainPage() {
   return (
     <>
-      {/* ── 풀블리드 히어로 (B안 타이포 리듬 + A안의 밝고 따뜻한 톤) ── */}
+      {/* ── 풀블리드 히어로 (짙은 그린 배경 + 싱잉볼 사진 오버레이) ── */}
       <section
-        className="relative flex min-h-[100svh] flex-col justify-center overflow-hidden"
+        className="relative flex min-h-[100svh] flex-col justify-center overflow-hidden bg-[#1D2D23]"
         aria-labelledby="hero-heading"
       >
         <WatermarkedPhoto
@@ -59,19 +59,19 @@ export default function MainPage() {
           tone="ivory"
           loading="eager"
           className="absolute inset-0"
-          imgClassName="h-full w-full object-cover object-[65%_50%]"
+          imgClassName="h-full w-full object-cover object-center opacity-45 saturate-[0.65] mix-blend-luminosity"
           markClassName="h-11 sm:h-16"
           rounded={false}
           overlay={
             <>
-              {/* 은은한 올리브·차콜 스크림 — 너무 어둡지 않게 */}
-              <div className="absolute inset-0 bg-[#2B3027]/20" aria-hidden />
+              {/* 짙은 포레스트 그린 오버레이 + 은은한 깊이감 */}
+              <div className="absolute inset-0 bg-[#1B2B21]/60" aria-hidden />
               <div
-                className="absolute inset-0 bg-gradient-to-r from-[#1E2420]/60 via-[#1E2420]/28 to-transparent"
+                className="absolute inset-0 bg-gradient-to-r from-[#142019]/88 via-[#1E2F24]/65 to-[#253A2C]/45"
                 aria-hidden
               />
               <div
-                className="absolute inset-0 bg-gradient-to-b from-[#1E2420]/30 via-transparent to-[#1E2420]/50"
+                className="absolute inset-0 bg-gradient-to-b from-[#142019]/55 via-transparent to-[#142019]/80"
                 aria-hidden
               />
             </>
