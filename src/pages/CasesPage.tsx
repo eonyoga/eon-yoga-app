@@ -18,6 +18,9 @@ function splitCaption(caption: string) {
 }
 
 function extractKeywords(photo: FieldPhotoItem): string[] {
+  if (photo.keywords && photo.keywords.length > 0) {
+    return photo.keywords
+  }
   const text = `${photo.caption} ${photo.alt} ${photo.program ?? ''}`
   const tags: string[] = []
   const candidates: Array<[RegExp, string]> = [
