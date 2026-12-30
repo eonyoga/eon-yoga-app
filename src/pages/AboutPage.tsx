@@ -37,7 +37,7 @@ export default function AboutPage() {
       <div className="mx-auto max-w-6xl px-5 pb-24 pt-14 sm:px-10 sm:pb-32 sm:pt-20">
         {/* 02. WHO LEADS */}
         <section aria-labelledby="about-instructor">
-          <BlockHead id="about-instructor" title="WHO LEADS" />
+          <BlockHead id="about-instructor" title="INSTRUCTOR" />
           <div className="mt-10 grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-4">
               <WatermarkedPhoto
@@ -110,7 +110,7 @@ export default function AboutPage() {
 
         {/* 03. HOW WE OPERATE */}
         <section className="mt-20 sm:mt-24" aria-labelledby="about-how">
-          <BlockHead id="about-how" title="HOW WE OPERATE" />
+          <BlockHead id="about-how" title="HOW WE WORK" />
 
           <div className="mt-10 grid grid-cols-1 gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
@@ -179,7 +179,7 @@ export default function AboutPage() {
 
         {/* 01. WHERE WE TAUGHT */}
         <section className="mt-20 sm:mt-24" aria-labelledby="about-clients">
-          <BlockHead id="about-clients" title="WHERE WE TAUGHT" />
+          <BlockHead id="about-clients" title="OUR CLIENTS" />
           <div className="mt-10 sm:mt-12">
             <div><img
               src={asset('images/trusted-by-color-cutout.png')}
