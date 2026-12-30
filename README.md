@@ -14,8 +14,18 @@
 | 자주 묻는 질문 | https://eonyoga.github.io/eon-yoga-app/#/faq |
 | 강의 및 협업 문의 | https://eonyoga.github.io/eon-yoga-app/#/contact |
 | 관리자 페이지 | https://eonyoga.github.io/eon-yoga-app/#/admin |
+| B안(미니멀) 시안 | https://eonyoga.github.io/eon-yoga-app/#/v2 |
 
-## 탭별 내용
+## 디자인 시안 A / B 비교
+
+화면 아래 중앙의 반투명 스위처(`A안 · 에이전시` | `B안 · 미니멀`)로 두 시안을 바로 오가며 비교할 수 있습니다.
+
+- **A안 (`#/`, 기본)** — 에이전시 무드: 풀블리드 히어로, 포인트 컬러 한 단어 강조, 우하단 원형 `CONTACT NOW` 배지, 6개 탭
+- **B안 (`#/v2`)** — 미니멀 시네마틱 무드(Time To): 딥차콜 배경, 얇은 세로선(`|`) 내비게이션, 괄호 포인트 타이포(`IT'S TIME TO ( REST )`), 한 페이지 스크롤 구성
+
+둘 중 하나가 정해지면 `src/components/DesignPreviewSwitcher.tsx` 사용과 반대 시안(라우트/페이지)을 지우면 됩니다.
+
+## 탭별 내용 (A안 기준 · B안도 같은 콘텐츠를 모두 담고 있습니다)
 
 - **Main** — 메인 카피("몸만 움직이는 요가가 아닙니다. 말도, 요가복도, 어색함도 필요 없습니다."), 함께한 기업·기관 20곳 로고 미리보기, 각 탭으로 가는 핵심 요약
 - **언요가 소개** — 세 가지 질문 구조
@@ -45,10 +55,11 @@
 
 ## 자동 배포는 이렇게 됩니다
 
-`main` 브랜치에 내용이 올라가면(push), GitHub가 자동으로 사이트를 새로 만들어 몇 분 안에 주소에 반영합니다.
+`npm run build` 를 실행하면 `dist/` 에 빌드된 뒤 `docs/` 로 자동 복사됩니다(`scripts/sync-docs.mjs`).
+`main` 브랜치에 push하면 GitHub Pages가 `main` / `/docs` 폴더에서 사이트를 자동으로 다시 배포합니다.
 
-- 자동 배포 설정 파일: `.github/workflows/deploy.yml`
-- 사이트를 만드는 명령: `npm run build`
+- Pages 설정: `Deploy from a branch` → `main` / `/docs`
+- 자동 배포(워크플로) 설정 파일: `.github/workflows/deploy.yml` — Pages 소스를 `GitHub Actions`로 바꾸면 이 워크플로가 `dist/` 를 배포하도록 그대로 쓸 수 있습니다.
 
 ## 나중에 Supabase를 연결하려면
 
@@ -64,10 +75,12 @@
 ```
 eon-yoga-app/
 ├─ public/images/        사진 · 워터마크 (로고 벽, 프로필, 출강 사례, EON 워터마크)
+├─ scripts/sync-docs.mjs 빌드 결과(dist)를 docs/ 로 복사
+├─ docs/                 GitHub Pages가 배포하는 빌드 결과물
 ├─ src/
 │  ├─ config/contact.ts  문의 채널 설정 (전화 · 메일 · 카카오톡 · 인스타그램)
-│  ├─ pages/             Main · 소개 · 프로그램 · 출강 사례 · FAQ · 문의 · 관리자
-│  ├─ components/        상단 탭, 바닥글, 워터마크 사진 컴포넌트
+│  ├─ pages/             Main · 소개 · 프로그램 · 출강 사례 · FAQ · 문의 · B안(v2) · 관리자
+│  ├─ components/        상단 탭, 바닥글, 워터마크 사진 컴포넌트, A/B 스위처
 │  ├─ data/              프로그램 · 소개 · FAQ 등 홈페이지 글
 │  └─ lib/supabase.ts    Supabase 연결 준비 코드
 ├─ .github/workflows/    자동 배포 설정

@@ -6,7 +6,7 @@
   "description": "언요가(EON YOGA) 사용자·관리자 웹 서비스 (React + Tailwind + Supabase)",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/sync-docs.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
