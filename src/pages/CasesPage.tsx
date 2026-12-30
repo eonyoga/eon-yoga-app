@@ -83,7 +83,7 @@ export default function CasesPage() {
                     }`}
                   >
                     <div className="mb-3 flex items-center justify-between text-[11px] tracking-[0.08em] text-ink/45">
-                      <span>Case {String(index + 1).padStart(2, '0')}</span>
+                      <span>{client}</span>
                       <span
                         className={`inline-flex items-center gap-0.5 transition-colors ${
                           isSelected ? 'text-sage font-medium' : 'group-hover:text-sage'
@@ -152,9 +152,7 @@ export default function CasesPage() {
                       <dt className="text-[11px] font-medium uppercase tracking-[0.18em] text-sage-soft">
                         Archive
                       </dt>
-                      <dd className="mt-1 text-ink/80">
-                        언요가 출강 현장 #{String(selectedIndex + 1).padStart(2, '0')}
-                      </dd>
+                      <dd className="mt-1 text-ink/80">언요가 출강 현장 기록</dd>
                     </div>
                   </dl>
                 </div>
