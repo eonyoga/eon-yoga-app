@@ -369,4 +369,16 @@ export const FIELD_PHOTOS: SitePhoto[] = [
     caption: '청년 웰니스 · 싱잉볼 체험',
     tone: 'green',
   },
+  {
+    src: 'images/cases/case-mof-outdoor.jpg',
+    alt: '해양수산부 어촌올래 야외 단체 체어요가 현장',
+    caption: '해양수산부 · 어촌올래! 야외 체어요가',
+    tone: 'green',
+  },
+  {
+    src: 'images/cases/case-rose-waterbowl.jpg',
+    alt: '장미 꽃잎과 캔들로 꾸민 워터 싱잉볼 리추얼 세팅',
+    caption: '캔들 & 워터 싱잉볼 리추얼',
+    tone: 'ivory',
+  },
 ]
