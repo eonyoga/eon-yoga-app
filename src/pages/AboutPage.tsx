@@ -166,12 +166,23 @@ export default function AboutPage() {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="h-full border border-dashed border-ink/20 p-6 sm:p-7">
-                <p className="text-[11px] tracking-[0.24em] text-sage-soft">REVIEW</p>
-                <h3 className="mt-3 text-[18px] font-medium text-ink sm:text-[20px]">참여자 후기</h3>
-                <p className="mt-3 text-[13.5px] leading-7 text-ink/55">
-                  참여자 후기 추가 예정입니다. 실제 수업 후기가 모이면 이곳에 바로 담아드립니다.
-                </p>
+              <div className="h-full border border-ink/15 bg-cream-soft/45 p-6 sm:p-7">
+                <h3 className="text-[18px] font-medium text-ink sm:text-[20px]">참여자 후기</h3>
+                <ul className="mt-5 space-y-4">
+                  {[
+                    '90분 동안 온전히 나를 바라볼 수 있었던 시간이었습니다. 프로그램의 취지에 정말 잘 맞는 경험이었어요.',
+                    '회사 일과 인간관계로 지쳐 있었는데, 몸과 마음이 모두 회복되는 시간이었습니다. 오래 기억에 남을 프로그램이었어요.',
+                    '퇴근 후 이런 프로그램에 참여할 수 있어 정말 감사했습니다. 처음인데도 깊이 이완되었고, 다음에도 꼭 다시 참여하고 싶습니다.',
+                    '싱잉볼의 울림 덕분에 몸이 편안해지고 머릿속까지 맑아지는 느낌이었습니다. 바쁜 일상 속에서 나를 돌볼 수 있었던 소중한 시간이었습니다.',
+                  ].map((quote, idx) => (
+                    <li
+                      key={idx}
+                      className="border-l border-sage/45 pl-3.5 text-[13.5px] leading-7 text-ink/80"
+                    >
+                      “{quote}”
+                    </li>
+                  ))}
+                </ul>
               </div>
             </div>
           </div>
