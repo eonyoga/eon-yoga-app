@@ -35,23 +35,8 @@ export default function AboutPage() {
       />
 
       <div className="mx-auto max-w-6xl px-5 pb-24 pt-14 sm:px-10 sm:pb-32 sm:pt-20">
-        {/* 01. WHERE WE TAUGHT */}
-        <section aria-labelledby="about-clients">
-          <BlockHead id="about-clients" title="WHERE WE TAUGHT" />
-          <div className="mt-10 sm:mt-12">
-            <div><img
-              src={asset('images/trusted-by-color-cutout.png')}
-              alt="언요가와 함께한 다수 기업·기관의 로고 벽"
-              width={1364}
-              height={498}
-              loading="lazy"
-              className="mx-auto w-full max-w-4xl"
-            /></div>
-          </div>
-        </section>
-
         {/* 02. WHO LEADS */}
-        <section className="mt-20 sm:mt-24" aria-labelledby="about-instructor">
+        <section aria-labelledby="about-instructor">
           <BlockHead id="about-instructor" title="WHO LEADS" />
           <div className="mt-10 grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-4">
@@ -189,6 +174,21 @@ export default function AboutPage() {
                 </p>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* 01. WHERE WE TAUGHT */}
+        <section className="mt-20 sm:mt-24" aria-labelledby="about-clients">
+          <BlockHead id="about-clients" title="WHERE WE TAUGHT" />
+          <div className="mt-10 sm:mt-12">
+            <div><img
+              src={asset('images/trusted-by-color-cutout.png')}
+              alt="언요가와 함께한 다수 기업·기관의 로고 벽"
+              width={1364}
+              height={498}
+              loading="lazy"
+              className="mx-auto w-full max-w-4xl"
+            /></div>
           </div>
         </section>
       </div>
