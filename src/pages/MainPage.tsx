@@ -79,12 +79,9 @@ export default function MainPage() {
         />
 
         <div className="relative mx-auto w-full max-w-6xl px-5 pt-16 sm:px-10">
-          <p className="text-[11px] font-medium tracking-[0.34em] text-[#F3EFE6]/75">
-            EON YOGA — WELLNESS STUDIO
-          </p>
           <h1
             id="hero-heading"
-            className="mt-7 text-[44px] font-medium leading-[1.05] tracking-[-0.03em] text-[#F3EFE6] [text-shadow:0_2px_36px_rgba(18,22,18,0.28)] sm:mt-8 sm:text-[88px] lg:text-[112px]"
+            className="text-[44px] font-medium leading-[1.05] tracking-[-0.03em] text-[#F3EFE6] [text-shadow:0_2px_36px_rgba(18,22,18,0.28)] sm:mt-8 sm:text-[88px] lg:text-[112px]"
           >
             IT'S TIME TO
             <br />
@@ -183,8 +180,7 @@ export default function MainPage() {
       {/* ── CONTACT CTA (A안의 딥 세이지 밴드 + B안 타이포) ── */}
       <section className="border-t border-ink/10 bg-[#24382C] text-[#F3EFE6]" aria-labelledby="cta-heading">
         <div className="mx-auto max-w-6xl px-5 py-20 sm:px-10 sm:py-28">
-          <p className="text-[11px] font-medium tracking-[0.3em] text-[#F3EFE6]/65">CONTACT</p>
-          <p className="mt-6 text-[36px] font-medium leading-[1.08] tracking-[-0.03em] text-[#F3EFE6] sm:text-[68px]">
+          <p className="text-[36px] font-medium leading-[1.08] tracking-[-0.03em] text-[#F3EFE6] sm:text-[68px]">
             IT'S TIME TO <span className="text-sage-light">( TALK )</span>
           </p>
           <div className="mt-10 flex flex-col gap-8 border-t border-[#F3EFE6]/15 pt-10 lg:flex-row lg:items-end lg:justify-between">

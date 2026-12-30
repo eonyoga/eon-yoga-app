@@ -75,10 +75,9 @@ export default function ProgramsPage() {
 
         {/* 맞춤형 프로그램 기획 및 운영 */}
         <section className="mt-6 border-t border-ink/10 pt-12" aria-labelledby="custom-program">
-          <p className="text-[11px] font-medium tracking-[0.3em] text-sage-soft">CUSTOM PROGRAM</p>
           <h2
             id="custom-program"
-            className="mt-3 text-[24px] font-medium leading-snug tracking-[-0.02em] text-ink sm:text-[32px]"
+            className="text-[24px] font-medium leading-snug tracking-[-0.02em] text-ink sm:text-[32px]"
           >
             {CUSTOM_PROGRAM.title}
           </h2>

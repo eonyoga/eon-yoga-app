@@ -2,24 +2,19 @@ import type { ReactNode } from 'react'
 
 /** 페이지 첫 머리 — 번호 + 영문 라벨 + 큼직한 제목 (B안 타이포 리듬 · 크림 배경) */
 export function PageIntro({
-  no,
-  en,
   title,
   lead,
   children,
 }: {
-  no: string
-  en: string
+  no?: string
+  en?: string
   title: ReactNode
   lead?: ReactNode
   children?: ReactNode
 }) {
   return (
     <header className="mx-auto max-w-6xl px-5 pt-28 sm:px-10 sm:pt-36">
-      <p className="text-[11px] font-medium tracking-[0.32em] text-sage-soft">
-        {no} — {en}
-      </p>
-      <h1 className="mt-5 text-[34px] font-medium leading-[1.15] tracking-[-0.03em] text-ink sm:text-[56px]">
+      <h1 className="text-[34px] font-medium leading-[1.15] tracking-[-0.03em] text-ink sm:text-[56px]">
         {title}
       </h1>
       {lead && <p className="mt-5 max-w-xl text-[15px] leading-8 text-ink/60">{lead}</p>}
@@ -28,16 +23,15 @@ export function PageIntro({
   )
 }
 
-/** 섹션 머리 — border-t 헤어라인 + (선택) 큰 번호 + 라벨 + 제목 + 리드 */
+/** 섹션 머리 — border-t 헤어라인 + (선택) 큰 번호 + 제목 + 리드 */
 export function SectionHead({
   no,
-  label,
   title,
   lead,
   className = '',
 }: {
   no?: string
-  label: string
+  label?: string
   title: ReactNode
   lead?: ReactNode
   className?: string
@@ -54,8 +48,7 @@ export function SectionHead({
           </span>
         )}
         <div>
-          <p className="text-[11px] font-medium tracking-[0.3em] text-sage-soft">{label}</p>
-          <h2 className="mt-3 text-[26px] font-medium leading-[1.2] tracking-[-0.02em] text-ink sm:text-[38px]">
+          <h2 className="text-[26px] font-medium leading-[1.2] tracking-[-0.02em] text-ink sm:text-[38px]">
             {title}
           </h2>
         </div>
