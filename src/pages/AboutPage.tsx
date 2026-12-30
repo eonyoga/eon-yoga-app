@@ -3,12 +3,16 @@ import { ArrowRight } from 'lucide-react'
 import { SubHead } from '../components/ui'
 import WatermarkedPhoto from '../components/WatermarkedPhoto'
 import {
-  CERTIFICATES,
   CUSTOM_PROGRAM,
-  EDUCATION,
   PROFILE_PHOTO,
   STATS,
 } from '../data/site'
+
+const SHORT_CREDENTIALS = [
+  '원광대',
+  '국제공인요가지도자',
+  '네팔 사운드 자격증',
+] as const
 import { asset } from '../lib/paths'
 
 function BlockHead({ id, title }: { id: string; title: string }) {
@@ -55,9 +59,6 @@ export default function AboutPage() {
               <h3 className="text-[24px] font-medium leading-snug tracking-[-0.01em] text-ink sm:text-[28px]">
                 언요가(EON YOGA) 대표 박혜빈
               </h3>
-              <p className="mt-2 text-[12.5px] tracking-[0.1em] text-sage-soft">
-                8년 차 요가 · 명상 · 싱잉볼 안내자
-              </p>
 
               <div className="mt-8 grid grid-cols-3 gap-4 border-y border-ink/10 py-6">
                 {STATS.map((stat) => (
@@ -73,42 +74,37 @@ export default function AboutPage() {
                 ))}
               </div>
 
-              <div className="mt-8 space-y-3.5 text-[14.5px] leading-[1.9] text-ink/80">
+              <div className="mt-8 space-y-4 text-[14.5px] leading-[1.9] text-ink/80">
                 <p>
-                  안녕하세요, 언요가 대표 박혜빈입니다.
+                  안녕하세요.
+                  <br />
+                  언요가(EON YOGA) 대표 박혜빈입니다.
                 </p>
                 <p>
-                  수업을 열 때 가장 먼저 생각하는 건 화려한 동작이 아니라,
-                  오늘 이 자리에 앉은 분들이 얼마나 지쳐 있는지입니다.
-                  바쁜 일상 속에서 잠시라도 호흡을 고르고,
-                  내 몸과 마음의 신호에 다시 귀를 기울일 수 있는 시간을 만들고 싶었습니다.
+                  강의를 준비할 때 제가 가장 먼저 생각하는 것은 화려한 동작이나 특별한 프로그램이
+                  아니라, 오늘 이 자리에 함께할 분들의 몸과 마음입니다.
                 </p>
                 <p>
-                  거창한 변화보다 수업이 끝난 뒤 어깨가 조금 가벼워지고,
-                  집으로 돌아가는 길의 숨이 한결 편안해지는 것.
-                  저는 그 작은 회복이 결국 오래 지속되는 힘이 된다고 믿습니다.
-                  매트 위에서 만나는 한 사람 한 사람의 하루에,
-                  진심을 다해 따뜻한 쉼을 건네겠습니다.
+                  바쁜 업무와 반복되는 일상 속에서 잠시 멈춰 호흡을 고르고, 자신의 몸과 마음이
+                  보내는 신호에 다시 귀 기울일 수 있는 시간을 전하고 싶었습니다.
                 </p>
+                <p>
+                  거창한 변화보다 강의가 끝난 뒤 어깨가 조금 가벼워지고, 일상으로 돌아가는 발걸음과
+                  마음이 한결 편안해지는 것. 저는 이러한 작은 회복의 경험이 건강한 일상과 지속 가능한
+                  삶의 에너지를 만든다고 믿습니다.
+                </p>
+                <p>
+                  기업과 기관, 그리고 그 안에서 하루를 살아가는 한 사람 한 사람에게 진심을 다해
+                  따뜻한 쉼과 회복의 시간을 전하겠습니다.
+                </p>
+                <p>몸과 마음이 함께 쉬어가는 시간, 언요가가 함께하겠습니다.</p>
               </div>
 
               <div className="mt-9 border-t border-ink/10 pt-8">
-                <SubHead>학력</SubHead>
+                <SubHead>대표 학력 · 자격</SubHead>
                 <ul className="mt-3 space-y-2">
-                  {EDUCATION.map((item) => (
+                  {SHORT_CREDENTIALS.map((item) => (
                     <li key={item} className="flex gap-3 text-[14px] leading-6 text-ink/80">
-                      <span className="mt-[11px] h-px w-2.5 shrink-0 bg-sage/45" aria-hidden />
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <div className="mt-7">
-                <SubHead>전문 자격</SubHead>
-                <ul className="mt-3 grid grid-cols-1 gap-x-6 gap-y-2 sm:grid-cols-2">
-                  {CERTIFICATES.map((item) => (
-                    <li key={item} className="flex gap-3 text-[13.5px] leading-6 text-ink/80">
                       <span className="mt-[11px] h-px w-2.5 shrink-0 bg-sage/45" aria-hidden />
                       {item}
                     </li>
