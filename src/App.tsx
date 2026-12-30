@@ -3,6 +3,7 @@ import Layout from './components/Layout'
 import MainPage from './pages/MainPage'
 import AboutPage from './pages/AboutPage'
 import ProgramsPage from './pages/ProgramsPage'
+import ProcessPage from './pages/ProcessPage'
 import CasesPage from './pages/CasesPage'
 import FaqPage from './pages/FaqPage'
 import ContactPage from './pages/ContactPage'
@@ -16,6 +17,7 @@ export default function App() {
           <Route index element={<MainPage />} />
           <Route path="about" element={<AboutPage />} />
           <Route path="programs" element={<ProgramsPage />} />
+          <Route path="process" element={<ProcessPage />} />
           <Route path="cases" element={<CasesPage />} />
           <Route path="faq" element={<FaqPage />} />
           <Route path="contact" element={<ContactPage />} />
