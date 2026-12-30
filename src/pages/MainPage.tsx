@@ -61,6 +61,7 @@ export default function MainPage() {
           className="absolute inset-0"
           imgClassName="h-full w-full object-cover object-[65%_50%]"
           markClassName="h-11 sm:h-16"
+          rounded={false}
           overlay={
             <>
               {/* 은은한 올리브·차콜 스크림 — 너무 어둡지 않게 */}

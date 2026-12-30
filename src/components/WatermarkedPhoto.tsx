@@ -17,6 +17,8 @@ type WatermarkedPhotoProps = Omit<SitePhoto, 'caption'> & {
   markClassName?: string
   /** 사진 위에 덮는 스크림·그라데이션 (워터마크 아래에 그려집니다) */
   overlay?: ReactNode
+  /** 모서리 라운드 처리 여부 (기본: true, 풀블리드 히어로는 false) */
+  rounded?: boolean
 }
 
 /**
@@ -36,12 +38,13 @@ export default function WatermarkedPhoto({
   loading = 'lazy',
   markClassName = 'h-[11%]',
   overlay,
+  rounded = true,
 }: WatermarkedPhotoProps) {
   const markSrc = asset(tone === 'ivory' ? 'images/eon-watermark-ivory.png' : 'images/eon-watermark-green.png')
 
   return (
     <span className={`block ${className}`}>
-      <span className="relative block h-full w-full overflow-hidden">
+      <span className={`relative block h-full w-full overflow-hidden ${rounded ? 'rounded-2xl' : ''}`}>
         <img
           src={asset(src)}
           alt={alt}
