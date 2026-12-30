@@ -39,7 +39,7 @@ export default function CasesPage() {
           <button
             type="button"
             onClick={() => setView('grid')}
-            className={`rounded-full px-5 py-2 text-[13px] font-medium tracking-[0.04em] transition-colors ${
+            className={` px-5 py-2 text-[13px] font-medium tracking-[0.04em] transition-colors ${
               view === 'grid'
                 ? 'bg-sage text-cream'
                 : 'border border-ink/15 bg-cream-soft text-ink/70 hover:border-sage/40 hover:text-ink'
@@ -50,7 +50,7 @@ export default function CasesPage() {
           <button
             type="button"
             onClick={() => setView('list')}
-            className={`rounded-full px-5 py-2 text-[13px] font-medium tracking-[0.04em] transition-colors ${
+            className={` px-5 py-2 text-[13px] font-medium tracking-[0.04em] transition-colors ${
               view === 'list'
                 ? 'bg-sage text-cream'
                 : 'border border-ink/15 bg-cream-soft text-ink/70 hover:border-sage/40 hover:text-ink'
@@ -76,7 +76,7 @@ export default function CasesPage() {
                     type="button"
                     onClick={() => setSelectedIndex(index)}
                     style={{ animationDelay: `${Math.min(index, 10) * 55}ms` }}
-                    className={`eon-drop group w-full rounded-2xl border p-4 text-left transition-all ${
+                    className={`eon-drop group w-full  border p-4 text-left transition-all ${
                       isSelected
                         ? 'border-sage bg-sage/[0.06] shadow-sm'
                         : 'border-ink/10 bg-cream-soft/80 hover:border-sage/35 hover:bg-cream-soft'
