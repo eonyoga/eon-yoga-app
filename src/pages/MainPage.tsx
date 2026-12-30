@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import { SectionHead } from '../components/ui'
 import WatermarkedPhoto from '../components/WatermarkedPhoto'
-import { FIELD_PHOTOS, TRUSTED_BY_SUMMARY } from '../data/site'
+import { FIELD_PHOTOS } from '../data/site'
 import { asset } from '../lib/paths'
 import { mailtoHref } from '../config/contact'
 
@@ -82,15 +82,24 @@ export default function MainPage() {
             <span className="text-sage-light">( REST )</span>
           </h1>
           <div className="mt-9 max-w-xl space-y-2 border-l border-cream/40 pl-5 sm:mt-10">
-            <p className="text-[16px] leading-8 text-cream sm:text-[18px]">
-              몸만 움직이는 요가가 아닙니다.
+            <p className="text-[16px] font-medium leading-8 text-cream sm:text-[19px]">
+              기업의 일상에 건강한 쉼과 회복을 더합니다.
             </p>
-            <p className="text-[14px] leading-7 text-cream/80">
-              말도, 요가복도, 어색함도 필요 없습니다.
+            <p className="text-[14px] leading-7 text-cream/85 sm:text-[15px]">
+              신체 건강부터 마음의 회복, 감각적인 체험과 지속가능한 라이프스타일까지.
             </p>
-            <p className="pt-2 text-[12.5px] leading-6 tracking-[0.03em] text-cream/65">
-              싱잉볼 · 차 · 요가 · 감정 · 협업 — 기업·공공기관 웰니스 출강 &amp; 소규모 리트릿
+            <p className="pt-1 text-[13px] leading-6 text-cream/75">
+              언요가는 기업과 기관의 목적에 맞춘 통합 웰니스 프로그램을 기획하고 운영합니다.
             </p>
+            <div className="pt-5">
+              <Link
+                to="/contact"
+                className="inline-flex items-center gap-2 border border-cream/60 bg-cream px-6 py-3 text-[13px] font-medium tracking-[0.06em] text-ink transition-colors hover:bg-sage-light hover:border-sage-light"
+              >
+                강의 문의하기
+                <ArrowUpRight className="h-4 w-4" aria-hidden />
+              </Link>
+            </div>
           </div>
         </div>
 
@@ -114,8 +123,7 @@ export default function MainPage() {
               className="mx-auto w-full max-w-4xl mix-blend-multiply"
             />
           </div>
-          <div className="mt-8 flex flex-col gap-4 border-t border-ink/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
-            <p className="max-w-2xl text-[13.5px] leading-7 text-ink/60">{TRUSTED_BY_SUMMARY}</p>
+          <div className="mt-8 flex justify-end border-t border-ink/10 pt-6">
             <Link
               to="/about"
               className="inline-flex shrink-0 items-center gap-1.5 border-b border-sage/30 pb-0.5 text-[12.5px] tracking-[0.08em] text-sage transition-colors hover:border-sage"

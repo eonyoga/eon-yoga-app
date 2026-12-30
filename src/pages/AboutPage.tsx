@@ -10,7 +10,6 @@ import {
   EDUCATION,
   PROFILE_PHOTO,
   STATS,
-  TRUSTED_BY_SUMMARY,
 } from '../data/site'
 import { asset } from '../lib/paths'
 
@@ -52,7 +51,6 @@ export default function AboutPage() {
               className="mx-auto w-full max-w-4xl mix-blend-multiply"
             />
           </div>
-          <p className="mt-6 max-w-2xl text-[14px] leading-7 text-ink/60">{TRUSTED_BY_SUMMARY}</p>
         </section>
 
         {/* 02. 누가 진행하는가? */}
