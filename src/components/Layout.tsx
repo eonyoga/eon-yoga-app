@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Outlet, useLocation } from 'react-router-dom'
 import SiteHeader from './SiteHeader'
 import SiteFooter from './SiteFooter'
+import DesignPreviewSwitcher from './DesignPreviewSwitcher'
 
 export default function Layout() {
   const { pathname } = useLocation()
@@ -17,6 +18,7 @@ export default function Layout() {
         <Outlet />
       </main>
       <SiteFooter />
+      <DesignPreviewSwitcher />
     </div>
   )
 }
