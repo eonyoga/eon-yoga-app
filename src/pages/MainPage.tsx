@@ -119,14 +119,14 @@ export default function MainPage() {
       <section aria-labelledby="clients-heading">
         <div className="mx-auto max-w-6xl px-5 pb-10 pt-16 sm:px-10 sm:pb-12 sm:pt-20">
           <SectionHead no="01" label="OUR CLIENTS" title={<span id="clients-heading">함께한 기업 · 기관</span>} />
-          <div className="mt-10 bg-white/40 p-5 sm:mt-12 sm:p-8">
+          <div className="relative mt-10 bg-white/80 p-5 sm:mt-12 sm:p-8">
             <img
-              src={asset('images/trusted-by-color-cutout.png')}
+              src={asset('images/trusted-by-color.png')}
               alt="언요가와 함께한 다수 기업·기관의 로고 벽"
               width={1364}
               height={498}
               loading="eager"
-              className="mx-auto w-full max-w-4xl"
+              className="mx-auto w-full max-w-4xl mix-blend-multiply"
             />
           </div>
           <div className="mt-8 flex justify-end border-t border-ink/10 pt-6">

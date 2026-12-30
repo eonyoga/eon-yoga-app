@@ -20,6 +20,17 @@ export default function ProgramsPage() {
         lead={PROGRAM_HEADER.english}
       />
 
+      <div className="mx-auto max-w-6xl px-5 pt-2 sm:px-10 sm:pt-4">
+        <WatermarkedPhoto
+          src="images/cases/program-02-sound.jpg"
+          alt="싱잉볼과 크리스탈 볼이 놓인 고요한 사운드 배스 수업 현장"
+          tone="light"
+          delayMs={80}
+          imgClassName="aspect-[16/9] max-h-[420px] w-full object-cover"
+          markClassName="h-7 sm:h-8"
+        />
+      </div>
+
       <div className="mx-auto max-w-6xl px-5 pb-24 pt-10 sm:px-10 sm:pb-32 sm:pt-14">
         <div className="max-w-2xl space-y-3">
           <p className="text-[17px] leading-8 text-ink sm:text-[19px]">{PROGRAM_HEADER.intro[0]}</p>
