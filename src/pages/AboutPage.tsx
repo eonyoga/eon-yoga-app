@@ -3,7 +3,6 @@ import { ArrowRight } from 'lucide-react'
 import { SubHead } from '../components/ui'
 import WatermarkedPhoto from '../components/WatermarkedPhoto'
 import {
-  CAREER_NARRATIVE,
   CERTIFICATES,
   CUSTOM_PROGRAM,
   EDUCATION,
@@ -74,7 +73,26 @@ export default function AboutPage() {
                 ))}
               </div>
 
-              <div className="mt-8">
+              <div className="mt-8 space-y-3.5 text-[14.5px] leading-[1.9] text-ink/80">
+                <p>
+                  안녕하세요, 언요가 대표 박혜빈입니다.
+                </p>
+                <p>
+                  수업을 열 때 가장 먼저 생각하는 건 화려한 동작이 아니라,
+                  오늘 이 자리에 앉은 분들이 얼마나 지쳐 있는지입니다.
+                  바쁜 일상 속에서 잠시라도 호흡을 고르고,
+                  내 몸과 마음의 신호에 다시 귀를 기울일 수 있는 시간을 만들고 싶었습니다.
+                </p>
+                <p>
+                  거창한 변화보다 수업이 끝난 뒤 어깨가 조금 가벼워지고,
+                  집으로 돌아가는 길의 숨이 한결 편안해지는 것.
+                  저는 그 작은 회복이 결국 오래 지속되는 힘이 된다고 믿습니다.
+                  매트 위에서 만나는 한 사람 한 사람의 하루에,
+                  진심을 다해 따뜻한 쉼을 건네겠습니다.
+                </p>
+              </div>
+
+              <div className="mt-9 border-t border-ink/10 pt-8">
                 <SubHead>학력</SubHead>
                 <ul className="mt-3 space-y-2">
                   {EDUCATION.map((item) => (
@@ -96,15 +114,6 @@ export default function AboutPage() {
                     </li>
                   ))}
                 </ul>
-              </div>
-
-              <div className="mt-7">
-                <SubHead>강의 경력</SubHead>
-                <div className="mt-4 space-y-3.5 text-[14px] leading-7 text-ink/75">
-                  {CAREER_NARRATIVE.map((paragraph, idx) => (
-                    <p key={idx}>{paragraph}</p>
-                  ))}
-                </div>
               </div>
             </div>
           </div>
