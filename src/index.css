@@ -44,3 +44,41 @@
   will-change: transform, opacity;
   animation: eon-drop-in 1.05s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
+
+@keyframes eon-text-rise {
+  0% {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+main h1,
+main h2,
+main h3,
+main p,
+main li,
+main dl,
+main details,
+main article > div {
+  animation: eon-text-rise 0.78s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+main h1 {
+  animation-delay: 0.04s;
+}
+main h2 {
+  animation-delay: 0.08s;
+}
+main p {
+  animation-delay: 0.14s;
+}
+main h3,
+main li,
+main dl,
+main details {
+  animation-delay: 0.18s;
+}

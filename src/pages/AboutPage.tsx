@@ -191,14 +191,14 @@ export default function AboutPage() {
         {/* 01. WHERE WE TAUGHT */}
         <section className="mt-20 sm:mt-24" aria-labelledby="about-clients">
           <BlockHead id="about-clients" title="OUR CLIENTS" />
-          <div className="relative mt-10 bg-white/80 p-5 sm:mt-12 sm:p-8">
+          <div className="mt-10 sm:mt-12">
             <img
-              src={asset('images/trusted-by-color.png')}
+              src={asset('images/trusted-by-color-cutout-perfect.png')}
               alt="언요가와 함께한 다수 기업·기관의 로고 벽"
-              width={1364}
-              height={498}
+              width={1502}
+              height={704}
               loading="lazy"
-              className="mx-auto w-full max-w-4xl mix-blend-multiply"
+              className="mx-auto w-full max-w-4xl"
             />
           </div>
         </section>
