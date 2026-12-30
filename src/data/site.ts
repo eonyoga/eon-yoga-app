@@ -239,8 +239,8 @@ export const PROFILE_PHOTO: SitePhoto = {
 export const FIELD_PHOTOS: SitePhoto[] = [
   {
     src: 'images/field-01-soundbath.jpg',
-    alt: '스튜디오에서 진행한 싱잉볼 사운드 배스 출강 현장',
-    caption: '사운드 배스 · 스튜디오',
+    alt: '군포문화재단에서 진행한 싱잉볼 사운드 배스 출강 현장',
+    caption: '군포문화재단 · 사운드 배스',
     tone: 'green',
   },
   {
@@ -254,18 +254,6 @@ export const FIELD_PHOTOS: SitePhoto[] = [
     alt: '야외 공간에서 진행한 단체 명상 출강 현장',
     caption: '야외 단체 명상 · 루프탑',
     tone: 'ivory',
-  },
-  {
-    src: 'images/cases/program-03-ritual.jpg',
-    alt: 'bsi Korea 차 명상과 크리스탈 싱잉볼 사운드 리추얼',
-    caption: 'bsi Korea · 차 명상 리추얼',
-    tone: 'green',
-  },
-  {
-    src: 'images/cases/program-04-tea.jpg',
-    alt: 'bsi Korea 웰컴 티와 프로그램 카드 세팅',
-    caption: 'bsi Korea · 오감 웰니스 리추얼',
-    tone: 'green',
   },
   {
     src: 'images/cases/case-bsi-rest.jpg',
