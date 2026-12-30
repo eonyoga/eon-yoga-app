@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { CONTACT_EMAIL, INSTAGRAM_HANDLE, INSTAGRAM_URL } from '../data/site'
+import { CONTACT } from '../config/contact'
 
 export default function SiteFooter() {
   return (
@@ -11,16 +11,16 @@ export default function SiteFooter() {
             <p className="mt-2 text-[13px] text-sage-ink/60">언요가 (EON YOGA) · Wellness Studio</p>
           </div>
           <nav className="flex flex-col gap-2.5 text-[13px] text-sage-ink/70 sm:items-end" aria-label="바닥글 링크">
-            <a href={`mailto:${CONTACT_EMAIL}`} className="transition-colors hover:text-sage">
-              {CONTACT_EMAIL}
+            <a href={CONTACT.email.href} className="transition-colors hover:text-sage">
+              {CONTACT.email.label}
             </a>
             <a
-              href={INSTAGRAM_URL}
+              href={CONTACT.instagram.url}
               target="_blank"
               rel="noreferrer noopener"
               className="transition-colors hover:text-sage"
             >
-              Instagram {INSTAGRAM_HANDLE}
+              Instagram {CONTACT.instagram.label}
             </a>
             <Link to="/admin" className="text-sage-soft transition-colors hover:text-sage">
               관리자

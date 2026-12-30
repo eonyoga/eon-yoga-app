@@ -1,0 +1,62 @@
+import type { ReactNode } from 'react'
+import { asset } from '../lib/paths'
+import type { PhotoTone, SitePhoto } from '../data/site'
+
+type WatermarkedPhotoProps = Omit<SitePhoto, 'caption'> & {
+  /** 워터마크 제외 (기업 로고월 등 사진이 아닌 이미지) */
+  watermark?: boolean
+  /** 사진 밝기에 맞춰 워터마크 색을 고릅니다. 기본값은 데이터의 tone 을 따릅니다. */
+  tone?: PhotoTone
+  width?: number
+  height?: number
+  className?: string
+  imgClassName?: string
+  loading?: 'lazy' | 'eager'
+  /** 워터마크 크기 (기본: 사진 높이의 약 11%) */
+  markClassName?: string
+  /** 사진 위에 덮는 스크림·그라데이션 (워터마크 아래에 그려집니다) */
+  overlay?: ReactNode
+}
+
+/**
+ * 사이트의 모든 사진은 이 컴포넌트로 감싸면
+ * 오른쪽 아래에 투명 EON 심볼 워터마크가 자동으로 겹쳐 표시됩니다.
+ * (새 사진을 추가할 때도 이 컴포넌트만 쓰면 됩니다.)
+ */
+export default function WatermarkedPhoto({
+  src,
+  alt,
+  tone = 'green',
+  watermark = true,
+  width,
+  height,
+  className = '',
+  imgClassName = '',
+  loading = 'lazy',
+  markClassName = 'h-[11%]',
+  overlay,
+}: WatermarkedPhotoProps) {
+  const markSrc = asset(tone === 'ivory' ? 'images/eon-watermark-ivory.png' : 'images/eon-watermark-green.png')
+
+  return (
+    <span className={`relative block overflow-hidden ${className}`}>
+      <img
+        src={asset(src)}
+        alt={alt}
+        width={width}
+        height={height}
+        loading={loading}
+        className={`block w-full ${imgClassName}`}
+      />
+      {overlay}
+      {watermark && (
+        <img
+          src={markSrc}
+          alt=""
+          aria-hidden
+          className={`pointer-events-none absolute bottom-[3.5%] right-[3.5%] w-auto select-none opacity-80 ${markClassName}`}
+        />
+      )}
+    </span>
+  )
+}
