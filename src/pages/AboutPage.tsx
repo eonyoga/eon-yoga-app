@@ -12,13 +12,12 @@ import {
 } from '../data/site'
 import { asset } from '../lib/paths'
 
-function BlockHead({ id, label, title }: { id: string; label: string; title: string }) {
+function BlockHead({ id, title }: { id: string; title: string }) {
   return (
     <div className="border-t border-ink/10 pt-8">
-      <p className="text-[11px] font-medium tracking-[0.3em] text-sage-soft">{label}</p>
       <h2
         id={id}
-        className="mt-3 text-[26px] font-medium leading-[1.2] tracking-[-0.02em] text-ink sm:text-[36px]"
+        className="text-[26px] font-medium leading-[1.2] tracking-[-0.02em] text-ink sm:text-[36px]"
       >
         {title}
       </h2>
@@ -33,13 +32,12 @@ export default function AboutPage() {
         no="01"
         en="ABOUT"
         title="언요가 소개"
-        lead="몸과 마음이 함께 숨을 고르는 시간을 만드는 웰니스 스튜디오입니다. 세 가지 질문으로 언요가를 소개합니다."
       />
 
       <div className="mx-auto max-w-6xl px-5 pb-24 pt-14 sm:px-10 sm:pb-32 sm:pt-20">
-        {/* 01. 어디에서 강의했는가? */}
+        {/* 01. WHERE WE TAUGHT */}
         <section aria-labelledby="about-clients">
-          <BlockHead id="about-clients" label="OUR CLIENTS" title="어디에서 강의했는가?" />
+          <BlockHead id="about-clients" title="WHERE WE TAUGHT" />
           <div className="mt-10 sm:mt-12">
             <div><img
               src={asset('images/trusted-by-color-cutout.png')}
@@ -52,9 +50,9 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* 02. 누가 진행하는가? */}
+        {/* 02. WHO LEADS */}
         <section className="mt-20 sm:mt-24" aria-labelledby="about-instructor">
-          <BlockHead id="about-instructor" label="INSTRUCTOR" title="누가 진행하는가?" />
+          <BlockHead id="about-instructor" title="WHO LEADS" />
           <div className="mt-10 grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
             <div className="lg:col-span-4">
               <WatermarkedPhoto
@@ -125,9 +123,9 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* 03. 어떻게 운영하는가? */}
+        {/* 03. HOW WE OPERATE */}
         <section className="mt-20 sm:mt-24" aria-labelledby="about-how">
-          <BlockHead id="about-how" label="HOW WE WORK" title="어떻게 운영하는가?" />
+          <BlockHead id="about-how" title="HOW WE OPERATE" />
 
           <div className="mt-10 grid grid-cols-1 gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
