@@ -2,12 +2,14 @@ import { Link } from 'react-router-dom'
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import { SectionHead } from '../components/ui'
 import WatermarkedPhoto from '../components/WatermarkedPhoto'
-import { FIELD_PHOTOS } from '../data/site'
 import { asset } from '../lib/paths'
 import { mailtoHref } from '../config/contact'
 
-/** 히어로 배경: 참여자 얼굴이 모두 블러 처리된 안전한 현장 컷 */
-const HERO_PHOTO = FIELD_PHOTOS[0]
+/** 히어로 배경: 참여자 전원 뒷모습 · 강사님과 THERAPY YOGA 슬라이드가 선명한 현장 컷 */
+const HERO_PHOTO = {
+  src: 'images/cases/case-therapy-slide.jpg',
+  alt: '언요가 대표 박혜빈이 진행하는 테라피 요가 출강 현장',
+}
 
 const SUMMARY_LINKS = [
   {
@@ -47,7 +49,7 @@ export default function MainPage() {
       >
         <WatermarkedPhoto
           src={HERO_PHOTO.src}
-          alt="스튜디오에서 진행한 싱잉볼 사운드 배스 출강 현장"
+          alt={HERO_PHOTO.alt}
           tone="ivory"
           loading="eager"
           className="absolute inset-0"
