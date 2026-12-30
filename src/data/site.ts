@@ -8,6 +8,8 @@ export type SitePhoto = {
   caption: string
   /** 사진 밝기에 따라 워터마크 색을 고릅니다. green = 밝은 사진 / ivory = 어두운 사진 */
   tone: PhotoTone
+  /** 매칭되는 4대 프로그램 이름 */
+  program?: string
 }
 
 export const PROGRAM_HEADER = {
@@ -216,114 +218,133 @@ export const PROFILE_PHOTO: SitePhoto = {
 export const FIELD_PHOTOS: SitePhoto[] = [
   {
     src: 'images/field-01-soundbath.jpg',
+    program: '스트레스 관리 및 명상 프로그램',
     alt: '군포문화재단에서 진행한 싱잉볼 사운드 배스 출강 현장',
     caption: '군포문화재단 · 사운드 배스',
     tone: 'green',
   },
   {
     src: 'images/field-03-rooftop.jpg',
+    program: '스트레스 관리 및 명상 프로그램',
     alt: '야외 공간에서 진행한 단체 명상 출강 현장',
     caption: '야외 단체 명상 · 루프탑',
     tone: 'ivory',
   },
   {
     src: 'images/cases/case-bsi-rest.jpg',
+    program: '스트레스 관리 및 명상 프로그램',
     alt: 'bsi Korea 임직원 깊은 이완 및 핸즈온 세션',
     caption: 'bsi Korea · 깊은 이완 세션',
     tone: 'ivory',
   },
   {
     src: 'images/cases/case-senior-chair.jpg',
+    program: '신체 건강 프로그램',
     alt: '대한노인회 단체 체어요가 및 스트레칭 현장',
     caption: '대한노인회 · 체어요가 & 사운드 힐',
     tone: 'green',
   },
   {
     src: 'images/cases/case-nowon-yoga.jpg',
+    program: '신체 건강 프로그램',
     alt: '서울청년센터 노원 테라피 요가 동작 안내',
     caption: '서울청년센터 노원 · 테라피 요가',
     tone: 'green',
   },
   {
     src: 'images/cases/case-therapy-slide.jpg',
+    program: '신체 건강 프로그램',
     alt: '테라피 요가 움직임 안내 수업 현장',
     caption: '테라피 요가 · 움직임 안내',
     tone: 'green',
   },
   {
     src: 'images/cases/program-02-sound.jpg',
+    program: '스트레스 관리 및 명상 프로그램',
     alt: '군포 평생학습원 싱잉볼 사운드 배스 현장',
     caption: '군포 평생학습원 · 회복 리추얼',
     tone: 'ivory',
   },
   {
     src: 'images/cases/program-01-chair.jpg',
+    program: '신체 건강 프로그램',
     alt: '기업 강의실 의자 스트레칭 출강 현장',
     caption: '오피스 · 체어 스트레칭',
     tone: 'green',
   },
   {
     src: 'images/cases/case-hanacard-soundbath.jpg',
+    program: '스트레스 관리 및 명상 프로그램',
     alt: '우아한형제들 우아한 리프레시 타임 사운드 배스 현장',
     caption: '우아한형제들 · 우아한 리프레시 타임',
     tone: 'ivory',
   },
   {
     src: 'images/cases/case-alchemy-candles.jpg',
+    program: '힐링 체험 및 취미 프로그램',
     alt: '크리스탈 알케미 싱잉볼과 캔들 사운드 배스 연주',
     caption: '크리스탈 알케미 싱잉볼 · 사운드 배스',
     tone: 'green',
   },
   {
     src: 'images/cases/case-overhead-stretch.jpg',
+    program: '스트레스 관리 및 명상 프로그램',
     alt: '저녁 크리스탈 싱잉볼 사운드 배스 연주 현장',
     caption: '저녁 사운드 배스 · 크리스탈 싱잉볼',
     tone: 'ivory',
   },
   {
     src: 'images/cases/case-handson-back.jpg',
+    program: '스트레스 관리 및 명상 프로그램',
     alt: '온블랙 사우나 X 언요가 협업 사운드 명상 현장',
     caption: '온블랙 사우나 X 언요가 · 사운드 명상',
     tone: 'ivory',
   },
   {
     src: 'images/cases/case-savasana-overhead.jpg',
+    program: '스트레스 관리 및 명상 프로그램',
     alt: '싱잉볼 세팅과 참여자들의 사바사나 깊은 휴식',
     caption: '사운드 배스 · 사바사나',
     tone: 'green',
   },
   {
     src: 'images/cases/case-gift-kits.jpg',
+    program: '건강한 생활 및 친환경 체험 프로그램',
     alt: '고요한 호흡 미니 싱잉볼 키트 패키지',
     caption: '고요한 호흡 · 미니 싱잉볼 키트',
     tone: 'green',
   },
   {
     src: 'images/field-02-therapy.jpg',
+    program: '힐링 체험 및 취미 프로그램',
     alt: '참여자에게 싱잉볼을 올려 진행하는 테라피 싱잉볼 출강 현장',
     caption: '테라피 싱잉볼 · 1:1',
     tone: 'ivory',
   },
   {
     src: 'images/cases/case-woowa-soundbath.jpg',
+    program: '스트레스 관리 및 명상 프로그램',
     alt: '싱잉볼 사운드 배스 깊은 휴식 현장',
     caption: '싱잉볼 사운드 배스 · 깊은 휴식',
     tone: 'green',
   },
   {
     src: 'images/cases/case-bowls-lineup.jpg',
+    program: '힐링 체험 및 취미 프로그램',
     alt: '청년 웰니스 싱잉볼 체험 현장',
     caption: '청년 웰니스 · 싱잉볼 체험',
     tone: 'green',
   },
   {
     src: 'images/cases/case-mof-outdoor.jpg',
+    program: '신체 건강 프로그램',
     alt: '해양수산부 어촌올래 야외 단체 체어요가 현장',
     caption: '해양수산부 · 어촌올래! 야외 체어요가',
     tone: 'green',
   },
   {
     src: 'images/cases/case-rose-waterbowl.jpg',
+    program: '건강한 생활 및 친환경 체험 프로그램',
     alt: '장미 꽃잎과 캔들로 꾸민 워터 싱잉볼 리추얼 세팅',
     caption: '캔들 & 워터 싱잉볼 리추얼',
     tone: 'ivory',

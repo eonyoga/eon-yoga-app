@@ -41,8 +41,8 @@ export default function AboutPage() {
         <section aria-labelledby="about-clients">
           <BlockHead id="about-clients" label="OUR CLIENTS" title="어디에서 강의했는가?" />
           <div className="mt-10 sm:mt-12">
-            <div className="bg-[#FAF7F2] px-6 py-8 sm:px-12 sm:py-10"><img
-              src={asset('images/trusted-by-color.png')}
+            <div><img
+              src={asset('images/trusted-by-color-cutout.png')}
               alt="언요가와 함께한 다수 기업·기관의 로고 벽"
               width={1364}
               height={498}

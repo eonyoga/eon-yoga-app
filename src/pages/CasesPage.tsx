@@ -139,7 +139,7 @@ export default function CasesPage() {
               <div className="mt-8 grid grid-cols-1 gap-8 border-t border-ink/10 pt-8 sm:grid-cols-12">
                 <div className="sm:col-span-5">
                   <h2 className="text-[28px] font-medium leading-[1.15] tracking-[-0.02em] text-ink sm:text-[36px]">
-                    {activeMeta.title}
+                    {active.program ?? activeMeta.title}
                   </h2>
                   <dl className="mt-6 space-y-4 text-[13px]">
                     <div>
