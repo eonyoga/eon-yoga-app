@@ -301,10 +301,10 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/gs-nowon3w.jpg',
-    program: '신체 건강 프로그램',
-    keywords: ['청년', '테라피 요가'],
-    alt: '서울청년센터 노원 3주 요가 클래스 현장',
-    caption: '서울청년센터 노원 · 3주 요가 클래스',
+    program: '스트레스 관리 및 명상 프로그램',
+    keywords: ['청년', '사운드 배스', '싱잉볼'],
+    alt: '서울청년센터 노원 안대 착용 사운드 배스 명상 현장',
+    caption: '서울청년센터 노원 · 사운드 배스',
     tone: 'ivory',
   },
   {
