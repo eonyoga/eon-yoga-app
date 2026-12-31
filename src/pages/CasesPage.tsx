@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import { PageIntro, SectionHead } from '../components/ui'
@@ -8,6 +9,45 @@ type FieldPhotoItem = (typeof FIELD_PHOTOS)[number]
 
 const TONE_IMG =
   'saturate-[0.76] sepia-[0.1] contrast-[1.03] brightness-[0.98] transition-all duration-500 group-hover:scale-[1.03] group-hover:saturate-100 group-hover:sepia-0'
+
+const FILTER_OPTIONS = [
+  { id: 'all', label: '전체' },
+  { id: 'outdoor', label: '야외' },
+  { id: 'chair', label: '체어 · 오피스' },
+  { id: 'sound', label: '사운드 배스' },
+  { id: 'singing', label: '싱잉볼' },
+  { id: 'aroma', label: '아로마 · 캔들' },
+  { id: 'corporate', label: '임직원 · 기업' },
+  { id: 'public', label: '청년 · 공공' },
+  { id: 'brand', label: '브랜드 · 키트' },
+] as const
+
+type FilterId = (typeof FILTER_OPTIONS)[number]['id']
+
+function matchesFilter(photo: FieldPhotoItem, filter: FilterId): boolean {
+  if (filter === 'all') return true
+  const hay = `${photo.caption} ${photo.alt} ${photo.program ?? ''} ${(photo.keywords ?? []).join(' ')}`
+  switch (filter) {
+    case 'outdoor':
+      return /야외|루프탑|어촌올래/.test(hay)
+    case 'chair':
+      return /체어|의자|오피스|강의실/.test(hay)
+    case 'sound':
+      return /사운드\s*배스|사운드\s*명상|사운드\s*테라피|사운드\s*힐|크리스탈/.test(hay)
+    case 'singing':
+      return /싱잉볼|워터|사바사나/.test(hay)
+    case 'aroma':
+      return /아로마|캔들|감정\s*테라피|향기/.test(hay)
+    case 'corporate':
+      return /임직원|기업|하나카드|NHN|우아한형제들|bsi|도드람|사내동아리/.test(hay)
+    case 'public':
+      return /청년|노원|서초|영등포|1인가구|군포|경찰병원|대한노인회|해양수산부|지역아동센터|키즈|시니어/.test(hay)
+    case 'brand':
+      return /브랜드|옥산백|롯데백화점|온블랙|키트|미니|협업/.test(hay)
+    default:
+      return true
+  }
+}
 
 function splitCaption(caption: string) {
   const parts = caption.split('·').map((s) => s.trim())
@@ -53,24 +93,56 @@ function extractKeywords(photo: FieldPhotoItem): string[] {
 }
 
 export default function CasesPage() {
+  const [active, setActive] = useState<FilterId>('all')
+  const filtered = FIELD_PHOTOS.filter((p) => matchesFilter(p, active))
+
   return (
     <>
       <PageIntro
         no="03"
         en="CASES"
-        title="출강 사례 · 현장 기록"
-        lead="실제 출강 현장의 순간들입니다. 참여자 얼굴은 블러 처리하거나 얼굴이 보이지 않는 컷만 담았습니다."
-      />
+        title={
+          <span className="font-display font-black tracking-[-0.05em]">
+            CASES
+          </span>
+        }
+      >
+        <div
+          className="mt-7 flex flex-wrap gap-2"
+          role="tablist"
+          aria-label="출강 사례 키워드 필터"
+        >
+          {FILTER_OPTIONS.map((opt) => {
+            const isActive = active === opt.id
+            return (
+              <button
+                key={opt.id}
+                type="button"
+                role="tab"
+                aria-selected={isActive}
+                onClick={() => setActive(opt.id)}
+                className={`border px-3.5 py-2 text-[12px] font-medium tracking-[0.02em] transition-colors ${
+                  isActive
+                    ? 'border-[#F3EFE6] bg-[#F3EFE6] text-[#1D2D23]'
+                    : 'border-ink/25 bg-transparent text-ink/75 hover:border-ink/60 hover:text-ink'
+                }`}
+              >
+                {opt.label}
+              </button>
+            )
+          })}
+        </div>
+      </PageIntro>
 
-      <div className="mx-auto max-w-6xl px-5 pb-24 pt-10 sm:px-10 sm:pb-32 sm:pt-14">
+      <div className="mx-auto max-w-6xl px-5 pb-24 pt-10 sm:px-10 sm:pb-32 sm:pt-12">
         <div className="grid grid-cols-1 gap-x-5 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-          {FIELD_PHOTOS.map((photo, index) => {
+          {filtered.map((photo, index) => {
             const { client, title } = splitCaption(photo.caption)
             const keywords = extractKeywords(photo)
             return (
               <article
-                key={photo.src}
-                style={{ animationDelay: `${Math.min(index, 12) * 55}ms` }}
+                key={`${active}-${photo.src}`}
+                style={{ animationDelay: `${Math.min(index, 12) * 45}ms` }}
                 className="eon-drop group"
               >
                 <div className="relative overflow-hidden bg-cream-soft">

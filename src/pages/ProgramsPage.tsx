@@ -6,29 +6,21 @@ import { CONTACT, mailtoHref } from '../config/contact'
 
 const CARD_META = [
   {
-    panelBg: 'bg-[#283E30]',
-    kickerColor: 'text-[#9BC0A4]',
     subLabel: '60분 · 90분 / 맞춤',
     shortDesc: '일상 속 긴장을 풀고\n편안한 움직임을 더하는 시간',
     detailTitle: '몸이 먼저 쉬어야\n마음도 가벼워지니까.',
   },
   {
-    panelBg: 'bg-[#22342C]',
-    kickerColor: 'text-[#A8C6B0]',
     subLabel: '60분 · 90분 / 사운드 배스',
     shortDesc: '호흡과 싱잉볼의 울림으로\n깊은 휴식을 만나는 시간',
     detailTitle: '소리와 호흡만으로\n깊이 이완되는 휴식.',
   },
   {
-    panelBg: 'bg-[#353F30]',
-    kickerColor: 'text-[#C2C8A5]',
     subLabel: '원데이 · 워크숍 / 키트',
     shortDesc: '향기·소리·차·손길로 채우는\n오감 참여형 힐링 클래스',
     detailTitle: '가볍게 참여하고\n오래 기억에 남는 경험.',
   },
   {
-    panelBg: 'bg-[#2A3B31]',
-    kickerColor: 'text-[#9CC0AA]',
     subLabel: '협업 · 리트릿 / 맞춤',
     shortDesc: '건강한 식생활과 지속가능한\n일상의 리추얼을 나누는 시간',
     detailTitle: '수업이 끝난 뒤에도\n일상에 남는 좋은 습관.',
@@ -37,18 +29,18 @@ const CARD_META = [
 
 export default function ProgramsPage() {
   return (
-    <div className="pb-28 pt-20 sm:pb-36 sm:pt-24">
-      {/* 01–04 매거진 분할 히어로 + 하단 화이트 스트립 (모바일·PC 동일 좌우 분할) */}
-      <div className="space-y-8 sm:space-y-14">
+    <div className="bg-[#1D2D23] pb-28 pt-20 sm:pb-36 sm:pt-24">
+      {/* 01–04 원톤 매거진 분할 레이아웃 */}
+      <div className="divide-y divide-ink/15 border-y border-ink/15">
         {PROGRAM_GROUPS.map((group, index) => {
           const meta = CARD_META[index] ?? CARD_META[0]
           return (
             <article
               key={group.no}
               id={`program-${group.no}`}
-              className="scroll-mt-24 overflow-hidden border-y border-ink/10 bg-[#17241C]/85 text-[#F3EFE6]"
+              className="scroll-mt-24 overflow-hidden bg-[#1D2D23] text-[#F3EFE6]"
             >
-              {/* 상단: 직각 사진 + 솔리드 컬러 블록 (모바일에서도 좌우 나란히) */}
+              {/* 상단: 직각 사진 + 원톤 텍스트 블록 (모바일·PC 동일 좌우 분할) */}
               <div className="grid grid-cols-12">
                 <div className="col-span-7 xl:col-span-8">
                   <WatermarkedPhoto
@@ -63,9 +55,7 @@ export default function ProgramsPage() {
                   />
                 </div>
 
-                <div
-                  className={`${meta.panelBg} col-span-5 flex flex-col justify-between p-4 sm:p-10 lg:p-12 xl:col-span-4 xl:p-14`}
-                >
+                <div className="col-span-5 flex flex-col justify-between bg-[#1D2D23] p-4 sm:p-10 lg:p-12 xl:col-span-4 xl:p-14">
                   <div>
                     <p className="font-display text-[8.5px] font-bold tracking-[0.14em] text-[#CBE0D0]/85 uppercase sm:text-[11.5px] sm:tracking-[0.18em]">
                       {group.en} / {group.no}
@@ -102,12 +92,10 @@ export default function ProgramsPage() {
                 </div>
               </div>
 
-              {/* 하단 다크 스트립: 좌측 핵심 문구 + 우측 불릿 리스트 (모바일·PC 동일 2단) */}
+              {/* 하단 원톤 스트립: 좌측 핵심 문구 + 우측 불릿 리스트 (모바일·PC 동일 2단) */}
               <div className="mx-auto grid max-w-6xl grid-cols-12 items-center gap-4 border-t border-[#F3EFE6]/10 px-4 py-8 sm:gap-8 sm:px-10 sm:py-16">
                 <div className="col-span-5 sm:col-span-6">
-                  <p
-                    className={`font-display text-[8.5px] font-bold tracking-[0.16em] uppercase sm:text-[11px] sm:tracking-[0.2em] ${meta.kickerColor}`}
-                  >
+                  <p className="font-display text-[8.5px] font-bold tracking-[0.16em] text-[#9BC0A4] uppercase sm:text-[11px] sm:tracking-[0.2em]">
                     PROGRAM DETAIL
                   </p>
                   <h3 className="mt-2 whitespace-pre-line font-display text-[15px] font-extrabold leading-[1.3] tracking-[-0.03em] text-[#F3EFE6] sm:mt-3 sm:text-[32px]">
