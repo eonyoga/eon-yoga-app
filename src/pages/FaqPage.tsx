@@ -20,9 +20,14 @@ export default function FaqPage() {
       <PageIntro
         no="04"
         en="FAQ"
-        title="자주 묻는 질문"
-        lead="기업·기관 웰니스·HR 담당자분들이 강의를 찾고 선택할 때 가장 많이 묻는 질문을 언요가의 클래스 성향에 맞춰 정리했습니다."
-      />
+        title={
+          <span className="font-display font-black tracking-[-0.05em]">FAQ</span>
+        }
+      >
+        <p className="mt-3 text-[12.5px] leading-6 text-ink/55">
+          추가 문의 사항은 편하게 연락해 주세요.
+        </p>
+      </PageIntro>
 
       <div className="mx-auto max-w-5xl px-5 pb-20 pt-12 sm:px-10 sm:pb-28 sm:pt-16">
         {/* 카테고리 필터 */}
