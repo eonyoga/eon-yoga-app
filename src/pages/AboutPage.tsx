@@ -1,5 +1,3 @@
-import { Link } from 'react-router-dom'
-import { ArrowRight } from 'lucide-react'
 import { SubHead } from '../components/ui'
 import WatermarkedPhoto from '../components/WatermarkedPhoto'
 import {
@@ -105,54 +103,6 @@ export default function AboutPage() {
                         </p>
                         <p className="mt-0.5 text-[12.5px] leading-5 text-ink/55">{item.detail}</p>
                       </div>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* 03. HOW WE OPERATE */}
-        <section className="mt-20 sm:mt-24" aria-labelledby="about-how">
-          <BlockHead id="about-how" title="HOW WE WORK" />
-
-          <div className="mt-10 grid grid-cols-1 gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-7">
-              <h3 className="text-[20px] font-medium tracking-[-0.01em] text-ink sm:text-[24px]">
-                맞춤형 기획
-              </h3>
-              <p className="mt-3 text-[14.5px] leading-7 text-ink/65">
-                기업 임직원 복지부터 조직문화·팀빌딩, 기업 행사·브랜드 협업, 공공기관·지역사회
-                프로그램까지 — 운영 목적과 참여 대상, 공간과 인원에 따라 프로그램을 맞춤 구성합니다.
-                원데이 클래스부터 정기 출강, 다회차 교육, 사내 웰니스 데이, 반일·종일 프로그램까지
-                운영 형태도 자유롭게 조합할 수 있습니다.
-              </p>
-
-              <Link
-                to="/cases"
-                className="mt-8 inline-flex items-center gap-2 border-b border-sage/30 pb-1 text-[13px] tracking-[0.08em] text-sage transition-colors hover:border-sage"
-              >
-                출강 사례 · 현장 기록 보기
-                <ArrowRight className="h-3.5 w-3.5" aria-hidden />
-              </Link>
-            </div>
-
-            <div className="lg:col-span-5">
-              <div className="h-full border border-ink/15 bg-cream-soft/45 p-6 sm:p-7">
-                <h3 className="text-[18px] font-medium text-ink sm:text-[20px]">참여자 후기</h3>
-                <ul className="mt-5 space-y-4">
-                  {[
-                    '90분 동안 온전히 나를 바라볼 수 있었던 시간이었습니다. 프로그램의 취지에 정말 잘 맞는 경험이었어요.',
-                    '회사 일과 인간관계로 지쳐 있었는데, 몸과 마음이 모두 회복되는 시간이었습니다. 오래 기억에 남을 프로그램이었어요.',
-                    '퇴근 후 이런 프로그램에 참여할 수 있어 정말 감사했습니다. 처음인데도 깊이 이완되었고, 다음에도 꼭 다시 참여하고 싶습니다.',
-                    '싱잉볼의 울림 덕분에 몸이 편안해지고 머릿속까지 맑아지는 느낌이었습니다. 바쁜 일상 속에서 나를 돌볼 수 있었던 소중한 시간이었습니다.',
-                  ].map((quote, idx) => (
-                    <li
-                      key={idx}
-                      className="border-l border-sage/45 pl-3.5 text-[13.5px] leading-7 text-ink/80"
-                    >
-                      “{quote}”
                     </li>
                   ))}
                 </ul>
