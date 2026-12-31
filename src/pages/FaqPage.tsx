@@ -1,5 +1,4 @@
-import { Link } from 'react-router-dom'
-import { ArrowRight, Plus } from 'lucide-react'
+import { Plus } from 'lucide-react'
 import { PageIntro } from '../components/ui'
 import { FAQS } from '../data/faq'
 
@@ -43,20 +42,6 @@ export default function FaqPage() {
               <p className="pb-7 pl-8 pr-2 text-[14px] leading-8 text-ink/65 sm:pl-9">{faq.a}</p>
             </details>
           ))}
-        </div>
-
-        <div className="mt-12 border border-ink/10 bg-cream-soft/60 p-6 sm:p-7">
-          <p className="text-[14px] leading-7 text-ink/70">
-            찾으시는 답이 없다면 편하게 문의해 주세요. 일정과 인원, 원하시는 방향을 알려 주시면 맞춤
-            구성을 정리해 안내드립니다.
-          </p>
-          <Link
-            to="/contact"
-            className="mt-4 inline-flex items-center gap-2 border-b border-sage/30 pb-1 text-[13px] tracking-[0.08em] text-sage transition-colors hover:border-sage"
-          >
-            강의 및 협업 문의하기
-            <ArrowRight className="h-3.5 w-3.5" aria-hidden />
-          </Link>
         </div>
       </div>
     </>
