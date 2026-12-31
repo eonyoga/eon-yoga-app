@@ -21,19 +21,6 @@ const SHORT_CREDENTIALS = [
 ] as const
 import { asset } from '../lib/paths'
 
-function BlockHead({ id, title }: { id: string; title: string }) {
-  return (
-    <div className="border-t border-ink/10 pt-8">
-      <h2
-        id={id}
-        className="text-[26px] font-medium leading-[1.2] tracking-[-0.02em] text-ink sm:text-[36px]"
-      >
-        {title}
-      </h2>
-    </div>
-  )
-}
-
 export default function AboutPage() {
   return (
     <>
@@ -113,7 +100,14 @@ export default function AboutPage() {
 
         {/* 01. WHERE WE TAUGHT */}
         <section className="mt-20 sm:mt-24" aria-labelledby="about-clients">
-          <BlockHead id="about-clients" title="OUR CLIENTS" />
+          <div className="border-t border-ink/10 pt-8 text-center">
+            <h2
+              id="about-clients"
+              className="font-display text-[12px] font-semibold tracking-[0.28em] text-sage-light sm:text-[13px]"
+            >
+              WITH EON YOGA
+            </h2>
+          </div>
           <div className="mt-10 sm:mt-12">
             <img
               src={asset('images/trusted-by-color-cutout-perfect.png')}

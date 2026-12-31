@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { ArrowUpRight } from 'lucide-react'
 import WatermarkedPhoto from '../components/WatermarkedPhoto'
 import { CUSTOM_PROGRAM, PROGRAM_GROUPS, PROGRAM_OUTRO } from '../data/site'
-import { CONTACT, mailtoHref } from '../config/contact'
+import { CONTACT } from '../config/contact'
 
 const CARD_META = [
   {
@@ -198,22 +198,15 @@ export default function ProgramsPage() {
                 강의 및 협업 문의
                 <ArrowUpRight className="h-4 w-4" aria-hidden />
               </Link>
-              <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
-                <a
-                  href={CONTACT.kakao.url}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="text-[12px] tracking-[0.14em] text-ink/70 underline decoration-ink/30 underline-offset-4 transition-colors hover:text-sage hover:decoration-sage"
-                >
-                  {CONTACT.kakao.label}
-                </a>
-                <a
-                  href={mailtoHref('언요가 강의 및 협업 문의')}
-                  className="text-[12px] tracking-[0.14em] text-sage-soft underline decoration-sage/30 underline-offset-4 transition-colors hover:text-sage hover:decoration-sage"
-                >
-                  {PROGRAM_OUTRO[2]}
-                </a>
-              </div>
+              <a
+                href={CONTACT.kakao.url}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex w-full items-center justify-center gap-2 border border-sage/60 px-7 py-4 text-[13px] font-semibold tracking-[0.14em] text-ink transition-colors hover:border-sage hover:text-sage sm:w-auto"
+              >
+                {CONTACT.kakao.label}
+                <ArrowUpRight className="h-4 w-4" aria-hidden />
+              </a>
             </div>
           </div>
         </section>
