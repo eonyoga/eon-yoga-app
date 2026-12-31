@@ -209,7 +209,6 @@ export default function CasesPage() {
             title={
               <span id="more-stories-heading">더 많은 출강 사례가 이곳에 이어집니다</span>
             }
-            lead="기관별 출강 기록과 현장 이야기를 차례로 정리해 추가할 예정입니다. 우리 기관에 맞는 진행이 궁금하시다면 언제든 문의해 주세요."
           />
           <Link
             to="/contact"
