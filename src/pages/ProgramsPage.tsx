@@ -36,28 +36,31 @@ function DrawingLineList({ items }: { items: readonly string[] }) {
           aria-hidden
           className="absolute bottom-1 left-0 top-1 w-[1.5px] bg-[#F3EFE6]/16"
         />
-        {/* 스크롤 시 위에서 아래로 아주 천천히 그려지는 세이지 세로선 */}
+        {/* 스크롤 시 위에서 아래로 일정하게 그려지는 세이지 세로선 */}
         <span
           aria-hidden
-          className={`absolute bottom-1 left-0 top-1 w-[2px] origin-top bg-[#9BC0A4] transition-transform duration-[3800ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${
+          className={`absolute bottom-1 left-0 top-1 w-[2px] origin-top bg-[#9BC0A4] transition-transform duration-[3200ms] ease-linear ${
             visible ? 'scale-y-100' : 'scale-y-0'
           }`}
         />
 
         <ul className="space-y-3.5 sm:space-y-5">
-          {items.map((item, i) => (
-            <li
-              key={item}
-              style={{ transitionDelay: `${400 + i * 550}ms` }}
-              className={`text-[14px] font-medium leading-snug tracking-[-0.015em] transition-all duration-[2600ms] ease-out sm:text-[17px] ${
-                visible
-                  ? 'translate-x-0 text-[#F3EFE6] opacity-100'
-                  : 'translate-x-2 text-[#F3EFE6] opacity-20'
-              }`}
-            >
-              {item}
-            </li>
-          ))}
+          {items.map((item, i) => {
+            const delayMs = Math.round((i / Math.max(items.length, 1)) * 2700)
+            return (
+              <li
+                key={item}
+                style={{ transitionDelay: `${delayMs}ms` }}
+                className={`text-[14px] font-medium leading-snug tracking-[-0.015em] transition-all duration-[750ms] ease-out sm:text-[17px] ${
+                  visible
+                    ? 'translate-y-0 text-[#F3EFE6] opacity-100'
+                    : '-translate-y-1 text-[#F3EFE6] opacity-20'
+                }`}
+              >
+                {item}
+              </li>
+            )
+          })}
         </ul>
       </div>
     </div>
