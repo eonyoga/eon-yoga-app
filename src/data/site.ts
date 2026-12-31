@@ -175,7 +175,6 @@ export const STEPS = [
 
 export const STATS = [
   { value: '1,000', unit: '시간+', label: '누적 출강' },
-  { value: '다수', unit: '', label: '기업·기관 출강' },
   { value: '8', unit: '년 차', label: '요가·명상·싱잉볼 안내' },
 ] as const
 

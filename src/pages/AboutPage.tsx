@@ -3,7 +3,6 @@ import { ArrowRight } from 'lucide-react'
 import { SubHead } from '../components/ui'
 import WatermarkedPhoto from '../components/WatermarkedPhoto'
 import {
-  CUSTOM_PROGRAM,
   PROFILE_PHOTO,
   STATS,
 } from '../data/site'
@@ -53,22 +52,23 @@ export default function AboutPage() {
         <section aria-labelledby="about-instructor">
           <div className="border-t border-ink/10 pt-8" id="about-instructor" />
           <div className="mt-6 grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
-            <div className="lg:col-span-4">
+            <div className="-mx-5 lg:col-span-4 lg:mx-0">
               <WatermarkedPhoto
                 src={PROFILE_PHOTO.src}
                 alt={PROFILE_PHOTO.alt}
                 tone={PROFILE_PHOTO.tone}
                 width={720}
                 height={969}
-                className="mx-auto max-w-[280px] lg:max-w-full"
+                className="w-full"
+                imgClassName="w-full object-cover object-top"
               />
             </div>
 
             <div className="lg:col-span-8">
-              <div className="grid grid-cols-3 gap-4 border-y border-ink/10 py-6">
+              <div className="grid grid-cols-2 gap-6 border-y border-ink/10 py-6">
                 {STATS.map((stat) => (
                   <div key={stat.label}>
-                    <p className="text-[26px] font-medium leading-none tracking-[-0.02em] text-ink sm:text-[34px]">
+                    <p className="text-[28px] font-medium leading-none tracking-[-0.02em] text-ink sm:text-[36px]">
                       {stat.value}
                       <span className="ml-1 text-[13px] font-normal text-sage-soft sm:text-[15px]">
                         {stat.unit}
@@ -79,7 +79,7 @@ export default function AboutPage() {
                 ))}
               </div>
 
-              <div className="mt-8 space-y-4 text-[14.5px] leading-[1.9] text-ink/80">
+              <div className="mt-9 space-y-5 font-serif text-[15.5px] leading-[2.05] tracking-[0.005em] text-ink/88 sm:text-[16.5px]">
                 <p>
                   안녕하세요.
                   <br />
@@ -140,38 +140,6 @@ export default function AboutPage() {
                 원데이 클래스부터 정기 출강, 다회차 교육, 사내 웰니스 데이, 반일·종일 프로그램까지
                 운영 형태도 자유롭게 조합할 수 있습니다.
               </p>
-              <div className="mt-6 space-y-5">
-                <div>
-                  <p className="text-[11px] tracking-[0.24em] text-sage-soft">
-                    {CUSTOM_PROGRAM.fields.label}
-                  </p>
-                  <div className="mt-2.5 flex flex-wrap gap-2">
-                    {CUSTOM_PROGRAM.fields.items.map((item) => (
-                      <span
-                        key={item}
-                        className="border border-ink/15 px-2.5 py-1 text-[12px] leading-5 text-ink/70"
-                      >
-                        {item}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-                <div>
-                  <p className="text-[11px] tracking-[0.24em] text-sage-soft">
-                    {CUSTOM_PROGRAM.formats.label}
-                  </p>
-                  <div className="mt-2.5 flex flex-wrap gap-2">
-                    {CUSTOM_PROGRAM.formats.items.map((item) => (
-                      <span
-                        key={item}
-                        className="border border-ink/15 px-2.5 py-1 text-[12px] leading-5 text-ink/70"
-                      >
-                        {item}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
 
               <Link
                 to="/cases"
