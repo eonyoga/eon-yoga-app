@@ -40,11 +40,11 @@ export default function AboutPage() {
                 className="w-full"
                 imgClassName="w-full object-cover object-top"
                 overlay={
-                  <div className="pointer-events-none absolute inset-x-0 bottom-0 flex justify-center bg-gradient-to-t from-[#1D2D23]/65 via-[#1D2D23]/18 to-transparent pb-5 pt-16 sm:pb-6">
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 flex justify-center bg-gradient-to-t from-[#1D2D23]/55 via-[#1D2D23]/12 to-transparent pb-3.5 pt-10 sm:pb-4">
                     <img
                       src={asset('images/eon-wellness-logo-green-grad.png')}
                       alt="EON YOGA WELLNESS STUDIO"
-                      className="h-auto w-36 select-none drop-shadow-[0_2px_10px_rgba(0,0,0,0.3)] sm:w-40"
+                      className="h-auto w-20 select-none drop-shadow-[0_1px_6px_rgba(0,0,0,0.28)] sm:w-24"
                     />
                   </div>
                 }
