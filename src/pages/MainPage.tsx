@@ -16,32 +16,26 @@ const SUMMARY_LINKS = [
     no: '01',
     to: '/about',
     title: 'ABOUT · 언요가 소개',
-    description: '어디에서, 누가, 어떻게 운영하는가 — 세 가지 질문으로 보는 언요가',
   },
   {
     no: '02',
     to: '/programs',
     title: 'PROGRAMS · 프로그램',
-    description:
-      '신체 건강 · 스트레스 관리 및 명상 · 힐링 체험 · 친환경 라이프스타일, 네 가지 분야와 맞춤형 기획·운영',
   },
   {
     no: '03',
     to: '/cases',
     title: 'CASES · 출강 사례',
-    description: '사운드 배스 · 테라피 싱잉볼 · 야외 단체 명상, 출강 현장의 기록',
   },
   {
     no: '04',
     to: '/process',
     title: 'PROCESS · 진행 방식 · 절차',
-    description: '시간 · 공간 · 복장 안내와 문의부터 결과 정리까지의 네 단계 절차',
   },
   {
     no: '05',
     to: '/faq',
     title: 'FAQ · 자주 묻는 질문',
-    description: '공간 · 복장 · 인원 · 예약 · 행정까지, 기업·기관 담당자가 가장 많이 묻는 15가지',
   },
 ] as const
 
@@ -91,9 +85,6 @@ export default function MainPage() {
             <p className="text-[16px] font-medium leading-8 text-[#F3EFE6] sm:text-[19px]">
               기업의 일상에 건강한 쉼과 회복을 더합니다.
             </p>
-            <p className="text-[14px] leading-7 text-[#F3EFE6]/85 sm:text-[15px]">
-              신체 건강부터 마음의 회복, 감각적인 체험과 지속가능한 라이프스타일까지.
-            </p>
             <p className="pt-1 text-[13px] leading-6 text-[#F3EFE6]/75">
               언요가는 기업과 기관의 목적에 맞춘 통합 웰니스 프로그램을 기획하고 운영합니다.
             </p>
@@ -142,30 +133,20 @@ export default function MainPage() {
       </section>
 
       {/* ── 02 EXPLORE ───────────────────────────────────── */}
-      <section aria-labelledby="explore-heading" className="border-t border-ink/10">
+      <section aria-label="한눈에 보기" className="border-t border-ink/10">
         <div className="mx-auto max-w-6xl px-5 py-14 sm:px-10 sm:py-16">
-          <SectionHead
-            no="02"
-            label="EXPLORE"
-            title={<span id="explore-heading">한눈에 보기</span>}
-            lead="프로그램부터 출강 사례, 자주 묻는 질문까지 — 필요한 곳으로 바로 이동하세요."
-          />
-
-          <div className="mt-10 border-t border-ink/10">
+          <div className="border-t border-ink/10">
             {SUMMARY_LINKS.map((item) => (
               <Link
                 key={item.no}
                 to={item.to}
-                className="group grid grid-cols-1 gap-x-8 gap-y-3 border-b border-ink/10 py-7 transition-colors hover:bg-cream-soft/60 sm:grid-cols-12 sm:items-center sm:py-8 sm:pl-2"
+                className="group flex items-center justify-between gap-6 border-b border-ink/10 py-7 transition-colors hover:bg-cream-soft/60 sm:py-8 sm:pl-2 sm:pr-2"
               >
-                <h3 className="text-[20px] font-medium leading-snug tracking-[-0.01em] text-ink transition-colors group-hover:text-sage sm:col-span-5 sm:text-[24px]">
+                <h3 className="text-[20px] font-medium leading-snug tracking-[-0.01em] text-ink transition-colors group-hover:text-sage sm:text-[26px]">
                   {item.title}
                 </h3>
-                <p className="max-w-xl text-[14px] leading-7 text-ink/60 sm:col-span-6">
-                  {item.description}
-                </p>
-                <span className="inline-flex items-center gap-1.5 text-[12px] tracking-[0.1em] text-sage sm:col-span-1 sm:justify-end">
-                  <span className="sm:hidden">자세히 보기</span>
+                <span className="inline-flex shrink-0 items-center gap-1.5 text-[12px] tracking-[0.1em] text-sage">
+                  <span className="hidden sm:inline">자세히 보기</span>
                   <ArrowRight
                     className="h-4 w-4 transition-transform group-hover:translate-x-1"
                     aria-hidden
