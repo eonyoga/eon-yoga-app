@@ -442,6 +442,14 @@ export const FIELD_PHOTOS: SitePhoto[] = [
     tone: 'green',
   },
   {
+    src: 'images/cases/case-nowon-strength-yoga.jpg',
+    program: '신체 건강 프로그램',
+    keywords: ['청년', '근력향상요가', '요가'],
+    alt: '서울청년센터 노원 근력향상요가 워리어 포즈 현장',
+    caption: '청년센터 노원 · 근력향상요가',
+    tone: 'green',
+  },
+  {
     src: 'images/cases/case-gangdong-body-sense.jpg',
     program: '힐링 체험 및 취미 프로그램',
     keywords: ['청년', 'BODY & SENSE', '싱잉볼'],
