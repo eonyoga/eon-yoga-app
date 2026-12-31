@@ -39,14 +39,16 @@ export default function AboutPage() {
                 height={969}
                 className="w-full"
                 imgClassName="w-full object-cover object-top"
+                overlay={
+                  <div className="pointer-events-none absolute inset-x-0 bottom-0 flex justify-center bg-gradient-to-t from-[#1D2D23]/65 via-[#1D2D23]/18 to-transparent pb-5 pt-16 sm:pb-6">
+                    <img
+                      src={asset('images/eon-wellness-logo-green-grad.png')}
+                      alt="EON YOGA WELLNESS STUDIO"
+                      className="h-auto w-36 select-none drop-shadow-[0_2px_10px_rgba(0,0,0,0.3)] sm:w-40"
+                    />
+                  </div>
+                }
               />
-              <div className="mt-6 flex justify-center px-5 lg:px-0">
-                <img
-                  src={asset('images/eon-wellness-logo-ivory.png')}
-                  alt="EON YOGA WELLNESS STUDIO"
-                  className="h-auto w-44 opacity-90 sm:w-48 lg:w-52"
-                />
-              </div>
             </div>
 
             <div className="lg:col-span-8">
