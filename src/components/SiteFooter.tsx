@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom'
 import { CONTACT } from '../config/contact'
 
 export default function SiteFooter() {
@@ -29,9 +28,6 @@ export default function SiteFooter() {
             >
               Instagram {CONTACT.instagram.label}
             </a>
-            <Link to="/admin" className="text-sage-soft transition-colors hover:text-sage">
-              관리자
-            </Link>
           </nav>
         </div>
         <div className="mt-10 flex flex-col gap-2 border-t border-ink/10 pt-6 text-[11px] tracking-[0.1em] text-ink/40 sm:flex-row sm:items-center sm:justify-between">
