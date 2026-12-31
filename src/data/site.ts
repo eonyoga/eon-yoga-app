@@ -426,6 +426,22 @@ export const FIELD_PHOTOS: SitePhoto[] = [
     tone: 'ivory',
   },
   {
+    src: 'images/cases/samsung-tea-window.jpg',
+    program: '스트레스 관리 및 명상 프로그램',
+    keywords: ['삼성생명', '임직원', '차명상', '싱잉볼'],
+    alt: '삼성생명 임직원 창가 싱잉볼 차명상 현장',
+    caption: '삼성생명 · 차명상 & 싱잉볼',
+    tone: 'green',
+  },
+  {
+    src: 'images/cases/case-tea-meditation.jpg',
+    program: '힐링 체험 및 취미 프로그램',
+    keywords: ['다도 명상', '차 체험', '임직원'],
+    alt: '참여자들이 다기와 함께하는 다도 명상 현장',
+    caption: '다도 명상 · 차와 함께하는 쉼',
+    tone: 'green',
+  },
+  {
     src: 'images/cases/case-savasana-overhead.jpg',
     program: '스트레스 관리 및 명상 프로그램',
     keywords: ['삼성생명', '임직원', '사운드 배스', '싱잉볼'],
