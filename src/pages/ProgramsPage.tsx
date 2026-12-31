@@ -40,9 +40,9 @@ export default function ProgramsPage() {
               id={`program-${group.no}`}
               className="scroll-mt-24 overflow-hidden bg-[#1D2D23] text-[#F3EFE6]"
             >
-              {/* 상단: 직각 사진(6) + 원톤 텍스트 블록(4) */}
-              <div className="grid grid-cols-10">
-                <div className="col-span-6">
+              {/* 상단: 직각 사진(5) + 원톤 텍스트 블록(5) */}
+              <div className="grid grid-cols-2">
+                <div className="col-span-1">
                   <WatermarkedPhoto
                     src={group.image}
                     alt={group.imageAlt}
@@ -50,12 +50,12 @@ export default function ProgramsPage() {
                     delayMs={index * 60}
                     rounded={false}
                     className="h-full"
-                    imgClassName="h-full min-h-[240px] w-full object-cover sm:min-h-[420px] lg:min-h-[500px]"
+                    imgClassName="aspect-square h-full w-full object-cover sm:aspect-auto sm:min-h-[420px] lg:min-h-[500px]"
                     markClassName="h-6 sm:h-10"
                   />
                 </div>
 
-                <div className="col-span-4 flex flex-col justify-between bg-[#1D2D23] p-4 sm:p-10 lg:p-12 xl:p-14">
+                <div className="col-span-1 flex flex-col justify-between bg-[#1D2D23] p-4 sm:p-10 lg:p-12 xl:p-14">
                   <div>
                     <p className="font-display text-[8.5px] font-bold tracking-[0.14em] text-[#CBE0D0]/85 uppercase sm:text-[11.5px] sm:tracking-[0.18em]">
                       {group.en}
