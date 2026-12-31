@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, ArrowUpRight } from 'lucide-react'
-import { SectionHead } from '../components/ui'
 import WatermarkedPhoto from '../components/WatermarkedPhoto'
 import { asset } from '../lib/paths'
 import { mailtoHref } from '../config/contact'
@@ -106,10 +105,17 @@ export default function MainPage() {
         </div>
       </section>
 
-      {/* ── 01 OUR CLIENTS ───────────────────────────────── */}
+      {/* ── WITH EON YOGA ───────────────────────────────── */}
       <section aria-labelledby="clients-heading">
         <div className="mx-auto max-w-6xl px-5 pb-10 pt-16 sm:px-10 sm:pb-12 sm:pt-20">
-          <SectionHead no="01" label="OUR CLIENTS" title={<span id="clients-heading">함께한 기업 · 기관</span>} />
+          <div className="border-t border-ink/10 pt-8 text-center">
+            <h2
+              id="clients-heading"
+              className="font-display text-[12px] font-semibold tracking-[0.28em] text-sage-light sm:text-[13px]"
+            >
+              WITH EON YOGA
+            </h2>
+          </div>
           <div className="mt-10 sm:mt-12">
             <img
               src={asset('images/trusted-by-color-cutout-perfect.png')}
