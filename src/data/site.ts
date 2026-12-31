@@ -229,10 +229,10 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/gs-oksan100.jpg',
-    program: '힐링 체험 및 취미 프로그램',
-    keywords: ['브랜드협업', '전통적인', '싱잉볼', '캔들'],
-    alt: '옥산백과 함께한 캔들·싱잉볼 브랜드 리추얼 현장',
-    caption: '옥산백 · 브랜드 리추얼',
+    program: '옥산백 백옥명상 리추얼',
+    keywords: ['브랜드 협업', '전통적인', '싱잉볼', '캔들'],
+    alt: '옥산백과 함께한 백옥명상 리추얼 브랜드 협업 현장',
+    caption: '옥산백 · 백옥명상 리추얼',
     tone: 'ivory',
   },
   {
