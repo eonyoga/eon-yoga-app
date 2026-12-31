@@ -1,8 +1,66 @@
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowUpRight } from 'lucide-react'
 import WatermarkedPhoto from '../components/WatermarkedPhoto'
 import { CUSTOM_PROGRAM, PROGRAM_GROUPS, PROGRAM_OUTRO } from '../data/site'
 import { CONTACT } from '../config/contact'
+
+function DrawingLineList({ items }: { items: readonly string[] }) {
+  const ref = useRef<HTMLDivElement>(null)
+  const [visible, setVisible] = useState(false)
+
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setVisible(true)
+          observer.disconnect()
+        }
+      },
+      { threshold: 0.25 },
+    )
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [])
+
+  return (
+    <div
+      ref={ref}
+      className="mx-auto max-w-6xl border-t border-[#F3EFE6]/10 px-6 py-8 sm:px-12 sm:py-12"
+    >
+      <div className="relative pl-6 sm:pl-9">
+        {/* 배경 트랙 세로선 */}
+        <span
+          aria-hidden
+          className="absolute bottom-1 left-0 top-1 w-[1.5px] bg-[#F3EFE6]/16"
+        />
+        {/* 스크롤 시 위에서 아래로 그려지는 세이지 세로선 */}
+        <span
+          aria-hidden
+          className={`absolute bottom-1 left-0 top-1 w-[2px] origin-top bg-[#9BC0A4] transition-transform duration-[950ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${
+            visible ? 'scale-y-100' : 'scale-y-0'
+          }`}
+        />
+
+        <ul className="space-y-3.5 sm:space-y-5">
+          {items.map((item, i) => (
+            <li
+              key={item}
+              style={{ transitionDelay: `${120 + i * 110}ms` }}
+              className={`text-[14px] font-medium leading-snug tracking-[-0.015em] text-[#F3EFE6]/92 transition-all duration-700 ease-out sm:text-[17px] ${
+                visible ? 'translate-x-0 opacity-100' : 'translate-x-4 opacity-0'
+              }`}
+            >
+              {item}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  )
+}
 
 const CARD_META = [
   {
@@ -92,19 +150,8 @@ export default function ProgramsPage() {
                 </div>
               </div>
 
-              {/* 하단 원톤 스트립: 점 없는 직각 에디토리얼 헤어라인 태그 */}
-              <div className="mx-auto max-w-6xl border-t border-[#F3EFE6]/10 px-4 py-6 sm:px-10 sm:py-10">
-                <ul className="flex flex-wrap gap-2 sm:gap-3">
-                  {group.items.map((item) => (
-                    <li
-                      key={item}
-                      className="border border-[#F3EFE6]/20 px-3 py-1.5 text-[12px] font-medium tracking-[-0.01em] text-[#F3EFE6]/90 transition-colors hover:border-[#9BC0A4]/60 hover:text-[#F3EFE6] sm:px-4 sm:py-2 sm:text-[14px]"
-                    >
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              {/* 하단 원톤 스트립: 06 스크롤 드로잉 라인 */}
+              <DrawingLineList items={group.items} />
             </article>
           )
         })}
