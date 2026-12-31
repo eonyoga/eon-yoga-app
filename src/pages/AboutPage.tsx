@@ -9,9 +9,18 @@ import {
 } from '../data/site'
 
 const SHORT_CREDENTIALS = [
-  '원광대',
-  '국제공인요가지도자',
-  '네팔 사운드 자격증',
+  {
+    title: '원광디지털대학교 요가명상학과 졸업',
+    detail: '학사 학위 취득 · 요가·명상 전공 및 시니어요가 과정 이수',
+  },
+  {
+    title: '국제공인요가지도자 (Yoga Alliance RYT 200)',
+    detail: '국제 요가 얼라이언스 공식 등록 · 하타·아쉬탕가·빈야사·회복 요가 지도 자격 보유',
+  },
+  {
+    title: '네팔 사운드 힐링 어드밴스드 과정 수료',
+    detail: 'LOTUS mindful Sound Healing Advanced (Nepal) · 싱잉볼 사운드 테라피 전문 과정',
+  },
 ] as const
 import { asset } from '../lib/paths'
 
@@ -102,11 +111,16 @@ export default function AboutPage() {
 
               <div className="mt-9 border-t border-ink/10 pt-8">
                 <SubHead>대표 학력 · 자격</SubHead>
-                <ul className="mt-3 space-y-2">
+                <ul className="mt-4 space-y-4">
                   {SHORT_CREDENTIALS.map((item) => (
-                    <li key={item} className="flex gap-3 text-[14px] leading-6 text-ink/80">
-                      <span className="mt-[11px] h-px w-2.5 shrink-0 bg-sage/45" aria-hidden />
-                      {item}
+                    <li key={item.title} className="flex gap-3">
+                      <span className="mt-[11px] h-px w-2.5 shrink-0 bg-sage/55" aria-hidden />
+                      <div>
+                        <p className="text-[14.5px] font-medium leading-6 text-ink/90">
+                          {item.title}
+                        </p>
+                        <p className="mt-0.5 text-[12.5px] leading-5 text-ink/55">{item.detail}</p>
+                      </div>
                     </li>
                   ))}
                 </ul>
