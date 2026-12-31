@@ -24,19 +24,11 @@ import { asset } from '../lib/paths'
 export default function AboutPage() {
   return (
     <>
-      <div className="mx-auto max-w-6xl px-5 pb-24 pt-28 sm:px-10 sm:pb-32 sm:pt-36">
-        <div className="mb-10 flex items-center">
-          <img
-            src={asset('images/eon-watermark-ivory.png')}
-            alt="EON YOGA"
-            className="h-12 w-auto object-contain sm:h-16"
-          />
-        </div>
-
+      <div className="mx-auto max-w-6xl px-5 pb-24 pt-16 sm:px-10 sm:pb-32 sm:pt-24">
         {/* 02. WHO LEADS */}
         <section aria-labelledby="about-instructor">
-          <div className="border-t border-ink/10 pt-8" id="about-instructor" />
-          <div className="mt-6 grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
+          <div id="about-instructor" />
+          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
             <div className="-mx-5 lg:col-span-4 lg:mx-0">
               <WatermarkedPhoto
                 src={PROFILE_PHOTO.src}

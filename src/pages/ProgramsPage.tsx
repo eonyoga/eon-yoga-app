@@ -6,24 +6,24 @@ import { CONTACT } from '../config/contact'
 
 const CARD_META = [
   {
-    subLabel: '60분 · 90분 / 맞춤',
-    shortDesc: '일상 속 긴장을 풀고\n편안한 움직임을 더하는 시간',
-    detailTitle: '몸이 먼저 쉬어야\n마음도 가벼워지니까.',
+    subLabel: '60분 · 90분 / 맞춤형 구성',
+    shortDesc: '요가와 필라테스, 스트레칭으로\n신체 긴장을 완화하고 건강한 움직임을 돕는 클래스',
+    detailTitle: '몸의 긴장을 풀고\n건강한 움직임을 되찾는 시간.',
   },
   {
-    subLabel: '60분 · 90분 / 사운드 배스',
-    shortDesc: '호흡과 싱잉볼의 울림으로\n깊은 휴식을 만나는 시간',
-    detailTitle: '소리와 호흡만으로\n깊이 이완되는 휴식.',
+    subLabel: '60분 · 90분 / 맞춤형 구성',
+    shortDesc: '호흡과 명상, 싱잉볼을 활용해\n긴장을 완화하고 심신의 휴식을 돕는 클래스',
+    detailTitle: '바쁜 일상에서 잠시 벗어나\n몸과 마음을 쉬어가는 시간.',
   },
   {
-    subLabel: '원데이 · 워크숍 / 키트',
-    shortDesc: '향기·소리·차·손길로 채우는\n오감 참여형 힐링 클래스',
-    detailTitle: '가볍게 참여하고\n오래 기억에 남는 경험.',
+    subLabel: '원데이 클래스 · 단체 워크숍 / 체험 키트 제공 가능',
+    shortDesc: '향기, 차, 소리, 미술 등 다양한 활동을\n직접 체험하는 참여형 웰니스 클래스',
+    detailTitle: '직접 만들고, 느끼고, 경험하며\n일상에 새로운 즐거움을 더하는 시간.',
   },
   {
-    subLabel: '협업 · 리트릿 / 맞춤',
-    shortDesc: '건강한 식생활과 지속가능한\n일상의 리추얼을 나누는 시간',
-    detailTitle: '수업이 끝난 뒤에도\n일상에 남는 좋은 습관.',
+    subLabel: '단체 워크숍 · 맞춤형 구성 / 협업 · 리트릿',
+    shortDesc: '건강한 식생활과 친환경 만들기 활동으로\n지속가능한 생활습관을 경험하는 클래스',
+    detailTitle: '건강한 선택이\n일상의 작은 습관으로 이어지는 시간.',
   },
 ] as const
 
@@ -58,7 +58,7 @@ export default function ProgramsPage() {
                 <div className="col-span-4 flex flex-col justify-between bg-[#1D2D23] p-4 sm:p-10 lg:p-12 xl:p-14">
                   <div>
                     <p className="font-display text-[8.5px] font-bold tracking-[0.14em] text-[#CBE0D0]/85 uppercase sm:text-[11.5px] sm:tracking-[0.18em]">
-                      {group.en} / {group.no}
+                      {group.en}
                     </p>
 
                     <h2 className="mt-3 font-display text-[17px] font-black leading-[1.16] tracking-[-0.04em] text-[#F3EFE6] sm:mt-8 sm:text-[38px] lg:text-[44px]">
@@ -123,8 +123,13 @@ export default function ProgramsPage() {
         })}
       </div>
 
-      {/* 맞춤형 프로그램 기획 및 운영 */}
+      {/* 맞춤형 안내 한 줄 */}
       <div className="mx-auto max-w-6xl px-5 sm:px-10">
+        <p className="mt-10 text-center text-[13.5px] leading-7 text-ink/70 sm:text-[14.5px]">
+          프로그램은 기업 및 기관의 운영 목적, 참여 인원, 공간과 일정에 따라 맞춤형으로 구성할 수 있습니다.
+        </p>
+
+        {/* 맞춤형 프로그램 기획 및 운영 */}
         <section
           aria-labelledby="custom-program"
           className="mt-16 border-t border-ink/20 pt-14 sm:mt-24 sm:pt-20"
