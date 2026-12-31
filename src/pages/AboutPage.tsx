@@ -65,11 +65,7 @@ export default function AboutPage() {
             </div>
 
             <div className="lg:col-span-8">
-              <h3 className="text-[24px] font-medium leading-snug tracking-[-0.01em] text-ink sm:text-[28px]">
-                언요가(EON YOGA) 대표 박혜빈
-              </h3>
-
-              <div className="mt-8 grid grid-cols-3 gap-4 border-y border-ink/10 py-6">
+              <div className="grid grid-cols-3 gap-4 border-y border-ink/10 py-6">
                 {STATS.map((stat) => (
                   <div key={stat.label}>
                     <p className="text-[26px] font-medium leading-none tracking-[-0.02em] text-ink sm:text-[34px]">
