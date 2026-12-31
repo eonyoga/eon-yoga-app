@@ -16,7 +16,8 @@ const FILTER_OPTIONS = [
   { id: 'chair', label: '체어 · 오피스' },
   { id: 'corporate', label: '임직원 · 기업' },
   { id: 'public', label: '청년 · 공공' },
-  { id: 'brand', label: '브랜드 · 키트' },
+  { id: 'brand', label: '브랜드 협업' },
+  { id: 'kit', label: '선물 키트' },
 ] as const
 
 type FilterId = (typeof FILTER_OPTIONS)[number]['id']
@@ -34,7 +35,9 @@ function matchesFilter(photo: FieldPhotoItem, filter: FilterId): boolean {
     case 'public':
       return /청년|노원|서초|영등포|1인가구|군포|경찰병원|대한노인회|해양수산부|지역아동센터|키즈|시니어/.test(hay)
     case 'brand':
-      return /브랜드|옥산백|롯데백화점|온블랙|키트|미니|협업/.test(hay)
+      return /브랜드|옥산백|롯데백화점|온블랙|아지트댕댕|협업/.test(hay)
+    case 'kit':
+      return /키트|인헬러|미니 싱잉볼/.test(hay)
     default:
       return true
   }
