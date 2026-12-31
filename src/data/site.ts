@@ -37,6 +37,7 @@ export const PROGRAM_GROUPS = [
       '테라피 요가 및 회복 요가',
       '인요가 및 릴렉싱 요가',
       '시니어 요가 및 밸런스 운동',
+      '괄사 및 마사지 케어',
     ],
     image: 'images/cases/case-nowon-yoga.jpg',
     imageAlt: '서울청년센터 노원 테라피 요가 스트레칭 현장',
