@@ -3,9 +3,13 @@ import { useEffect } from 'react'
 import { Outlet, useLocation } from 'react-router-dom'
 import SiteHeader from './SiteHeader'
 import SiteFooter from './SiteFooter'
+import PageNavLinks from './PageNavLinks'
+
+const SUBPAGE_PATHS = new Set(['/about', '/programs', '/cases', '/process', '/faq', '/contact'])
 
 export default function Layout() {
   const { pathname } = useLocation()
+  const showPageNav = SUBPAGE_PATHS.has(pathname)
 
   useEffect(() => {
     window.scrollTo(0, 0)
@@ -27,6 +31,7 @@ export default function Layout() {
       <main className="flex-1">
         <Outlet />
       </main>
+      {showPageNav && <PageNavLinks currentPath={pathname} />}
       <SiteFooter />
       </div>
     </div>
