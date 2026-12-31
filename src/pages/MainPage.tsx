@@ -126,15 +126,6 @@ export default function MainPage() {
               className="mx-auto w-full max-w-4xl"
             />
           </div>
-          <div className="mt-8 flex justify-end border-t border-ink/10 pt-6">
-            <Link
-              to="/about"
-              className="inline-flex shrink-0 items-center gap-1.5 border-b border-sage/30 pb-0.5 text-[12.5px] tracking-[0.08em] text-sage transition-colors hover:border-sage"
-            >
-              언요가 소개 보기
-              <ArrowRight className="h-3.5 w-3.5" aria-hidden />
-            </Link>
-          </div>
         </div>
       </section>
 
