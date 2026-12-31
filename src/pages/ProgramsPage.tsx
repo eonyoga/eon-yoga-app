@@ -92,19 +92,15 @@ export default function ProgramsPage() {
                 </div>
               </div>
 
-              {/* 하단 원톤 스트립: 프로그램 항목 전체 너비 */}
-              <div className="mx-auto max-w-6xl border-t border-[#F3EFE6]/10 px-5 py-7 sm:px-10 sm:py-14">
-                <ul className="grid grid-cols-1 gap-y-2.5 sm:grid-cols-2 sm:gap-x-12 sm:gap-y-4">
+              {/* 하단 원톤 스트립: 점 없는 직각 에디토리얼 헤어라인 태그 */}
+              <div className="mx-auto max-w-6xl border-t border-[#F3EFE6]/10 px-4 py-6 sm:px-10 sm:py-10">
+                <ul className="flex flex-wrap gap-2 sm:gap-3">
                   {group.items.map((item) => (
                     <li
                       key={item}
-                      className="flex items-center gap-2.5 text-[13.5px] font-medium leading-snug text-[#F3EFE6]/90 sm:gap-3.5 sm:text-[16px] sm:leading-6"
+                      className="border border-[#F3EFE6]/20 px-3 py-1.5 text-[12px] font-medium tracking-[-0.01em] text-[#F3EFE6]/90 transition-colors hover:border-[#9BC0A4]/60 hover:text-[#F3EFE6] sm:px-4 sm:py-2 sm:text-[14px]"
                     >
-                      <span
-                        className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#9BC0A4] sm:h-2 sm:w-2"
-                        aria-hidden
-                      />
-                      <span>{item}</span>
+                      {item}
                     </li>
                   ))}
                 </ul>
