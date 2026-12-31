@@ -75,17 +75,17 @@ export default function MainPage() {
         <div className="relative mx-auto w-full max-w-6xl px-5 pt-16 sm:px-10">
           <h1
             id="hero-heading"
-            className="text-[44px] font-medium leading-[1.05] tracking-[-0.03em] text-[#F3EFE6] [text-shadow:0_2px_36px_rgba(18,22,18,0.28)] sm:mt-8 sm:text-[88px] lg:text-[112px]"
+            className="font-display text-[48px] font-black leading-[0.98] tracking-[-0.05em] text-[#F3EFE6] [text-shadow:0_2px_36px_rgba(18,22,18,0.28)] sm:mt-8 sm:text-[96px] lg:text-[124px]"
           >
             IT'S TIME TO
             <br />
-            <span className="text-sage-light">( REST )</span>
+            <span className="text-sage-light">(REST)</span>
           </h1>
           <div className="mt-9 max-w-xl space-y-2 border-l border-[#F3EFE6]/35 pl-5 sm:mt-10">
-            <p className="text-[16px] font-medium leading-8 text-[#F3EFE6] sm:text-[19px]">
+            <p className="text-[16px] font-normal leading-8 text-[#F3EFE6]/95 sm:text-[19px]">
               기업의 일상에 건강한 쉼과 회복을 더합니다.
             </p>
-            <p className="pt-1 text-[13px] leading-6 text-[#F3EFE6]/75">
+            <p className="pt-1 text-[13.5px] font-normal leading-6 text-[#F3EFE6]/78">
               언요가는 기업과 기관의 목적에 맞춘 통합 웰니스 프로그램을 기획하고 운영합니다.
             </p>
             <div className="pt-5">
@@ -161,8 +161,8 @@ export default function MainPage() {
       {/* ── CONTACT CTA (A안의 딥 세이지 밴드 + B안 타이포) ── */}
       <section className="border-t border-ink/10 bg-[#24382C] text-[#F3EFE6]" aria-labelledby="cta-heading">
         <div className="mx-auto max-w-6xl px-5 py-20 sm:px-10 sm:py-28">
-          <p className="text-[36px] font-medium leading-[1.08] tracking-[-0.03em] text-[#F3EFE6] sm:text-[68px]">
-            IT'S TIME TO <span className="text-sage-light">( TALK )</span>
+          <p className="font-display text-[38px] font-black leading-[1.02] tracking-[-0.05em] text-[#F3EFE6] sm:text-[74px]">
+            IT'S TIME TO <span className="text-sage-light">(TALK)</span>
           </p>
           <div className="mt-10 flex flex-col gap-8 border-t border-[#F3EFE6]/15 pt-10 lg:flex-row lg:items-end lg:justify-between">
             <div>

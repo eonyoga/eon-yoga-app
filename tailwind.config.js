@@ -16,7 +16,17 @@ export default {
         },
       },
       fontFamily: {
+        display: [
+          '"Inter"',
+          '"Pretendard Variable"',
+          'Pretendard',
+          '-apple-system',
+          'BlinkMacSystemFont',
+          'system-ui',
+          'sans-serif',
+        ],
         sans: [
+          '"Inter"',
           '"Pretendard Variable"',
           'Pretendard',
           '-apple-system',
