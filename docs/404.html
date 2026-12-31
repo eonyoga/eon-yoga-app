@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>EON YOGA | 언요가</title>
+  <script>
+    (function () {
+      var p = location.pathname.replace(/^\/+/, '');
+      if (p && !location.hash) {
+        location.replace('/#/' + p + location.search);
+      } else {
+        location.replace('/');
+      }
+    })();
+  </script>
+</head>
+<body style="background:#1D2D23;color:#F3EFE6;font-family:sans-serif;padding:40px;text-align:center;">
+  이동 중입니다…
+</body>
+</html>
