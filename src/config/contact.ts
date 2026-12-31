@@ -23,6 +23,8 @@ export const CONTACT = {
   },
 } as const
 
-/** 메일 앱을 제목과 함께 열어 주는 mailto 링크 */
-export const mailtoHref = (subject: string) =>
-  `${CONTACT.email.href}?subject=${encodeURIComponent(subject)}`
+/** 메일 앱을 제목과 선택 본문과 함께 열어 주는 mailto 링크 */
+export const mailtoHref = (subject: string, body?: string) =>
+  `${CONTACT.email.href}?subject=${encodeURIComponent(subject)}${
+    body ? `&body=${encodeURIComponent(body)}` : ''
+  }`
