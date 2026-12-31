@@ -34,11 +34,19 @@ export default function AboutPage() {
                 src={PROFILE_PHOTO.src}
                 alt={PROFILE_PHOTO.alt}
                 tone={PROFILE_PHOTO.tone}
+                watermark={false}
                 width={720}
                 height={969}
                 className="w-full"
                 imgClassName="w-full object-cover object-top"
               />
+              <div className="mt-6 flex justify-center px-5 lg:px-0">
+                <img
+                  src={asset('images/eon-wellness-logo-ivory.png')}
+                  alt="EON YOGA WELLNESS STUDIO"
+                  className="h-auto w-44 opacity-90 sm:w-48 lg:w-52"
+                />
+              </div>
             </div>
 
             <div className="lg:col-span-8">

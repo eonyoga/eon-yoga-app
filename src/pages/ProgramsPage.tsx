@@ -48,9 +48,11 @@ function DrawingLineList({ items }: { items: readonly string[] }) {
           {items.map((item, i) => (
             <li
               key={item}
-              style={{ transitionDelay: `${260 + i * 280}ms` }}
-              className={`text-[14px] font-medium leading-snug tracking-[-0.015em] text-[#F3EFE6]/92 transition-all duration-[1200ms] ease-out sm:text-[17px] ${
-                visible ? 'translate-x-0 opacity-100' : 'translate-x-4 opacity-0'
+              style={{ transitionDelay: `${220 + i * 320}ms` }}
+              className={`text-[14px] font-medium leading-snug tracking-[-0.015em] transition-all duration-[1600ms] ease-out sm:text-[17px] ${
+                visible
+                  ? 'translate-x-0 text-[#F3EFE6] opacity-100'
+                  : 'translate-x-2 text-[#F3EFE6] opacity-25'
               }`}
             >
               {item}
