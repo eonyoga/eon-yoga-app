@@ -11,31 +11,11 @@ const HERO_PHOTO = {
 }
 
 const SUMMARY_LINKS = [
-  {
-    no: '01',
-    to: '/about',
-    title: 'ABOUT · 언요가 소개',
-  },
-  {
-    no: '02',
-    to: '/programs',
-    title: 'PROGRAMS · 프로그램',
-  },
-  {
-    no: '03',
-    to: '/cases',
-    title: 'CASES · 출강 사례',
-  },
-  {
-    no: '04',
-    to: '/process',
-    title: 'PROCESS · 진행 방식 · 절차',
-  },
-  {
-    no: '05',
-    to: '/faq',
-    title: 'FAQ · 자주 묻는 질문',
-  },
+  { no: '01', to: '/about', en: 'ABOUT', ko: '언요가 소개' },
+  { no: '02', to: '/programs', en: 'PROGRAMS', ko: '프로그램' },
+  { no: '03', to: '/cases', en: 'CASES', ko: '출강 사례' },
+  { no: '04', to: '/process', en: 'PROCESS', ko: '진행 방식 · 절차' },
+  { no: '05', to: '/faq', en: 'FAQ', ko: '자주 묻는 질문' },
 ] as const
 
 export default function MainPage() {
@@ -139,8 +119,14 @@ export default function MainPage() {
                 to={item.to}
                 className="group flex items-center justify-between gap-6 border-b border-ink/10 py-7 transition-colors hover:bg-cream-soft/60 sm:py-8 sm:pl-2 sm:pr-2"
               >
-                <h3 className="text-[20px] font-medium leading-snug tracking-[-0.01em] text-ink transition-colors group-hover:text-sage sm:text-[26px]">
-                  {item.title}
+                <h3 className="flex flex-wrap items-baseline gap-x-2.5 text-[20px] leading-snug text-ink transition-colors group-hover:text-sage sm:text-[26px]">
+                  <span className="font-display font-black tracking-[-0.04em]">{item.en}</span>
+                  <span className="text-sage/70 font-normal" aria-hidden>
+                    ·
+                  </span>
+                  <span className="font-bold tracking-[-0.02em] text-[18px] sm:text-[23px]">
+                    {item.ko}
+                  </span>
                 </h3>
                 <span className="inline-flex shrink-0 items-center gap-1.5 text-[12px] tracking-[0.1em] text-sage">
                   <span className="hidden sm:inline">자세히 보기</span>
