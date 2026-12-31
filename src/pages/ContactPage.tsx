@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from 'react'
+import { useRef, useState, type FormEvent } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowUpRight, Check, Mail, X } from 'lucide-react'
 import InstagramIcon from '../components/InstagramIcon'
@@ -19,6 +19,8 @@ export default function ContactPage() {
   const [org, setOrg] = useState('')
   const [memo, setMemo] = useState('')
   const [status, setStatus] = useState<'idle' | 'submitting' | 'sent' | 'error'>('idle')
+  const formRef = useRef<HTMLFormElement>(null)
+  const sentTimerRef = useRef<number | null>(null)
 
   const openModal = () => {
     setStatus('idle')
@@ -26,6 +28,10 @@ export default function ContactPage() {
   }
 
   const closeModal = () => {
+    if (sentTimerRef.current) {
+      window.clearTimeout(sentTimerRef.current)
+      sentTimerRef.current = null
+    }
     setModalOpen(false)
     if (status === 'sent') {
       setEmail('')
@@ -35,31 +41,26 @@ export default function ContactPage() {
     }
   }
 
-  const handleSubmit = async (e: FormEvent) => {
-    e.preventDefault()
-    if (!email.trim()) return
+  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+    if (!email.trim()) {
+      e.preventDefault()
+      return
+    }
     setStatus('submitting')
-    try {
-      const res = await fetch(`https://formsubmit.co/ajax/${CONTACT.email.label}`, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Accept: 'application/json',
-        },
-        body: JSON.stringify({
-          _subject: `[언요가 홈페이지] 견적서 이메일 요청 (${email.trim()})`,
-          _template: 'table',
-          _captcha: 'false',
-          요청_이메일: email.trim(),
-          소속_기관_담당자: org.trim() || '(미입력)',
-          메모: memo.trim() || '(미입력)',
-          요청_일시: new Date().toLocaleString('ko-KR', { timeZone: 'Asia/Seoul' }),
-        }),
-      })
-      if (!res.ok) throw new Error('submit failed')
+    // 표준 HTML POST를 숨겨진 iframe으로 전송해 CORS·인앱 브라우저 차단을 회피합니다.
+    // iframe load 이벤트 또는 짧은 타임아웃 뒤에 완료 화면을 보여 줍니다.
+    sentTimerRef.current = window.setTimeout(() => {
       setStatus('sent')
-    } catch {
-      setStatus('error')
+    }, 1800)
+  }
+
+  const handleIframeLoad = () => {
+    if (status === 'submitting') {
+      if (sentTimerRef.current) {
+        window.clearTimeout(sentTimerRef.current)
+        sentTimerRef.current = null
+      }
+      setStatus('sent')
     }
   }
 
@@ -243,7 +244,26 @@ export default function ContactPage() {
                 </button>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="mt-6 space-y-4">
+              <form
+                ref={formRef}
+                action={`https://formsubmit.co/${CONTACT.email.label}`}
+                method="POST"
+                target="eon-quote-iframe"
+                onSubmit={handleSubmit}
+                className="mt-6 space-y-4"
+              >
+                <input
+                  type="hidden"
+                  name="_subject"
+                  value={`[언요가 홈페이지] 견적서 이메일 요청 (${email.trim() || '신규'})`}
+                />
+                <input type="hidden" name="_template" value="table" />
+                <input type="hidden" name="_captcha" value="false" />
+                <input
+                  type="hidden"
+                  name="_url"
+                  value="https://eonyoga.github.io/eon-yoga-app/#/contact"
+                />
                 <div>
                   <label
                     htmlFor="quote-email"
@@ -253,6 +273,7 @@ export default function ContactPage() {
                   </label>
                   <input
                     id="quote-email"
+                    name="요청_이메일"
                     type="email"
                     required
                     value={email}
@@ -271,6 +292,7 @@ export default function ContactPage() {
                   </label>
                   <input
                     id="quote-org"
+                    name="소속_기관_담당자"
                     type="text"
                     value={org}
                     onChange={(e) => setOrg(e.target.value)}
@@ -288,6 +310,7 @@ export default function ContactPage() {
                   </label>
                   <textarea
                     id="quote-memo"
+                    name="메모"
                     rows={2}
                     value={memo}
                     onChange={(e) => setMemo(e.target.value)}
@@ -296,22 +319,6 @@ export default function ContactPage() {
                   />
                 </div>
 
-                {status === 'error' && (
-                  <p className="text-[12.5px] leading-5 text-[#E8B4A0]">
-                    잠시 전송이 지연되었어요. 아래{' '}
-                    <a
-                      href={mailtoHref(
-                        `견적서 이메일 요청 (${email.trim()})`,
-                        `견적서 받으실 이메일: ${email.trim()}\n소속/담당자: ${org.trim()}\n메모: ${memo.trim()}`
-                      )}
-                      className="underline underline-offset-2"
-                    >
-                      이메일로 바로 보내기
-                    </a>
-                    를 눌러 주세요.
-                  </p>
-                )}
-
                 <button
                   type="submit"
                   disabled={status === 'submitting'}
@@ -319,8 +326,28 @@ export default function ContactPage() {
                 >
                   {status === 'submitting' ? '요청 보내는 중…' : '견적서 요청 보내기'}
                 </button>
+
+                <p className="pt-1 text-center text-[11.5px] text-ink/45">
+                  직접 메일을 보내시려면{' '}
+                  <a
+                    href={mailtoHref(
+                      `견적서 이메일 요청 (${email.trim() || '신규'})`,
+                      `견적서 받으실 이메일: ${email.trim()}\n소속/담당자: ${org.trim()}\n메모: ${memo.trim()}`
+                    )}
+                    className="underline underline-offset-2 hover:text-ink/75"
+                  >
+                    여기
+                  </a>
+                  를 눌러 주세요.
+                </p>
               </form>
             )}
+            <iframe
+              name="eon-quote-iframe"
+              title="견적서 요청 전송"
+              onLoad={handleIframeLoad}
+              className="hidden"
+            />
           </div>
         </div>
       )}
