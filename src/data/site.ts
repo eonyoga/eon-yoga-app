@@ -38,8 +38,8 @@ export const PROGRAM_GROUPS = [
       '인요가 및 릴렉싱 요가',
       '시니어 요가 및 밸런스 운동',
     ],
-    image: 'images/cases/case-nowon-yoga.jpg',
-    imageAlt: '서울청년센터 노원 테라피 요가 스트레칭 현장',
+    image: 'images/cases/blog-nowon-chair-stretch.jpg',
+    imageAlt: '서울청년센터 노원 오피스 체어 스트레칭 현장',
     imageTone: 'green' as PhotoTone,
   },
   {
