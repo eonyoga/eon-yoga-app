@@ -78,8 +78,8 @@ const CARD_META = [
     detailTitle: '바쁜 일상에서 잠시 벗어나\n몸과 마음을 쉬어가는 시간.',
   },
   {
-    subLabel: '원데이 클래스 · 단체 워크숍 / 체험 키트 제공 가능',
-    shortDesc: '향기, 차, 소리, 미술 등 다양한 활동을\n직접 체험하는 참여형 웰니스 클래스',
+    subLabel: '원데이 클래스 · 단체 워크숍 / 키트 구매 가능',
+    shortDesc: '향기, 차, 소리, 미술 등 다양한 활동을\n직접 체험하는 클래스',
     detailTitle: '직접 만들고, 느끼고, 경험하며\n일상에 새로운 즐거움을 더하는 시간.',
   },
   {
@@ -119,11 +119,7 @@ export default function ProgramsPage() {
 
                 <div className="col-span-1 flex flex-col justify-between bg-[#1D2D23] p-4 sm:p-10 lg:p-12 xl:p-14">
                   <div>
-                    <p className="font-display text-[8.5px] font-bold tracking-[0.14em] text-[#CBE0D0]/85 uppercase sm:text-[11.5px] sm:tracking-[0.18em]">
-                      {group.en}
-                    </p>
-
-                    <h2 className="mt-3 font-display text-[17px] font-black leading-[1.16] tracking-[-0.04em] text-[#F3EFE6] sm:mt-8 sm:text-[38px] lg:text-[44px]">
+                    <h2 className="font-display text-[17px] font-black leading-[1.16] tracking-[-0.04em] text-[#F3EFE6] sm:text-[38px] lg:text-[44px]">
                       {group.title.replace(/\s*프로그램$/, '')}
                     </h2>
 

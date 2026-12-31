@@ -28,7 +28,7 @@ export const PROGRAM_GROUPS = [
   {
     no: '01',
     title: '신체 건강 프로그램',
-    en: 'BODY & MOVEMENT',
+    en: '',
     description:
       '장시간 앉아 있는 업무와 반복되는 일상으로 쌓인 신체 피로를 완화하고, 참여자의 신체 상태와 활동 수준에 맞춰 건강한 움직임과 신체 균형을 돕습니다.',
     items: [
@@ -45,7 +45,7 @@ export const PROGRAM_GROUPS = [
   {
     no: '02',
     title: '스트레스 관리 및 명상 프로그램',
-    en: 'MENTAL WELLNESS',
+    en: '',
     description:
       '호흡과 명상을 통해 현재의 몸 상태와 마음을 살펴보고, 싱잉볼의 울림을 들으며 일상의 긴장과 스트레스를 내려놓는 시간을 제공합니다.',
     items: [
@@ -62,10 +62,10 @@ export const PROGRAM_GROUPS = [
   },
   {
     no: '03',
-    title: '힐링 체험 및 취미 프로그램',
-    en: 'SENSORY & CREATIVE EXPERIENCE',
+    title: '참여형 웰니스 명상',
+    en: '',
     description:
-      '향기 만들기부터 차 체험, 그림 그리기, 싱잉볼 체험까지 참여자가 직접 활동하며 즐길 수 있는 체험형 프로그램입니다.',
+      '향기, 차, 소리, 미술 등 다양한 활동을 직접 체험하는 클래스입니다.',
     items: [
       '천연 아로마 롤온 및 향기 제품 만들기',
       '티 블렌딩 및 차 체험',
@@ -81,7 +81,7 @@ export const PROGRAM_GROUPS = [
   {
     no: '04',
     title: '건강한 생활 및 친환경 체험 프로그램',
-    en: 'HEALTHY & SUSTAINABLE LIFESTYLE',
+    en: '',
     description:
       '건강한 음식과 친환경 소재를 활용한 체험 활동을 통해 환경을 생각하는 생활방식과 지속가능한 자기 돌봄을 경험합니다.',
     items: [
@@ -237,7 +237,7 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/case-dogyoga-birddog.jpg',
-    program: '힐링 체험 및 취미 프로그램',
+    program: '참여형 웰니스 명상',
     keywords: ['브랜드 협업', '도그요가'],
     alt: '반려견과 함께 버드독 동작을 진행하는 도그요가 현장',
     caption: '아지트댕댕 문정점 · 도그요가',
@@ -253,7 +253,7 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/case-oksan100-moon.jpg',
-    program: '힐링 체험 및 취미 프로그램',
+    program: '참여형 웰니스 명상',
     keywords: ['브랜드 협업', '리추얼', '싱잉볼'],
     alt: '옥산백 브랜드 협업 달 조명 속 백옥명상 리추얼 현장',
     caption: '옥산백 · 백옥명상 리추얼',
@@ -333,7 +333,7 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/case-bowls-lineup.jpg',
-    program: '힐링 체험 및 취미 프로그램',
+    program: '참여형 웰니스 명상',
     keywords: ['청년', '싱잉볼 체험'],
     alt: '강동 청년센터 싱잉볼 체험 현장',
     caption: '서울청년센터 강동 · 싱잉볼 체험',
@@ -357,7 +357,7 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/case-tea-meditation.jpg',
-    program: '힐링 체험 및 취미 프로그램',
+    program: '참여형 웰니스 명상',
     keywords: ['임직원', '차명상'],
     alt: '참여자들이 다기와 함께하는 차명상 현장',
     caption: '임직원 · 차명상',
@@ -365,7 +365,7 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/case-oksan100-detail.jpg',
-    program: '힐링 체험 및 취미 프로그램',
+    program: '참여형 웰니스 명상',
     keywords: ['브랜드 협업', '리추얼', '싱잉볼'],
     alt: '옥산백 브랜드 협업 촛불과 싱잉볼 리추얼 디테일',
     caption: '옥산백 · 백옥명상 리추얼',
@@ -373,7 +373,7 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/case-gangdong-body-sense.jpg',
-    program: '힐링 체험 및 취미 프로그램',
+    program: '참여형 웰니스 명상',
     keywords: ['청년', '싱잉볼'],
     alt: '서울청년센터 강동 웰니스 프로그램 세팅 현장',
     caption: '서울청년센터 강동 · 싱잉볼 웰니스',
@@ -381,7 +381,7 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/blog-gangdong-fest.jpg',
-    program: '힐링 체험 및 취미 프로그램',
+    program: '참여형 웰니스 명상',
     keywords: ['청년', '카드리플렉션', '싱잉볼'],
     alt: '서울청년축제 싱잉볼 카드리플렉션 현장',
     caption: '서울청년축제 · 카드리플렉션',
@@ -413,7 +413,7 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/case-trad-tea-flower.jpg',
-    program: '힐링 체험 및 취미 프로그램',
+    program: '참여형 웰니스 명상',
     keywords: ['전통', '차명상'],
     alt: '전통 한글 트레이와 백자 찻잔, 꽃떡으로 준비한 차명상 세팅',
     caption: '전통 차명상 · 다기 & 꽃떡',
@@ -421,7 +421,7 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/case-reflection-card.jpg',
-    program: '힐링 체험 및 취미 프로그램',
+    program: '참여형 웰니스 명상',
     keywords: ['카드리플렉션', '싱잉볼'],
     alt: '싱잉볼 옆에서 참여자가 자기성찰 카드를 작성하는 현장',
     caption: '카드리플렉션 · 자기성찰',
@@ -437,7 +437,7 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/case-singingbowl-exp-white.jpg',
-    program: '힐링 체험 및 취미 프로그램',
+    program: '참여형 웰니스 명상',
     keywords: ['싱잉볼 체험', '싱잉볼'],
     alt: '깔끔한 화이트 공간에서 진행한 싱잉볼 체험 현장',
     caption: '싱잉볼 체험',
@@ -445,7 +445,7 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/case-singingbowl-exp-brown.jpg',
-    program: '힐링 체험 및 취미 프로그램',
+    program: '참여형 웰니스 명상',
     keywords: ['싱잉볼 체험', '싱잉볼'],
     alt: '따뜻한 브라운 매트 위에서 진행한 싱잉볼 체험 현장',
     caption: '싱잉볼 체험',
@@ -477,7 +477,7 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/gs-oksan100.jpg',
-    program: '힐링 체험 및 취미 프로그램',
+    program: '참여형 웰니스 명상',
     keywords: ['브랜드 협업', '전통', '싱잉볼'],
     alt: '옥산백과 함께한 백옥명상 리추얼 브랜드 협업 현장',
     caption: '옥산백 · 백옥명상 리추얼',
@@ -509,7 +509,7 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/field-02-therapy.jpg',
-    program: '힐링 체험 및 취미 프로그램',
+    program: '참여형 웰니스 명상',
     keywords: ['1:1', '싱잉볼 체험'],
     alt: '참여자에게 싱잉볼을 올려 진행하는 1:1 싱잉볼 체험 현장',
     caption: '1:1 · 싱잉볼 체험',
@@ -517,7 +517,7 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/case-alchemy-candles.jpg',
-    program: '힐링 체험 및 취미 프로그램',
+    program: '참여형 웰니스 명상',
     keywords: ['리추얼', '사운드 배스', '싱잉볼'],
     alt: '요가집 리추얼 싱잉볼 사운드 배스 연주',
     caption: '요가집 · 리추얼 사운드 배스',
@@ -541,7 +541,7 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/blog-seocho-guasha.jpg',
-    program: '힐링 체험 및 취미 프로그램',
+    program: '참여형 웰니스 명상',
     keywords: ['청년', '아로마', '괄사'],
     alt: '서울청년센터 서초 아로마 롤온과 괄사 야외 테라스 현장',
     caption: '서울청년센터 서초 · 아로마 & 괄사',
@@ -549,7 +549,7 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/blog-agit-dog.jpg',
-    program: '힐링 체험 및 취미 프로그램',
+    program: '참여형 웰니스 명상',
     keywords: ['브랜드 협업', '도그요가'],
     alt: '아지트댕댕 문정점 반려견과 함께한 도그요가 협업 현장',
     caption: '아지트댕댕 문정점 · 도그요가',
@@ -597,7 +597,7 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/gs-yeongdeungpo.jpg',
-    program: '힐링 체험 및 취미 프로그램',
+    program: '참여형 웰니스 명상',
     keywords: ['청년', '싱잉볼', '명상'],
     alt: '영등포 1인가구지원센터 오감 테라피 명상 현장',
     caption: '영등포 1인가구지원센터 · 감각의 여정',
@@ -605,7 +605,7 @@ export const FIELD_PHOTOS: SitePhoto[] = [
   },
   {
     src: 'images/cases/case-reflection-card-candle.jpg',
-    program: '힐링 체험 및 취미 프로그램',
+    program: '참여형 웰니스 명상',
     keywords: ['카드리플렉션', '아로마'],
     alt: '촛불과 아로마 롤온, 한지 위 자기성찰 카드 세팅',
     caption: '카드리플렉션 · 자기성찰',
