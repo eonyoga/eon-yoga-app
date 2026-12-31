@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom'
 import { ArrowUpRight } from 'lucide-react'
-import { PageIntro } from '../components/ui'
 import InstagramIcon from '../components/InstagramIcon'
 import { CONTACT, mailtoHref } from '../config/contact'
 
@@ -16,18 +15,10 @@ export default function ContactPage() {
   const kakaoReady = Boolean(CONTACT.kakao.url)
 
   return (
-    <>
-      <PageIntro
-        no="05"
-        en="CONTACT"
-        title="강의 및 협업 문의"
-        lead="전화, 메일, 카카오톡 중 편한 방법으로 연락 주세요. 일정과 인원, 원하시는 방향을 알려 주시면 대상과 목적에 맞춘 구성을 정리해 답장드립니다."
-      />
-
-      <div className="mx-auto max-w-6xl px-5 pb-24 pt-12 sm:px-10 sm:pb-32 sm:pt-16">
-        <p className="text-[34px] font-medium leading-[1.08] tracking-[-0.03em] text-ink sm:text-[60px]">
-          IT'S TIME TO <span className="text-sage">( TALK )</span>
-        </p>
+    <div className="mx-auto max-w-6xl px-5 pb-24 pt-28 sm:px-10 sm:pb-32 sm:pt-36">
+      <h1 className="font-display text-[38px] font-black leading-[1.04] tracking-[-0.05em] text-ink sm:text-[68px]">
+        IT'S TIME TO <span className="text-sage">(TALK)</span>
+      </h1>
 
         {/* 바로 문의 — 전화 · 메일 · 카카오톡 · 인스타그램 */}
         <div className="mt-10 border-t border-ink/10 sm:mt-12">
@@ -133,7 +124,6 @@ export default function ContactPage() {
             에서도 먼저 확인하실 수 있습니다.
           </p>
         </section>
-      </div>
-    </>
+    </div>
   )
 }

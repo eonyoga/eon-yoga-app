@@ -101,3 +101,45 @@ main dl,
 main details {
   animation-delay: 0.18s;
 }
+
+@keyframes eon-timeline-draw {
+  from {
+    transform: scaleY(0);
+    opacity: 0.35;
+  }
+  to {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+@keyframes eon-timeline-node {
+  0% {
+    opacity: 0;
+    transform: scale(0.45);
+    box-shadow: 0 0 0 0 rgba(155, 192, 164, 0);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.12);
+    box-shadow: 0 0 0 8px rgba(155, 192, 164, 0.22);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(155, 192, 164, 0);
+  }
+}
+
+.eon-timeline-line {
+  transform-origin: top center;
+  animation: eon-timeline-draw 1.15s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.eon-timeline-node {
+  animation: eon-timeline-node 0.72s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.eon-timeline-step {
+  animation: eon-text-rise 0.68s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
