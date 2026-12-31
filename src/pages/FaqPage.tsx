@@ -1,20 +1,9 @@
-import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, Plus } from 'lucide-react'
 import { PageIntro } from '../components/ui'
-import { FAQS, FAQ_CATEGORIES, type FaqCategory } from '../data/faq'
-
-type Filter = '전체' | FaqCategory
-
-const FILTERS: Filter[] = ['전체', ...FAQ_CATEGORIES]
+import { FAQS } from '../data/faq'
 
 export default function FaqPage() {
-  const [filter, setFilter] = useState<Filter>('전체')
-  const items = filter === '전체' ? FAQS : FAQS.filter((faq) => faq.category === filter)
-
-  const countOf = (f: Filter) =>
-    f === '전체' ? FAQS.length : FAQS.filter((faq) => faq.category === f).length
-
   return (
     <>
       <PageIntro
@@ -25,35 +14,9 @@ export default function FaqPage() {
         }
       />
 
-      <div className="mx-auto max-w-5xl px-5 pb-20 pt-12 sm:px-10 sm:pb-28 sm:pt-16">
-        {/* 카테고리 필터 */}
-        <div className="flex flex-wrap gap-2" role="tablist" aria-label="질문 카테고리">
-          {FILTERS.map((f) => {
-            const active = filter === f
-            return (
-              <button
-                key={f}
-                type="button"
-                role="tab"
-                aria-selected={active}
-                onClick={() => setFilter(f)}
-                className={`border px-3.5 py-2 text-[12.5px] tracking-[0.04em] transition-colors ${
-                  active
-                    ? 'border-sage bg-sage text-cream'
-                    : 'border-ink/15 text-ink/65 hover:border-sage/50 hover:text-sage'
-                }`}
-              >
-                {f}
-                <span className={`ml-1.5 text-[11px] ${active ? 'text-cream/70' : 'text-sage-soft'}`}>
-                  {countOf(f)}
-                </span>
-              </button>
-            )
-          })}
-        </div>
-
-        <div className="mt-8 border-t border-ink/10">
-          {items.map((faq) => (
+      <div className="mx-auto max-w-5xl px-5 pb-20 pt-8 sm:px-10 sm:pb-28 sm:pt-12">
+        <div className="border-t border-ink/10">
+          {FAQS.map((faq) => (
             <details key={faq.id} className="group border-b border-ink/10">
               <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-6">
                 <span className="flex gap-4">
