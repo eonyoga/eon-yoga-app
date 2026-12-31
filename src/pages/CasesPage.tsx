@@ -14,8 +14,6 @@ const FILTER_OPTIONS = [
   { id: 'all', label: '전체' },
   { id: 'outdoor', label: '야외' },
   { id: 'chair', label: '체어 · 오피스' },
-  { id: 'sound', label: '사운드 배스' },
-  { id: 'singing', label: '싱잉볼' },
   { id: 'corporate', label: '임직원 · 기업' },
   { id: 'public', label: '청년 · 공공' },
   { id: 'brand', label: '브랜드 · 키트' },
@@ -31,10 +29,6 @@ function matchesFilter(photo: FieldPhotoItem, filter: FilterId): boolean {
       return /야외|루프탑|어촌올래/.test(hay)
     case 'chair':
       return /체어|의자|오피스|강의실/.test(hay)
-    case 'sound':
-      return /사운드\s*배스|사운드\s*명상|사운드\s*테라피|사운드\s*힐|크리스탈/.test(hay)
-    case 'singing':
-      return /싱잉볼|워터|사바사나/.test(hay)
     case 'corporate':
       return /임직원|기업|하나카드|NHN|우아한형제들|bsi|도드람|사내동아리/.test(hay)
     case 'public':
