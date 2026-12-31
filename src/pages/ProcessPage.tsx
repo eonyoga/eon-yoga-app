@@ -10,16 +10,14 @@ export default function ProcessPage() {
         no="04"
         en="PROCESS"
         title="진행 방식 · 절차"
-        lead="시간·공간·복장 안내부터 문의·제안·진행·결과 정리까지 한눈에 확인하세요."
       />
 
       <div className="mx-auto max-w-6xl px-5 pb-24 pt-12 sm:px-10 sm:pb-32 sm:pt-16">
         <div className="grid grid-cols-1 gap-16 lg:grid-cols-2">
           <section aria-labelledby="format-heading">
-            <SubHead>FORMAT</SubHead>
             <h2
               id="format-heading"
-              className="mt-3 text-[24px] font-medium tracking-[-0.02em] text-ink sm:text-[28px]"
+              className="text-[24px] font-medium tracking-[-0.02em] text-ink sm:text-[28px]"
             >
               진행 방식 · 공간 안내
             </h2>
@@ -29,11 +27,13 @@ export default function ProcessPage() {
             <ul className="mt-8 space-y-6">
               {FORMATS.map((item) => (
                 <li key={item.en} className="border-t border-ink/10 pt-6">
-                  <p className="text-[14px] font-medium tracking-[0.04em] text-ink">
-                    <span className="mr-2.5 text-[10.5px] font-normal tracking-[0.22em] text-sage-soft">
+                  <p className="flex flex-wrap items-baseline gap-2.5 text-ink">
+                    <span className="font-display text-[20px] font-black tracking-[-0.03em] text-ink sm:text-[24px]">
                       {item.en}
                     </span>
-                    {item.label}
+                    <span className="text-[13.5px] font-medium text-sage-soft">
+                      {item.label}
+                    </span>
                   </p>
                   <p className="mt-2 text-[14px] leading-7 text-ink/65">{item.body}</p>
                 </li>
