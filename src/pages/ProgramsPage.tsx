@@ -36,10 +36,10 @@ function DrawingLineList({ items }: { items: readonly string[] }) {
           aria-hidden
           className="absolute bottom-1 left-0 top-1 w-[1.5px] bg-[#F3EFE6]/16"
         />
-        {/* 스크롤 시 위에서 아래로 그려지는 세이지 세로선 */}
+        {/* 스크롤 시 위에서 아래로 천천히 그려지는 세이지 세로선 */}
         <span
           aria-hidden
-          className={`absolute bottom-1 left-0 top-1 w-[2px] origin-top bg-[#9BC0A4] transition-transform duration-[950ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${
+          className={`absolute bottom-1 left-0 top-1 w-[2px] origin-top bg-[#9BC0A4] transition-transform duration-[2200ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${
             visible ? 'scale-y-100' : 'scale-y-0'
           }`}
         />
@@ -48,8 +48,8 @@ function DrawingLineList({ items }: { items: readonly string[] }) {
           {items.map((item, i) => (
             <li
               key={item}
-              style={{ transitionDelay: `${120 + i * 110}ms` }}
-              className={`text-[14px] font-medium leading-snug tracking-[-0.015em] text-[#F3EFE6]/92 transition-all duration-700 ease-out sm:text-[17px] ${
+              style={{ transitionDelay: `${260 + i * 280}ms` }}
+              className={`text-[14px] font-medium leading-snug tracking-[-0.015em] text-[#F3EFE6]/92 transition-all duration-[1200ms] ease-out sm:text-[17px] ${
                 visible ? 'translate-x-0 opacity-100' : 'translate-x-4 opacity-0'
               }`}
             >
