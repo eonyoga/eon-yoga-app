@@ -211,19 +211,6 @@ export default function ContactPage() {
               <X className="h-5 w-5" aria-hidden />
             </button>
 
-            <p className="font-display text-[11px] font-bold tracking-[0.22em] text-sage">
-              QUOTE REQUEST
-            </p>
-            <h2
-              id="quote-modal-title"
-              className="mt-2 font-display text-[22px] font-extrabold tracking-[-0.02em] text-ink"
-            >
-              견적서 이메일 요청
-            </h2>
-            <p className="mt-2 text-[13.5px] leading-6 text-ink/68">
-              받으실 이메일 주소를 입력해 주시면 언요가 제안서와 견적서를 보내드립니다.
-            </p>
-
             {status === 'sent' ? (
               <div className="mt-6 border border-sage/35 bg-cream-soft/50 p-5 text-center">
                 <div className="mx-auto flex h-10 w-10 items-center justify-center rounded-full bg-sage text-[#1D2D23]">

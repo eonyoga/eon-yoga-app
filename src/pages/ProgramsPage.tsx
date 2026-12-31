@@ -40,9 +40,9 @@ export default function ProgramsPage() {
               id={`program-${group.no}`}
               className="scroll-mt-24 overflow-hidden bg-[#1D2D23] text-[#F3EFE6]"
             >
-              {/* 상단: 직각 사진 + 원톤 텍스트 블록 (모바일·PC 동일 좌우 분할) */}
-              <div className="grid grid-cols-12">
-                <div className="col-span-7 xl:col-span-8">
+              {/* 상단: 직각 사진(6) + 원톤 텍스트 블록(4) */}
+              <div className="grid grid-cols-10">
+                <div className="col-span-6">
                   <WatermarkedPhoto
                     src={group.image}
                     alt={group.imageAlt}
@@ -50,19 +50,19 @@ export default function ProgramsPage() {
                     delayMs={index * 60}
                     rounded={false}
                     className="h-full"
-                    imgClassName="h-full min-h-[260px] w-full object-cover sm:min-h-[420px] lg:min-h-[500px]"
+                    imgClassName="h-full min-h-[240px] w-full object-cover sm:min-h-[420px] lg:min-h-[500px]"
                     markClassName="h-6 sm:h-10"
                   />
                 </div>
 
-                <div className="col-span-5 flex flex-col justify-between bg-[#1D2D23] p-4 sm:p-10 lg:p-12 xl:col-span-4 xl:p-14">
+                <div className="col-span-4 flex flex-col justify-between bg-[#1D2D23] p-4 sm:p-10 lg:p-12 xl:p-14">
                   <div>
                     <p className="font-display text-[8.5px] font-bold tracking-[0.14em] text-[#CBE0D0]/85 uppercase sm:text-[11.5px] sm:tracking-[0.18em]">
                       {group.en} / {group.no}
                     </p>
 
                     <h2 className="mt-3 font-display text-[17px] font-black leading-[1.16] tracking-[-0.04em] text-[#F3EFE6] sm:mt-8 sm:text-[38px] lg:text-[44px]">
-                      {group.title}
+                      {group.title.replace(/\s*프로그램$/, '')}
                     </h2>
 
                     <p className="mt-2.5 whitespace-pre-line text-[10.5px] font-normal leading-[1.5] text-[#F3EFE6]/75 sm:mt-6 sm:text-[15px] sm:leading-7">
@@ -95,10 +95,7 @@ export default function ProgramsPage() {
               {/* 하단 원톤 스트립: 좌측 핵심 문구 + 우측 불릿 리스트 (모바일·PC 동일 2단) */}
               <div className="mx-auto grid max-w-6xl grid-cols-12 items-center gap-4 border-t border-[#F3EFE6]/10 px-4 py-8 sm:gap-8 sm:px-10 sm:py-16">
                 <div className="col-span-5 sm:col-span-6">
-                  <p className="font-display text-[8.5px] font-bold tracking-[0.16em] text-[#9BC0A4] uppercase sm:text-[11px] sm:tracking-[0.2em]">
-                    PROGRAM DETAIL
-                  </p>
-                  <h3 className="mt-2 whitespace-pre-line font-display text-[15px] font-extrabold leading-[1.3] tracking-[-0.03em] text-[#F3EFE6] sm:mt-3 sm:text-[32px]">
+                  <h3 className="whitespace-pre-line font-display text-[15px] font-extrabold leading-[1.3] tracking-[-0.03em] text-[#F3EFE6] sm:text-[32px]">
                     {meta.detailTitle}
                   </h3>
                   <p className="mt-3 hidden max-w-md text-[14px] font-normal leading-7 text-[#F3EFE6]/65 sm:block">
