@@ -92,22 +92,13 @@ export default function ProgramsPage() {
                 </div>
               </div>
 
-              {/* 하단 원톤 스트립: 좌측 핵심 문구 + 우측 불릿 리스트 (모바일·PC 동일 2단) */}
-              <div className="mx-auto grid max-w-6xl grid-cols-12 items-center gap-4 border-t border-[#F3EFE6]/10 px-4 py-8 sm:gap-8 sm:px-10 sm:py-16">
-                <div className="col-span-5 sm:col-span-6">
-                  <h3 className="whitespace-pre-line font-display text-[15px] font-extrabold leading-[1.3] tracking-[-0.03em] text-[#F3EFE6] sm:text-[32px]">
-                    {meta.detailTitle}
-                  </h3>
-                  <p className="mt-3 hidden max-w-md text-[14px] font-normal leading-7 text-[#F3EFE6]/65 sm:block">
-                    {group.description}
-                  </p>
-                </div>
-
-                <ul className="col-span-7 space-y-2 sm:col-span-6 sm:space-y-4 sm:pl-12">
+              {/* 하단 원톤 스트립: 프로그램 항목 전체 너비 */}
+              <div className="mx-auto max-w-6xl border-t border-[#F3EFE6]/10 px-5 py-7 sm:px-10 sm:py-14">
+                <ul className="grid grid-cols-1 gap-y-2.5 sm:grid-cols-2 sm:gap-x-12 sm:gap-y-4">
                   {group.items.map((item) => (
                     <li
                       key={item}
-                      className="flex items-center gap-2 text-[11px] font-medium leading-snug text-[#F3EFE6]/88 sm:gap-3.5 sm:text-[16px] sm:leading-6"
+                      className="flex items-center gap-2.5 text-[13.5px] font-medium leading-snug text-[#F3EFE6]/90 sm:gap-3.5 sm:text-[16px] sm:leading-6"
                     >
                       <span
                         className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#9BC0A4] sm:h-2 sm:w-2"
