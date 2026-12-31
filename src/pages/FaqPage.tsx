@@ -23,11 +23,7 @@ export default function FaqPage() {
         title={
           <span className="font-display font-black tracking-[-0.05em]">FAQ</span>
         }
-      >
-        <p className="mt-3 text-[12.5px] leading-6 text-ink/55">
-          추가 문의 사항은 편하게 연락해 주세요.
-        </p>
-      </PageIntro>
+      />
 
       <div className="mx-auto max-w-5xl px-5 pb-20 pt-12 sm:px-10 sm:pb-28 sm:pt-16">
         {/* 카테고리 필터 */}
