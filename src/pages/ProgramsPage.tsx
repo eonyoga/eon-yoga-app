@@ -44,23 +44,22 @@ function DrawingLineList({ items }: { items: readonly string[] }) {
           }`}
         />
 
-        <ul className="space-y-3.5 sm:space-y-5">
-          {items.map((item, i) => {
-            const delayMs = Math.round((i / Math.max(items.length, 1)) * 2700)
-            return (
-              <li
-                key={item}
-                style={{ transitionDelay: `${delayMs}ms` }}
-                className={`text-[14px] font-medium leading-snug tracking-[-0.015em] transition-all duration-[750ms] ease-out sm:text-[17px] ${
-                  visible
-                    ? 'translate-y-0 text-[#F3EFE6] opacity-100'
-                    : '-translate-y-1 text-[#F3EFE6] opacity-20'
-                }`}
-              >
-                {item}
-              </li>
-            )
-          })}
+        {/* 세로선과 정확히 같은 속도(3200ms linear)로 위에서 아래로 함께 열리는 텍스트 마스크 */}
+        <ul
+          style={{
+            clipPath: visible ? 'inset(0 0 0% 0)' : 'inset(0 0 100% 0)',
+            transition: 'clip-path 3200ms linear',
+          }}
+          className="space-y-3.5 sm:space-y-5"
+        >
+          {items.map((item) => (
+            <li
+              key={item}
+              className="text-[14px] font-medium leading-snug tracking-[-0.015em] text-[#F3EFE6] sm:text-[17px]"
+            >
+              {item}
+            </li>
+          ))}
         </ul>
       </div>
     </div>
