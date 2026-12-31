@@ -1,48 +1,14 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
-import { SubHead } from '../components/ui'
 import { FORMATS, STEPS } from '../data/site'
 
 export default function ProcessPage() {
   return (
-    <div className="mx-auto max-w-6xl px-5 pb-24 pt-28 sm:px-10 sm:pb-32 sm:pt-36">
+    <div className="mx-auto max-w-6xl px-5 pb-24 pt-24 sm:px-10 sm:pb-32 sm:pt-32">
       <div className="grid grid-cols-1 gap-16 lg:grid-cols-2 lg:gap-20">
-        {/* TIME · SPACE · DRESS · AUDIENCE */}
-        <section aria-label="진행 안내">
-          <ul className="space-y-6">
-            {FORMATS.map((item, idx) => (
-              <li
-                key={item.en}
-                className={idx === 0 ? 'pt-0' : 'border-t border-ink/10 pt-6'}
-              >
-                <p className="flex flex-wrap items-baseline gap-2.5 text-ink">
-                  <span className="font-display text-[22px] font-black tracking-[-0.03em] text-ink sm:text-[26px]">
-                    {item.en}
-                  </span>
-                  <span className="text-[13.5px] font-medium text-sage-soft">
-                    {item.label}
-                  </span>
-                </p>
-                <p className="mt-2 text-[14px] leading-7 text-ink/65">{item.body}</p>
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        {/* STEPS — 애니메이션 타임라인 */}
-        <section aria-labelledby="process-heading">
-          <SubHead>STEPS</SubHead>
-          <h2
-            id="process-heading"
-            className="mt-3 text-[24px] font-extrabold tracking-[-0.025em] text-ink sm:text-[28px]"
-          >
-            출강 진행 절차
-          </h2>
-          <p className="mt-2.5 max-w-md text-[14px] leading-7 text-ink/60">
-            문의부터 결과 정리까지, 네 단계로 함께합니다.
-          </p>
-
-          <div className="relative mt-10 pl-12 sm:pl-14">
+        {/* STEPS — 맨 상단 애니메이션 타임라인 */}
+        <section aria-label="출강 진행 절차" className="order-1">
+          <div className="relative pl-12 sm:pl-14">
             {/* 위에서 아래로 그려지는 타임라인 세로선 */}
             <div
               className="eon-timeline-line absolute bottom-4 left-[15px] top-4 w-px bg-gradient-to-b from-sage via-sage/55 to-sage/15 sm:left-[17px]"
@@ -75,6 +41,28 @@ export default function ProcessPage() {
               ))}
             </ol>
           </div>
+        </section>
+
+        {/* TIME · SPACE · DRESS · AUDIENCE */}
+        <section aria-label="진행 안내" className="order-2">
+          <ul className="space-y-6">
+            {FORMATS.map((item, idx) => (
+              <li
+                key={item.en}
+                className={idx === 0 ? 'pt-0' : 'border-t border-ink/10 pt-6'}
+              >
+                <p className="flex flex-wrap items-baseline gap-2.5 text-ink">
+                  <span className="font-display text-[22px] font-black tracking-[-0.03em] text-ink sm:text-[26px]">
+                    {item.en}
+                  </span>
+                  <span className="text-[13.5px] font-medium text-sage-soft">
+                    {item.label}
+                  </span>
+                </p>
+                <p className="mt-2 text-[14px] leading-7 text-ink/65">{item.body}</p>
+              </li>
+            ))}
+          </ul>
         </section>
       </div>
 
