@@ -442,6 +442,22 @@ export const FIELD_PHOTOS: SitePhoto[] = [
     tone: 'green',
   },
   {
+    src: 'images/cases/case-gangdong-body-sense.jpg',
+    program: '힐링 체험 및 취미 프로그램',
+    keywords: ['청년', 'BODY & SENSE', '싱잉볼'],
+    alt: '서울청년센터 강동 BODY & SENSE 웰니스 프로그램 세팅 현장',
+    caption: '서울청년센터 강동 · BODY & SENSE',
+    tone: 'green',
+  },
+  {
+    src: 'images/cases/case-reflection-card.jpg',
+    program: '힐링 체험 및 취미 프로그램',
+    keywords: ['자기성찰', '카드 작성', '싱잉볼'],
+    alt: '싱잉볼 옆에서 참여자가 자기성찰 카드를 작성하는 현장',
+    caption: '자기성찰 · 카드 작성',
+    tone: 'green',
+  },
+  {
     src: 'images/cases/case-trad-tea-flower.jpg',
     program: '힐링 체험 및 취미 프로그램',
     keywords: ['차명상', '전통', '다도'],
