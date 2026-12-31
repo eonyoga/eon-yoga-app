@@ -19,7 +19,7 @@ function DrawingLineList({ items }: { items: readonly string[] }) {
           observer.disconnect()
         }
       },
-      { threshold: 0.25 },
+      { threshold: 0.45 },
     )
     observer.observe(el)
     return () => observer.disconnect()
@@ -36,10 +36,10 @@ function DrawingLineList({ items }: { items: readonly string[] }) {
           aria-hidden
           className="absolute bottom-1 left-0 top-1 w-[1.5px] bg-[#F3EFE6]/16"
         />
-        {/* 스크롤 시 위에서 아래로 천천히 그려지는 세이지 세로선 */}
+        {/* 스크롤 시 위에서 아래로 아주 천천히 그려지는 세이지 세로선 */}
         <span
           aria-hidden
-          className={`absolute bottom-1 left-0 top-1 w-[2px] origin-top bg-[#9BC0A4] transition-transform duration-[2200ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${
+          className={`absolute bottom-1 left-0 top-1 w-[2px] origin-top bg-[#9BC0A4] transition-transform duration-[3800ms] ease-[cubic-bezier(0.22,1,0.36,1)] ${
             visible ? 'scale-y-100' : 'scale-y-0'
           }`}
         />
@@ -48,11 +48,11 @@ function DrawingLineList({ items }: { items: readonly string[] }) {
           {items.map((item, i) => (
             <li
               key={item}
-              style={{ transitionDelay: `${220 + i * 320}ms` }}
-              className={`text-[14px] font-medium leading-snug tracking-[-0.015em] transition-all duration-[1600ms] ease-out sm:text-[17px] ${
+              style={{ transitionDelay: `${400 + i * 550}ms` }}
+              className={`text-[14px] font-medium leading-snug tracking-[-0.015em] transition-all duration-[2600ms] ease-out sm:text-[17px] ${
                 visible
                   ? 'translate-x-0 text-[#F3EFE6] opacity-100'
-                  : 'translate-x-2 text-[#F3EFE6] opacity-25'
+                  : 'translate-x-2 text-[#F3EFE6] opacity-20'
               }`}
             >
               {item}
