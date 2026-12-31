@@ -41,16 +41,16 @@ export default function ProgramsPage() {
               className="scroll-mt-24 overflow-hidden bg-[#1D2D23] text-[#F3EFE6]"
             >
               {/* 상단: 직각 사진(5) + 원톤 텍스트 블록(5) */}
-              <div className="grid grid-cols-2">
-                <div className="col-span-1">
+              <div className="grid grid-cols-2 items-stretch">
+                <div className="relative col-span-1 aspect-square w-full overflow-hidden sm:aspect-[4/3]">
                   <WatermarkedPhoto
                     src={group.image}
                     alt={group.imageAlt}
                     tone={group.imageTone}
                     delayMs={index * 60}
                     rounded={false}
-                    className="h-full"
-                    imgClassName="aspect-square h-full w-full object-cover sm:aspect-auto sm:min-h-[420px] lg:min-h-[500px]"
+                    className="h-full w-full"
+                    imgClassName="h-full w-full object-cover"
                     markClassName="h-6 sm:h-10"
                   />
                 </div>
