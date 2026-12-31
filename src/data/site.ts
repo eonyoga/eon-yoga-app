@@ -268,6 +268,14 @@ export const FIELD_PHOTOS: SitePhoto[] = [
     tone: 'ivory',
   },
   {
+    src: 'images/cases/case-dogyoga-birddog.jpg',
+    program: '힐링 체험 및 취미 프로그램',
+    keywords: ['브랜드 협업', '도그요가', '싱잉볼'],
+    alt: '반려견과 함께 버드독 동작을 진행하는 도그요가 현장',
+    caption: '아지트댕댕 문정점 · 도그요가',
+    tone: 'green',
+  },
+  {
     src: 'images/cases/blog-agit-dog.jpg',
     program: '힐링 체험 및 취미 프로그램',
     keywords: ['브랜드 협업', '도그요가', '싱잉볼'],
@@ -431,6 +439,14 @@ export const FIELD_PHOTOS: SitePhoto[] = [
     keywords: ['삼성생명', '임직원', '차명상', '싱잉볼'],
     alt: '삼성생명 임직원 창가 싱잉볼 차명상 현장',
     caption: '삼성생명 · 차명상 & 싱잉볼',
+    tone: 'green',
+  },
+  {
+    src: 'images/cases/case-trad-tea-flower.jpg',
+    program: '힐링 체험 및 취미 프로그램',
+    keywords: ['차명상', '전통', '다도'],
+    alt: '전통 한글 트레이와 백자 찻잔, 꽃떡으로 준비한 차명상 세팅',
+    caption: '차명상 · 전통 다기 & 꽃떡',
     tone: 'green',
   },
   {
