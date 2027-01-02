@@ -175,7 +175,7 @@ export const STEPS = [
 ] as const
 
 export const STATS = [
-  { value: '1,000', unit: '시간+', label: '누적 출강' },
+  { value: '3,000', unit: '시간+', label: '누적 강의' },
   { value: '8', unit: '년 차', label: '웰니스 강사' },
 ] as const
 
